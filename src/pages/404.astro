@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="404 页面未找到 - 梯子工具 TiZi Tools"
+  description="你访问的页面不存在或已迁移。请使用站内搜索或返回梯子工具首页与工具箱。"
+  canonicalPath="/404.html"
+  noindex={true}
+>
+  <section class="container" style="padding:72px 0;max-width:680px;text-align:center;" data-pagefind-ignore>
+    <span class="badge badge-accent mono">HTTP 404 · NOT FOUND</span>
+    <h1 style="font-size:clamp(2rem, 4vw, 3rem);margin:14px 0;">页面未找到</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 28px;">
+      你访问的地址不存在。本站为 Apache 静态站点，未知路径将返回真实 404 状态码，不会静默伪装成首页 200。
+    </p>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+      <a href="/" class="btn btn-primary">返回梯子工具首页</a>
+      <a href="/tools/" class="btn btn-secondary">打开 12 项工具箱</a>
+      <button type="button" class="btn btn-dark" data-open-search>全站搜索（/）</button>
+    </div>
+  </section>
+</BaseLayout>

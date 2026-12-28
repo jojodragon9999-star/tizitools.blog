@@ -1,0 +1,184 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface TocHeading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+interface RelatedLink {
+  title: string;
+  href: string;
+  desc?: string;
+}
+
+interface Props {
+  title: string;
+  seoTitle?: string;
+  description: string;
+  canonicalPath: string;
+  directAnswer: string;
+  contentGrade: 'S++' | 'S+' | 'S' | 'A' | 'B' | 'C' | 'T';
+  topicLevel: number;
+  updatedAt: string;
+  evidenceIds?: string[];
+  breadcrumbs: Array<{ name: string; url: string }>;
+  headings?: TocHeading[];
+  parentLink?: { title: string; href: string };
+  relatedTools?: RelatedLink[];
+  nextSteps?: RelatedLink[];
+  limitations?: string;
+}
+
+const {
+  title,
+  seoTitle,
+  description,
+  canonicalPath,
+  directAnswer,
+  contentGrade,
+  topicLevel,
+  updatedAt,
+  evidenceIds = [],
+  breadcrumbs,
+  headings = [],
+  parentLink,
+  relatedTools = [],
+  nextSteps = [],
+  limitations,
+} = Astro.props;
+
+const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  inLanguage: 'zh-CN',
+  dateModified: updatedAt,
+  mainEntityOfPage: `https://tizitools.blog${canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`}`,
+  publisher: {
+    '@type': 'Organization',
+    name: '梯子工具 TiZi Tools',
+    url: 'https://tizitools.blog/',
+  },
+};
+---
+<BaseLayout
+  title={seoTitle || `${title} - 梯子工具 TiZi Tools`}
+  description={description}
+  canonicalPath={canonicalPath}
+  ogType="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={articleSchema}
+  updatedAt={updatedAt}
+>
+  <div id="reading-progress" style="position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:90;transition:width 0.1s linear;" aria-hidden="true"></div>
+
+  <div class="container" style="padding-top:28px;">
+    <nav class="breadcrumbs" aria-label="面包屑导航" data-pagefind-ignore>
+      {breadcrumbs.map((b, i) => (
+        <>
+          {i > 0 && <span aria-hidden="true">/</span>}
+          {i === breadcrumbs.length - 1 ? (
+            <span aria-current="page" style="color:var(--ink);font-weight:600;">{b.name}</span>
+          ) : (
+            <a href={b.url}>{b.name}</a>
+          )}
+        </>
+      ))}
+    </nav>
+
+    <header style="max-width:var(--article-max);margin-bottom:24px;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;" data-pagefind-ignore>
+        <span class="badge badge-yellow">内容等级 {contentGrade}</span>
+        <span class="badge badge-gray">L{topicLevel} 专题</span>
+        <span class="badge badge-gray mono">更新：{updatedAt}</span>
+        {evidenceIds.map((ev) => (
+          <span class="badge badge-green mono">证据 {ev}</span>
+        ))}
+      </div>
+      <h1 style="font-size:clamp(1.85rem, 3.6vw, 2.55rem);line-height:1.25;margin:0 0 18px;letter-spacing:-0.015em;">{title}</h1>
+
+      <section aria-label="直接结论" style="background:var(--surface);border:1.5px solid var(--primary);border-radius:var(--radius-lg);padding:20px 22px;box-shadow:var(--shadow-soft);">
+        <div style="font-size:0.82rem;font-weight:700;color:#8A5A00;letter-spacing:0.04em;margin-bottom:6px;">ANSWER-FIRST / 核心直接结论</div>
+        <p style="margin:0;font-size:1.02rem;line-height:1.78;color:var(--ink);">{directAnswer}</p>
+      </section>
+    </header>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-body" data-content-body data-pagefind-body>
+          <slot />
+        </article>
+
+        {limitations && (
+          <aside style="max-width:var(--article-max);margin-top:32px;padding:18px 20px;background:var(--soft-peach);border-radius:var(--radius-md);font-size:0.9rem;" data-pagefind-ignore>
+            <strong>适用边界与数据局限：</strong>{limitations}
+          </aside>
+        )}
+
+        {nextSteps.length > 0 && (
+          <section style="max-width:var(--article-max);margin-top:36px;" data-pagefind-ignore>
+            <h2 style="font-size:1.2rem;margin:0 0 14px;">下一步推荐阅读与操作</h2>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:14px;">
+              {nextSteps.map((step) => (
+                <a href={step.href} class="card" style="padding:16px 18px;display:block;">
+                  <strong style="display:block;font-size:0.96rem;margin-bottom:4px;">{step.title} →</strong>
+                  {step.desc && <span style="font-size:0.84rem;color:var(--ink-secondary);">{step.desc}</span>}
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+
+      <aside style="position:sticky;top:104px;display:flex;flex-direction:column;gap:18px;" data-pagefind-ignore>
+        {parentLink && (
+          <a href={parentLink.href} class="btn btn-secondary btn-sm" style="justify-content:flex-start;">
+            ← 返回上级：{parentLink.title}
+          </a>
+        )}
+
+        {tocHeadings.length > 0 && (
+          <nav class="card" style="padding:18px;" aria-label="章节目录">
+            <div style="font-weight:700;font-size:0.9rem;margin-bottom:10px;">章节目录</div>
+            <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:0.84rem;">
+              {tocHeadings.map((h) => (
+                <li style={h.depth === 3 ? 'padding-left:12px;color:var(--ink-secondary);' : 'font-weight:600;'}>
+                  <a href={`#${h.slug}`} style="display:block;line-height:1.45;">{h.text}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        {relatedTools.length > 0 && (
+          <div class="card" style="padding:18px;background:var(--primary-light);border-color:rgba(255,209,52,0.6);">
+            <div style="font-weight:700;font-size:0.9rem;margin-bottom:10px;">关联本地工具</div>
+            <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:0.86rem;">
+              {relatedTools.map((t) => (
+                <li><a href={t.href} style="font-weight:600;text-decoration:underline;">{t.title} ↗</a></li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const bar = document.getElementById('reading-progress');
+      if (!bar) return;
+      window.addEventListener('scroll', () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? Math.min(100, (doc.scrollTop / max) * 100) : 0;
+        bar.style.width = pct + '%';
+      }, { passive: true });
+    })();
+  </script>
+</BaseLayout>

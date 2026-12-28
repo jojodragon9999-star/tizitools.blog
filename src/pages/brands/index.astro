@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { brands, getPlansByBrand, getCouponsByBrand, getDeliveryStats } from '../../lib/data';
+import { getRegistrationUrl, AFFILIATE_DISCLOSURE } from '../../lib/affiliates';
+
+const stats = getDeliveryStats();
+const enabledRegCount = brands.filter((b) => Boolean(getRegistrationUrl(b.brandId))).length;
+const sortedBrands = [...brands].sort((a, b) => {
+  if (a.priorityRank !== null && b.priorityRank !== null) return a.priorityRank - b.priorityRank;
+  if (a.priorityRank !== null) return -1;
+  if (b.priorityRank !== null) return 1;
+  return a.name.localeCompare(b.name, 'zh-CN');
+});
+const gntIdx = sortedBrands.findIndex((b) => b.brandId === 'guangnianti');
+const sogoIdx = sortedBrands.findIndex((b) => b.brandId === 'sogo');
+if (gntIdx !== -1 && sogoIdx !== -1) {
+  [sortedBrands[gntIdx], sortedBrands[sogoIdx]] = [sortedBrands[sogoIdx], sortedBrands[gntIdx]];
+}
+---
+<BaseLayout
+  title="34家机场品牌事实数据库 - 套餐快照、交付方式与资料冲突 | 梯子工具"
+  description="梯子工具收录 34 家授权机场品牌档案（含本轮恢复的光年梯），统一区分品牌声明、资料冲突、专属客户端与个人/定制套餐。"
+  canonicalPath="/brands/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '机场套餐', url: '/plans/' }, { name: '34家品牌数据库', url: '/brands/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <div style="max-width:820px;margin-bottom:28px;">
+      <span class="badge badge-yellow mono">34 AUTHORIZED BRANDS · 结构化事实库</span>
+      <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.5rem);margin:12px 0;">34 家机场品牌事实数据库</h1>
+      <p style="color:var(--ink-secondary);margin:0;">
+        前 5 位（可信云 → 暮光加速 → 微风网络 → 飞猫云 → 大佬云）属于本站固定优先展示顺位，不代表客观速度或评分排名。本轮已明确恢复<strong>光年梯</strong>并纳入对比范围。{AFFILIATE_DISCLOSURE}
+      </p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));gap:14px;margin-bottom:28px;">
+      <div class="card" style="padding:18px;"><div style="font-size:0.82rem;color:var(--ink-secondary);">收录品牌（去重）</div><div class="mono" style="font-size:1.8rem;font-weight:800;">{stats.total} 家</div></div>
+      <div class="card" style="padding:18px;"><div style="font-size:0.82rem;color:var(--ink-secondary);">明确不提供订阅链接</div><div class="mono" style="font-size:1.8rem;font-weight:800;color:#9C350D;">{stats.noSubCount} 家（{stats.ratioPercent}%）</div></div>
+      <div class="card" style="padding:18px;"><div style="font-size:0.82rem;color:var(--ink-secondary);">注册入口展示数</div><div class="mono" style="font-size:1.8rem;font-weight:800;">{enabledRegCount} / {stats.total}（含披露）</div></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:16px;">
+      {sortedBrands.map((b) => {
+        const bPlans = getPlansByBrand(b.brandId).filter((p) => !p.isCustomEnterprise);
+        const minMonthly = bPlans
+          .filter((p) => p.billingPeriod === 'monthly' && p.firstPayment !== null && !p.isStartingPrice)
+          .sort((x, y) => (x.firstPayment ?? 9999) - (y.firstPayment ?? 9999))[0];
+        const regUrl = getRegistrationUrl(b.brandId);
+        const bCoupons = getCouponsByBrand(b.brandId);
+        return (
+          <div class="card" style="display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <a href={`/brands/${b.slug}/`} style="font-size:1.15rem;font-weight:800;text-decoration:underline;text-decoration-color:var(--primary);">{b.name}</a>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                {b.isFirstRecommended && <span class="badge badge-yellow">首推展示位</span>}
+                {!b.isFirstRecommended && b.priorityRank && <span class="badge badge-gray">优先 #{b.priorityRank}</span>}
+              </div>
+            </div>
+            <div style="font-size:0.84rem;color:var(--ink-secondary);">
+              {b.explicitNoSubscriptionLink ? '交付：资料明确写有不提供订阅链接' : b.deliveryStatus === 'THIRD_PARTY_MENTIONED_CONFLICT' ? '交付：自研与第三方订阅存在资料冲突' : '交付：资料未明确（待核实）'}
+            </div>
+            {bCoupons.length > 0 && (
+              <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                <span style="font-size:0.78rem;color:var(--ink-secondary);">优惠码：</span>
+                {bCoupons.map((cp) => (
+                  <button
+                    type="button"
+                    class="copy-coupon-btn mono"
+                    data-copy-code={cp.code}
+                    title={`点击复制优惠码线索：${cp.code}${cp.discountTextRaw ? `（${cp.discountTextRaw}）` : ''}`}
+                  >
+                    <span class="copy-label">{cp.code}</span>
+                    <span class="copy-hint">复制</span>
+                  </button>
+                ))}
+              </div>
+            )}
+            <div style="display:flex;justify-content:space-between;font-size:0.84rem;padding-top:8px;border-top:1px solid var(--border-subtle);">
+              <span class="mono">个人档：{bPlans.length} 个</span>
+              <span class="mono">{minMonthly ? `月付 ¥${minMonthly.firstPayment} 起` : b.hasCompletePlanTable ? '见档位详情' : '资料不完整'}</span>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:4px;">
+              <a href={`/brands/${b.slug}/`} class="btn btn-secondary btn-sm" style="flex:1;">查看档案</a>
+              {regUrl && (
+                <a href={regUrl} target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm" style="flex:1;">
+                  前往注册 ↗
+                </a>
+              )}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { brands, getDeliveryStats } from '../../lib/data';
+
+const stats = getDeliveryStats();
+---
+<BaseLayout
+  title="品牌交付方式查询 - 34家机场专属客户端与订阅说明速查 | 梯子工具"
+  description="查询 34 家授权机场品牌（含恢复品牌光年梯）的客户端交付说明，清晰区分明确不提供订阅链接的 13 家（38.24%）与待核实品牌。"
+  canonicalPath="/tools/brand-client/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '品牌交付方式查询', url: '/tools/brand-client/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 07 · R01 交付方式数据库</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">34 家机场品牌交付方式查询</h1>
+    <p style="color:var(--ink-secondary);max-width:780px;margin:0 0 24px;">
+      授权资料统计：{stats.total} 家品牌中，<strong>{stats.noSubCount} 家（{stats.ratioPercent}%）</strong>明确写有“不提供订阅链接”；其余 {stats.otherCount} 家不得直接推定为支持第三方订阅，须按单品牌说明核实。
+    </p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px;">
+      <input id="bc-search" type="search" placeholder="输入品牌名筛选，如 可信云、光年梯、Firefly、暮光..." style="flex:1;min-width:240px;padding:10px 14px;border:1.5px solid var(--border-medium);border-radius:12px;background:var(--surface);" />
+      <select id="bc-filter" style="padding:10px 14px;border:1.5px solid var(--border-medium);border-radius:12px;background:var(--surface);">
+        <option value="all">全部 34 家品牌</option>
+        <option value="no_sub">仅看明确不提供订阅链接（13 家）</option>
+        <option value="other">其他 21 家（含冲突/未明确）</option>
+      </select>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>品牌名称</th>
+            <th>交付状态分类</th>
+            <th>原始资料客户端描述（BRAND_CLAIM）</th>
+            <th>核验状态</th>
+            <th>档案</th>
+          </tr>
+        </thead>
+        <tbody id="bc-tbody">
+          {brands.map((b) => (
+            <tr data-name={`${b.name} ${b.aliases.join(' ')} ${b.brandId}`.toLowerCase()} data-nosub={b.explicitNoSubscriptionLink ? '1' : '0'}>
+              <td><strong>{b.name}</strong></td>
+              <td>
+                {b.explicitNoSubscriptionLink ? (
+                  <span class="badge badge-accent">明确不提供订阅链接</span>
+                ) : b.deliveryStatus === 'THIRD_PARTY_MENTIONED_CONFLICT' ? (
+                  <span class="badge badge-yellow">存在资料冲突（自研 vs 第三方）</span>
+                ) : (
+                  <span class="badge badge-gray">资料未明确（待核实）</span>
+                )}
+              </td>
+              <td style="font-size:0.86rem;">{b.clientDeliveryRaw}</td>
+              <td class="mono" style="font-size:0.8rem;">{b.verificationStatus}</td>
+              <td><a href={`/brands/${b.slug}/`} style="text-decoration:underline;color:#B43D0E;font-weight:600;">查看</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const qEl = document.getElementById('bc-search');
+      const fEl = document.getElementById('bc-filter');
+      const rows = Array.from(document.querySelectorAll('#bc-tbody tr'));
+      function filter() {
+        const q = qEl.value.trim().toLowerCase();
+        const mode = fEl.value;
+        rows.forEach((tr) => {
+          const matchQ = !q || tr.dataset.name.includes(q);
+          const isNoSub = tr.dataset.nosub === '1';
+          const matchM = mode === 'all' || (mode === 'no_sub' && isNoSub) || (mode === 'other' && !isNoSub);
+          tr.hidden = !(matchQ && matchM);
+        });
+      }
+      qEl.addEventListener('input', filter);
+      fEl.addEventListener('change', filter);
+    })();
+  </script>
+</BaseLayout>

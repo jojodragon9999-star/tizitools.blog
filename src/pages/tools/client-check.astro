@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { clients, brands } from '../../lib/data';
+
+const clientData = clients.map((c) => ({
+  id: c.clientId,
+  name: c.name,
+  platforms: c.supportedPlatforms,
+  archs: c.architectures,
+  minOS: c.minimumOS,
+  core: c.core,
+  formats: c.configFormats,
+  testStatus: c.testStatus,
+}));
+
+const brandData = brands.map((b) => ({
+  id: b.brandId,
+  name: b.name,
+  deliveryStatus: b.deliveryStatus,
+  raw: b.clientDeliveryRaw,
+}));
+---
+<BaseLayout
+  title="客户端适配查询 - 系统、CPU架构与服务交付方式兼容核对 | 梯子工具"
+  description="输入操作系统、CPU架构、目标客户端与机场品牌，分级判断软件安装条件、架构匹配、配置格式与服务交付方式兼容性。"
+  canonicalPath="/tools/client-check/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '客户端适配查询', url: '/tools/client-check/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:980px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 06 · 文档级适配核对</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">客户端适配查询</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      将“本机能安装软件”与“服务商是否提供订阅链接”拆开判断，避免先买套餐再发现不支持现有客户端。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:14px;margin-bottom:18px;">
+        <div>
+          <label>操作系统</label>
+          <select id="cc-os" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="Windows">Windows</option>
+            <option value="Android">Android</option>
+            <option value="iOS/iPadOS">iOS / iPadOS</option>
+            <option value="macOS">macOS</option>
+            <option value="Linux">Linux</option>
+            <option value="OpenWrt">OpenWrt</option>
+          </select>
+        </div>
+        <div>
+          <label>CPU 架构</label>
+          <select id="cc-arch" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="x64">x64 / AMD64</option>
+            <option value="arm64">ARM64 (Apple Silicon / Win ARM)</option>
+            <option value="arm64-v8a">arm64-v8a (现代 Android)</option>
+            <option value="armeabi-v7a">armeabi-v7a (旧 Android)</option>
+            <option value="aarch64">aarch64 (ARM 路由器)</option>
+            <option value="x86_64">x86_64 (软路由/Linux)</option>
+            <option value="unknown">不确定架构</option>
+          </select>
+        </div>
+        <div>
+          <label>客户端软件</label>
+          <select id="cc-client" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            {clientData.map((c) => <option value={c.id}>{c.name}</option>)}
+          </select>
+        </div>
+        <div>
+          <label>目标机场品牌（可选）</label>
+          <select id="cc-brand" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="">不限定具体品牌</option>
+            {brandData.map((b) => <option value={b.id}>{b.name}</option>)}
+          </select>
+        </div>
+      </div>
+
+      <div id="cc-out" style="background:var(--soft-gray);padding:20px;border-radius:16px;"></div>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ clientData, brandData }}>
+    (function () {
+      function run() {
+        const os = document.getElementById('cc-os').value;
+        const arch = document.getElementById('cc-arch').value;
+        const cid = document.getElementById('cc-client').value;
+        const bid = document.getElementById('cc-brand').value;
+        const c = clientData.find((x) => x.id === cid);
+        const b = brandData.find((x) => x.id === bid);
+        const out = document.getElementById('cc-out');
+        if (!c) return;
+
+        const platOk = c.platforms.includes(os);
+        const archOk = arch === 'unknown' ? null : c.archs.some((a) => a.toLowerCase() === arch.toLowerCase());
+        const blockedByBrand = b && b.deliveryStatus === 'NO_SUBSCRIPTION_LINK_STATED';
+
+        let grade = '资料待核实';
+        let badge = 'badge-yellow';
+        if (!platOk || archOk === false) { grade = '明确不支持'; badge = 'badge-accent'; }
+        else if (blockedByBrand) { grade = '部分符合（受品牌交付限制）'; badge = 'badge-accent'; }
+        else if (archOk === true) { grade = '条件符合（文档级，未实机测试）'; badge = 'badge-green'; }
+
+        out.innerHTML = `
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
+            <span class="badge ${badge}">${grade}</span>
+            <span class="badge badge-gray">实机测试状态：${c.testStatus}</span>
+          </div>
+          <ul style="margin:0;padding-left:1.2em;font-size:0.92rem;line-height:1.8;">
+            <li><strong>平台匹配：</strong>${platOk ? `档案收录 ${os} 支持（最低要求：${c.minOS[os] || '见官方页'}）` : `${c.name} 档案未列出 ${os} 平台支持（收录平台：${c.platforms.join(' / ')}）`}</li>
+            <li><strong>架构匹配：</strong>${archOk === true ? `${arch} 在常见发行架构中` : archOk === false ? `${arch} 不在常见发行架构（${c.archs.join(' / ')}）中` : `架构未指定，请核对 ${c.archs.join(' / ')}`}</li>
+            <li><strong>内核与配置格式：</strong>${c.core.join(' / ')} · ${c.formats.join(' / ')}</li>
+            <li><strong>服务商交付限制：</strong>${b ? `${b.name}：${b.raw || '资料未明确'}` : '未选定品牌；购前请核对服务商是否提供第三方订阅链接。'}</li>
+          </ul>`;
+      }
+      ['cc-os', 'cc-arch', 'cc-client', 'cc-brand'].forEach((id) => document.getElementById(id).addEventListener('change', run));
+      run();
+    })();
+  </script>
+</BaseLayout>

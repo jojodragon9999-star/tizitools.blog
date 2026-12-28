@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-28T08:44:50.720Z",
+  "studies": [
+    {
+      "researchId": "R01",
+      "status": "COMPLETED_SNAPSHOT",
+      "file": "research/results/r01-client-delivery.json",
+      "keyMetric": "13/34 (38.24%)"
+    },
+    {
+      "researchId": "R02",
+      "status": "COMPLETED_CALCULATED",
+      "file": "research/results/r02-traffic-multiplier.json",
+      "keyMetric": "60GB @ 1.5x => 40GB"
+    },
+    {
+      "researchId": "R03",
+      "status": "COMPLETED_CALCULATED",
+      "file": "research/results/r03-payment-cost.json",
+      "keyMetric": "3m ¥75 vs ¥96; 4m ¥100 vs ¥96"
+    },
+    {
+      "researchId": "R04",
+      "status": "COMPLETED_DOCS_ONLY",
+      "file": "research/results/r04-client-compatibility.json",
+      "keyMetric": "6 platforms x 28 clients (DOCS_ONLY)"
+    },
+    {
+      "researchId": "R05",
+      "status": "BASELINE_SNAPSHOT_ONLY",
+      "file": "research/results/r05-price-snapshot-2026-12-28.json",
+      "keyMetric": "263 baseline plans"
+    },
+    {
+      "researchId": "R06",
+      "status": "NOT_RUN",
+      "file": "research/results/r06-network-performance.json",
+      "keyMetric": "NOT_RUN (no fake speed data)"
+    }
+  ]
+}

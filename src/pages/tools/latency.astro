@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="延迟与抖动分析工具 - 中位数、P95与相邻绝对差计算 | 梯子工具"
+  description="输入用户自行采集的合法网络延迟样本（毫秒），本地计算有效样本数、中位数、平均值、P95、极值与抖动；超时与缺失值独立统计不当作0。"
+  canonicalPath="/tools/latency/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '延迟与抖动分析', url: '/tools/latency/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 10 · 延迟与抖动统计</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">延迟与抖动分析工具</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      输入你自行合法测得的延迟样本（逗号或空格分隔，支持 <code class="mono">timeout</code> 与 <code class="mono">-</code> 缺失标记）。超时与缺失值独立记录，绝不当作 0ms 拉低均值。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <label for="lat-input" style="display:block;font-weight:600;margin-bottom:8px;">延迟样本序列（单位 ms，示例输入可直接修改）</label>
+      <textarea id="lat-input" rows="3" class="mono" style="width:100%;padding:12px;border:1.5px solid var(--border-medium);border-radius:12px;">34, 38, 41, timeout, 36, 45, -, 52, 39, 40</textarea>
+      <div id="lat-out" style="margin-top:16px;background:var(--soft-gray);padding:20px;border-radius:16px;"></div>
+    </div>
+
+    <div class="card">
+      <p style="margin:0;font-size:0.9rem;">
+        <strong>抖动统计定义：</strong>本站采用相邻有效样本延迟差值的平均绝对值 <code class="mono">Jitter = Σ|Li - Li-1| / (N - 1)</code>。不同地区、运营商与时段测得的结果不可直接混在一起排名。
+      </p>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const inp = document.getElementById('lat-input');
+      const out = document.getElementById('lat-out');
+      function run() {
+        const tokens = inp.value.split(/[\s,，;；\n]+/).filter(Boolean);
+        const valid = [];
+        let timeout = 0, missing = 0;
+        for (const raw of tokens) {
+          const t = raw.toLowerCase();
+          if (t === '-' || t === 'null' || t === 'na') { missing++; continue; }
+          if (t === 'timeout' || t === '超时' || t === 'fail') { timeout++; continue; }
+          const n = Number(t.replace(/ms$/i, ''));
+          if (!Number.isFinite(n) || n < 0 || n > 60000) {
+            out.innerHTML = `<span style="color:#9C350D;">样本 “${raw}” 无效，请输入 0–60000 的毫秒数、timeout 或 -。</span>`;
+            return;
+          }
+          valid.push(n);
+        }
+        if (valid.length === 0) {
+          out.innerHTML = '暂无有效数字样本（超时与缺失不计为 0）。'; return;
+        }
+        const sorted = [...valid].sort((a, b) => a - b);
+        const mean = Math.round((valid.reduce((a, b) => a + b, 0) / valid.length) * 100) / 100;
+        const mid = Math.floor(sorted.length / 2);
+        const median = sorted.length % 2 === 1 ? sorted[mid] : Math.round(((sorted[mid - 1] + sorted[mid]) / 2) * 100) / 100;
+        const p95 = sorted[Math.min(sorted.length - 1, Math.ceil(sorted.length * 0.95) - 1)];
+        let jitter = null;
+        if (valid.length >= 2) {
+          let ds = 0;
+          for (let i = 1; i < valid.length; i++) ds += Math.abs(valid[i] - valid[i - 1]);
+          jitter = Math.round((ds / (valid.length - 1)) * 100) / 100;
+        }
+        out.innerHTML = `
+          <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(140px, 1fr));gap:12px;" class="mono">
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">有效样本</div><strong>${valid.length}</strong></div>
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">超时 / 缺失</div><strong>${timeout} / ${missing}</strong></div>
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">中位数</div><strong>${median} ms</strong></div>
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">平均值</div><strong>${mean} ms</strong></div>
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">P95</div><strong>${p95} ms</strong></div>
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">最小 / 最大</div><strong>${sorted[0]} / ${sorted[sorted.length - 1]} ms</strong></div>
+            <div><div style="font-size:0.78rem;color:var(--ink-secondary);">相邻抖动</div><strong>${jitter !== null ? jitter + ' ms' : '需≥2样本'}</strong></div>
+          </div>`;
+      }
+      inp.addEventListener('input', run);
+      run();
+    })();
+  </script>
+</BaseLayout>

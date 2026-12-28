@@ -1,0 +1,15 @@
+---
+import PillarPageView from '../../../components/content/PillarPageView.astro';
+import { getDeliveryStats } from '../../../lib/data';
+
+const stats = getDeliveryStats();
+---
+<PillarPageView
+  entryId="research-client-delivery"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '数据研究', url: '/research/' }, { name: 'R01 客户端交付方式调查', url: '/research/client-delivery/' }]}
+>
+  <div slot="before" style="margin-bottom:24px;padding:18px;background:var(--soft-gray);border-radius:16px;" data-pagefind-ignore>
+    <strong>实时复算数据摘要（来自 <code>src/data/brands/brands.json</code>）：</strong>
+    授权样本总数 <strong class="mono">{stats.total}</strong> 家 · 明确写有“不提供订阅链接” <strong class="mono">{stats.noSubCount}</strong> 家（<strong class="mono">{stats.ratioPercent}%</strong>）· 其余 <strong class="mono">{stats.otherCount}</strong> 家需逐一核验。
+  </div>
+</PillarPageView>

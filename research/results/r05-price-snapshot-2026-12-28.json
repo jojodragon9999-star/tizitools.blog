@@ -1,0 +1,11 @@
+{
+  "researchId": "R05",
+  "title": "长期价格变化研究（基线快照）",
+  "version": "2026-12-28-v1",
+  "snapshotDate": "2026-12-28",
+  "totalPlansRecorded": 263,
+  "personalPlans": 249,
+  "customPlans": 14,
+  "limitations": "首份基线快照，尚无历史对比曲线；禁止补造过去价格走势。",
+  "status": "BASELINE_SNAPSHOT_ONLY"
+}

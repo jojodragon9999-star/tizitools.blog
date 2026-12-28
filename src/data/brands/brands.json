@@ -1,0 +1,1499 @@
+[
+  {
+    "brandId": "kexinyun",
+    "slug": "kexinyun",
+    "name": "可信云",
+    "aliases": [
+      "KeXinYun",
+      "Kosing"
+    ],
+    "priorityRank": 1,
+    "isFirstRecommended": true,
+    "restoredInV1": false,
+    "foundedYear": 2024,
+    "lineTypeClaim": "全 IEPL 专线（另有一处介绍提及部分套餐含 IPLC，已登记冲突）",
+    "protocolClaim": "截图未明确（介绍文字提及 VLESS，已登记冲突）",
+    "multiplierClaim": "全节点 x1（品牌声明）",
+    "speedClaim": "标称单节点峰值最高 2.5Gbps，晚高峰不降速（品牌声明，非本站实测）",
+    "ipTypeClaim": "原生 IP（品牌声明）",
+    "deviceLimitClaim": "不限设备（品牌声明）",
+    "concurrencyLimitClaim": "多设备同时在线（具体并发上限待复核）",
+    "nodeCountClaim": "标称 60+ 节点（已列地区合计 57 个：香港20/台湾5/日本10/新加坡10/美国10/马来西亚2，已登记范围差异）",
+    "regionsClaim": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚"
+    ],
+    "clientDeliveryRaw": "截图写自研客户端；介绍文字另提及第三方订阅支持（格式与适用套餐未完整确认，已登记冲突）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "THIRD_PARTY_MENTIONED_CONFLICT",
+    "paymentMethodsClaim": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "CONFLICT",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-KEXINYUN-01",
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [
+      "CNF-001",
+      "CNF-002",
+      "CNF-003",
+      "CNF-004"
+    ],
+    "notes": [
+      "本站固定第一推荐展示位（属于展示策略，不代表客观性能或评分第一）",
+      "元旦优惠码 kexin888 折扣比例与有效期未完整确认；轻量不限时包明确不参与活动"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "muguang",
+    "slug": "muguang",
+    "name": "暮光加速",
+    "aliases": [
+      "Twilight"
+    ],
+    "priorityRank": 2,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述，待复核具体类型）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": "官方描述高速稳定",
+    "ipTypeClaim": "原生 IP（品牌声明）",
+    "deviceLimitClaim": "专属客户端使用（并发数未明确）",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端，下载登录即用；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "本站优先展示第 2 位",
+      "年付档流量约 70GB/月 需复核精确额度"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "weifeng",
+    "slug": "weifeng",
+    "name": "微风网络",
+    "aliases": [
+      "BreezeNet"
+    ],
+    "priorityRank": 3,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "IEPL 专线",
+    "protocolClaim": "VLESS",
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": "多地原生 IP 节点（品牌声明）",
+    "deviceLimitClaim": "专属客户端使用（并发数量未明确）",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端，下载登录即用；截图明确称不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "本站优先展示第 3 位"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "feimao",
+    "slug": "feimao",
+    "name": "飞猫云",
+    "aliases": [
+      "FlyCat"
+    ],
+    "priorityRank": 4,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线中转（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": "官方描述高速节点",
+    "ipTypeClaim": "原生 IP（品牌声明）",
+    "deviceLimitClaim": "专属客户端使用",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端，下载登录即用；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "本站优先展示第 4 位",
+      "含企业定制档 D月550/500，与个人套餐分离统计"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "dalaoyun",
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "aliases": [
+      "DaLaoYun"
+    ],
+    "priorityRank": 5,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料简述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": "专属客户端使用",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": false,
+    "eligibleForLowestPriceComparison": false,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "本站优先展示第 5 位",
+      "资料仅有起步描述（约月付 ¥19.99 / 150GB），不具备完整套餐表，不纳入精确最低价比较"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "firefly",
+    "slug": "firefly",
+    "name": "Firefly",
+    "aliases": [
+      "萤火虫"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "IPLC 专线",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": "官方描述全节点不限速",
+    "ipTypeClaim": "原生 IP（品牌声明）",
+    "deviceLimitClaim": "不限客户端及设备数量（品牌声明）",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "wuyou",
+    "slug": "wuyou",
+    "name": "无忧链接",
+    "aliases": [
+      "WorryFree"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "截图未明确（需核实是否为专线或中转）",
+    "protocolClaim": null,
+    "multiplierClaim": "官方描述全线节点无倍率",
+    "speedClaim": "官方描述不限速",
+    "ipTypeClaim": null,
+    "deviceLimitClaim": "官方描述不限设备数量",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "CONFLICT",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [
+      "CNF-005"
+    ],
+    "notes": [
+      "随心链接（疑似 ¥61）与忘忧链接（疑似 ¥77）截图价格识别不清，不得作为精确价格参与比较"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "shanyue",
+    "slug": "shanyue",
+    "name": "闪跃",
+    "aliases": [
+      "FlashLeap"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "纯 IPLC 专线",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": "官方描述晚高峰稳定、全节点不限速",
+    "ipTypeClaim": "原生 IP（品牌声明）",
+    "deviceLimitClaim": "专属客户端使用（并发数量未明确）",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端，下载登录即用；不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "lingmao",
+    "slug": "lingmao",
+    "name": "灵猫网络",
+    "aliases": [
+      "灵猫",
+      "Civet"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "中转优化线路（截图描述）",
+    "protocolClaim": null,
+    "multiplierClaim": "官方描述 1 倍",
+    "speedClaim": "官方描述不限速",
+    "ipTypeClaim": null,
+    "deviceLimitClaim": "官方描述不限设备",
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "kuajie",
+    "slug": "kuajie",
+    "name": "跨界云",
+    "aliases": [
+      "KuaJie"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线中转（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "weitu",
+    "slug": "weitu",
+    "name": "唯兔云",
+    "aliases": [
+      "V2Yun",
+      "Rabbit"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线中转（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "部分档位（如年付 ¥79.90 / ¥120 等）属于限量或节假日条件，购买前须核实当期库存与条件"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "u1s1",
+    "slug": "u1s1",
+    "name": "U1S1",
+    "aliases": [
+      "有一说一"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线节点（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "guangsu",
+    "slug": "guangsu",
+    "name": "光速云",
+    "aliases": [
+      "GSY"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线中转（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "sogo",
+    "slug": "sogo",
+    "name": "Sogo云",
+    "aliases": [
+      "SogoYun"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "月付 ¥150 档 1.1T 额度带问号，需复核精确额度"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "aliases": [
+      "XingDaoMeng"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "ermao",
+    "slug": "ermao",
+    "name": "二猫云",
+    "aliases": [
+      "2MaoYun"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "中转/专线（资料未完全区分）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "yifan",
+    "slug": "yifan",
+    "name": "一翻云",
+    "aliases": [
+      "1FlYun"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "月付 ¥95 档约 1.2T 额度带问号，需复核"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "quanqiu",
+    "slug": "quanqiu",
+    "name": "全球云",
+    "aliases": [
+      "GCVip"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "yinxingren",
+    "slug": "yinxingren",
+    "name": "隐形人",
+    "aliases": [
+      "Invisible"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "专属客户端；资料明确写有不提供订阅链接",
+    "explicitNoSubscriptionLink": true,
+    "deliveryStatus": "NO_SUBSCRIPTION_LINK_STATED",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "kuaili",
+    "slug": "kuaili",
+    "name": "快狸",
+    "aliases": [
+      "KuaiLi"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "中转/专线（待核实）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "liulian",
+    "slug": "liulian",
+    "name": "榴莲云",
+    "aliases": [
+      "LiuLianYun"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "中转/专线（待核实）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "月付 ¥100 档约 1000GB 需复核"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "shandianshu",
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "aliases": [
+      "ShanDianShu"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线中转（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "huanqiuti",
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "aliases": [
+      "HuanQiuTi"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "一次性 ¥86 档约 80GB 需复核"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "shenxing",
+    "slug": "shenxing",
+    "name": "神行",
+    "aliases": [
+      "ShenXing"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "CONFLICT",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [
+      "CNF-006"
+    ],
+    "notes": [
+      "优惠码线索 yjx888 与云界线相同，需分别核实品牌归属与适用条件",
+      "月付 ¥99 档约 1000GB 需复核"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "yunjiexian",
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "aliases": [
+      "YunJieXian"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "CONFLICT",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [
+      "CNF-006"
+    ],
+    "notes": [
+      "优惠码线索 yjx888 与神行相同，需分别核实",
+      "月付 ¥38.88 档约 300GB 需复核"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "yuzhou",
+    "slug": "yuzhou",
+    "name": "宇宙云",
+    "aliases": [
+      "YuZouCloud"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "feiv",
+    "slug": "feiv",
+    "name": "飞V",
+    "aliases": [
+      "FlyV"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "tiziyun",
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "aliases": [
+      "LadderCloud"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "lingdong",
+    "slug": "lingdong",
+    "name": "灵动云",
+    "aliases": [
+      "LingDong"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "sujie",
+    "slug": "sujie",
+    "name": "速界",
+    "aliases": [
+      "SpeedWorld"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "中转/专线（待核实）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "guangnianti",
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "aliases": [
+      "GuangNianTi",
+      "GNT"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": true,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "本轮已明确恢复纳入资料、套餐及适用比较范围",
+      "推广入口核验通过后才允许开放（当前 enabled=false）"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "langwang",
+    "slug": "langwang",
+    "name": "浪网",
+    "aliases": [
+      "WaveNet"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "bianyuan",
+    "slug": "bianyuan",
+    "name": "边缘节点",
+    "aliases": [
+      "EdgeNode",
+      "Lonka"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "中转/专线（待核实）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": null,
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "CONFLICT",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [
+      "CNF-007"
+    ],
+    "notes": [
+      "多档价格含起步标识“+”，不得作为固定成交价",
+      "不同套餐存在不同优惠码线索（by668 / xk808），不得统一套用"
+    ],
+    "observedAt": "2026-12-28"
+  },
+  {
+    "brandId": "jilian",
+    "slug": "jilian",
+    "name": "极连云",
+    "aliases": [
+      "JiLianYun"
+    ],
+    "priorityRank": null,
+    "isFirstRecommended": false,
+    "restoredInV1": false,
+    "foundedYear": null,
+    "lineTypeClaim": "专线线路（资料描述）",
+    "protocolClaim": null,
+    "multiplierClaim": null,
+    "speedClaim": null,
+    "ipTypeClaim": null,
+    "deviceLimitClaim": null,
+    "concurrencyLimitClaim": null,
+    "nodeCountClaim": null,
+    "regionsClaim": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clientDeliveryRaw": "资料未明确是否提供第三方订阅链接（待核实）",
+    "explicitNoSubscriptionLink": false,
+    "deliveryStatus": "UNSPECIFIED_IN_SOURCE",
+    "paymentMethodsClaim": [],
+    "refundPolicyClaim": "资料记录不接受退款（需复核正式服务条款）",
+    "hasCompletePlanTable": true,
+    "eligibleForLowestPriceComparison": true,
+    "sourceType": "BRAND_CLAIM",
+    "verificationStatus": "UNVERIFIED",
+    "availabilityStatus": "UNVERIFIED_FROM_SOURCE",
+    "evidenceIds": [
+      "EV-BRANDS-V22"
+    ],
+    "conflictIds": [],
+    "notes": [
+      "部分一次性套餐资料注明允许付费手动重置",
+      "资料记录不接受退款，需复核正式条款"
+    ],
+    "observedAt": "2026-12-28"
+  }
+]

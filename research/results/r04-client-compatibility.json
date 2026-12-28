@@ -1,0 +1,15 @@
+{
+  "researchId": "R04",
+  "title": "客户端与系统版本兼容性矩阵",
+  "version": "1.0.0",
+  "testStatus": "DOCS_ONLY",
+  "platformCounts": {
+    "Windows": 10,
+    "Android": 9,
+    "iOS/iPadOS": 11,
+    "macOS": 13,
+    "Linux": 8,
+    "OpenWrt": 4
+  },
+  "status": "COMPLETED_DOCS_ONLY"
+}

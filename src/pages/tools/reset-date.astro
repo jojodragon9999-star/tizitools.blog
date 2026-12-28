@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="流量重置日计算器 - 滚动30天、月末与到期日核对 | 梯子工具"
+  description="计算机场套餐下一次流量刷新日期，支持每月固定日、购买日、滚动30天与一次性包，自动处理2月短月份与套餐到期早于重置日。"
+  canonicalPath="/tools/reset-date/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '流量重置日计算器', url: '/tools/reset-date/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 11 · UTC+8 日历演算</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">流量重置日计算器</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      区分套餐“到期日”与“每月流量重置日”。默认按 Asia/Kuala_Lumpur (UTC+8) 计算，遇到 2 月或 30 天短月份自动顺应月末；缺少明确规则时禁止猜测。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:14px;margin-bottom:18px;">
+        <div>
+          <label>重置规则</label>
+          <select id="r-rule" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="rolling_30d">每 30 天滚动刷新（如可信云年付/月付）</option>
+            <option value="monthly_fixed_day">每月固定日期重置</option>
+            <option value="purchase_day_monthly">按购买日每月重置</option>
+            <option value="one_time">一次性流量包（不重置）</option>
+            <option value="unknown">服务商未明确规则</option>
+          </select>
+        </div>
+        <div><label>当前日期（UTC+8）</label><input id="r-ref" type="date" value="2026-12-28" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>购买日 / 上次刷新日</label><input id="r-buy" type="date" value="2026-12-05" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>固定日（1–31）</label><input id="r-day" type="number" min="1" max="31" value="31" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>套餐到期日（可选）</label><input id="r-exp" type="date" value="2027-01-03" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+      </div>
+
+      <div style="background:var(--soft-gray);padding:20px;border-radius:16px;">
+        <div style="font-size:0.82rem;color:var(--ink-secondary);">下次预计刷新日期</div>
+        <div id="r-out" class="mono" style="font-size:2rem;font-weight:800;margin:6px 0;">2027-01-04</div>
+        <div id="r-note" style="font-size:0.9rem;color:#9C350D;"></div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      function daysInMonth(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+      function fmt(ms) {
+        const d = new Date(ms);
+        return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
+      }
+      function parse(s) {
+        if (!s) return null;
+        const [y, m, d] = s.split('-').map(Number);
+        if (!y || !m || !d) return null;
+        return { y, m, d, ms: Date.UTC(y, m - 1, d) };
+      }
+      function run() {
+        const rule = document.getElementById('r-rule').value;
+        const out = document.getElementById('r-out');
+        const note = document.getElementById('r-note');
+        if (rule === 'unknown') { out.textContent = '无法判断'; note.textContent = '缺少明确重置规则时禁止猜测，请查阅服务商后台说明。'; return; }
+        if (rule === 'one_time') { out.textContent = '不自动重置'; note.textContent = '一次性流量包总流量用完即止。'; return; }
+        const ref = parse(document.getElementById('r-ref').value);
+        const buy = parse(document.getElementById('r-buy').value);
+        const exp = parse(document.getElementById('r-exp').value);
+        if (!ref) { out.textContent = '日期无效'; return; }
+
+        let nextMs;
+        if (rule === 'rolling_30d') {
+          if (!buy) { out.textContent = '请填写购买日'; return; }
+          const k = Math.max(1, Math.floor((ref.ms - buy.ms) / (30 * 86400000)) + 1);
+          nextMs = buy.ms + k * 30 * 86400000;
+        } else {
+          const targetDay = rule === 'purchase_day_monthly' ? (buy ? buy.d : 1) : Number(document.getElementById('r-day').value || 1);
+          const thisM = Date.UTC(ref.y, ref.m - 1, Math.min(targetDay, daysInMonth(ref.y, ref.m)));
+          if (thisM > ref.ms) nextMs = thisM;
+          else {
+            const ny = ref.m === 12 ? ref.y + 1 : ref.y;
+            const nm = ref.m === 12 ? 1 : ref.m + 1;
+            nextMs = Date.UTC(ny, nm - 1, Math.min(targetDay, daysInMonth(ny, nm)));
+          }
+        }
+        const nextStr = fmt(nextMs);
+        const daysLeft = Math.round((nextMs - ref.ms) / 86400000);
+        out.textContent = `${nextStr}（约 ${daysLeft} 天后）`;
+        if (exp && exp.ms < nextMs) {
+          note.textContent = `提醒：套餐到期日（${document.getElementById('r-exp').value}）早于下一次重置日（${nextStr}），到期前不会再次刷新。`;
+        } else {
+          note.textContent = '已按 UTC+8 日历日核算，短月份自动顺应月末最后一天。';
+        }
+      }
+      ['r-rule', 'r-ref', 'r-buy', 'r-day', 'r-exp'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', run);
+        document.getElementById(id).addEventListener('change', run);
+      });
+      run();
+    })();
+  </script>
+</BaseLayout>

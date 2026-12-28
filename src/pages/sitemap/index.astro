@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { brands, clients } from '../../lib/data';
+---
+<BaseLayout
+  title="HTML 网站地图 - 全站目录索引 | 梯子工具"
+  description="梯子工具完整 HTML 网站地图，涵盖 12 项工具、核心旗舰专题、R01–R06 研究、34 家品牌档案与 28 款客户端档案。"
+  canonicalPath="/sitemap/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: 'HTML 网站地图', url: '/sitemap/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:0 0 24px;">HTML 网站地图</h1>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:24px;">
+      <div class="card">
+        <h2 style="margin-top:0;font-size:1.1rem;">核心专题与支柱</h2>
+        <ul class="footer-list">
+          <li><a href="/">首页</a></li>
+          <li><a href="/recommend/">梯子推荐与多设备选型 (S++)</a></li>
+          <li><a href="/airports/">机场推荐与评估 (S+)</a></li>
+          <li><a href="/traffic/">机场流量与倍率指南 (S++)</a></li>
+          <li><a href="/plans/">机场套餐怎么选 (S++)</a></li>
+          <li><a href="/plans/payment-cycle/">付款周期对比 (S+)</a></li>
+          <li><a href="/clients/">全平台客户端大全 (S++)</a></li>
+          <li><a href="/clash/">Clash 与 Mihomo 教程 (S++)</a></li>
+          <li><a href="/fix/">机场故障排查中心 (S++)</a></li>
+          <li><a href="/guides/">使用指南总览</a></li>
+          <li><a href="/compare/">横向比较中心</a></li>
+          <li><a href="/learn/">网络基础百科</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;font-size:1.1rem;">12 项本地实用工具</h2>
+        <ul class="footer-list">
+          <li><a href="/tools/">工具箱总览</a></li>
+          <li><a href="/tools/traffic/">流量需求计算器</a></li>
+          <li><a href="/tools/multiplier/">节点倍率计算器</a></li>
+          <li><a href="/tools/mixed-multiplier/">混合倍率计算器</a></li>
+          <li><a href="/tools/plan-cost/">套餐成本计算器</a></li>
+          <li><a href="/tools/one-time-data/">一次性流量计算器</a></li>
+          <li><a href="/tools/reset-date/">流量重置日计算器</a></li>
+          <li><a href="/tools/client-check/">客户端适配查询</a></li>
+          <li><a href="/tools/brand-client/">品牌交付方式查询</a></li>
+          <li><a href="/tools/compare/">品牌套餐客观对比</a></li>
+          <li><a href="/tools/latency/">延迟与抖动分析</a></li>
+          <li><a href="/tools/diagnosis/">网络故障诊断助手</a></li>
+          <li><a href="/tools/purchase-check/">购买前检查工具</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;font-size:1.1rem;">34 家品牌档案</h2>
+        <ul class="footer-list" style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
+          {brands.map((b) => <li><a href={`/brands/${b.slug}/`}>{b.name}</a></li>)}
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;font-size:1.1rem;">28 款客户端与 6 大平台</h2>
+        <ul class="footer-list" style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
+          <li><a href="/clients/windows/">Windows</a></li>
+          <li><a href="/clients/android/">Android</a></li>
+          <li><a href="/clients/ios/">iOS/iPadOS</a></li>
+          <li><a href="/clients/macos/">macOS</a></li>
+          <li><a href="/clients/linux/">Linux</a></li>
+          <li><a href="/clients/openwrt/">OpenWrt</a></li>
+          {clients.map((c) => <li><a href={`/clients/${c.slug}/`}>{c.name}</a></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

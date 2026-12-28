@@ -1,0 +1,38 @@
+---
+import { getEntry, render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+interface Props {
+  entryId: string;
+  breadcrumbs: Array<{ name: string; url: string }>;
+}
+
+const { entryId, breadcrumbs } = Astro.props;
+const entry = await getEntry('pillars', entryId);
+if (!entry) {
+  throw new Error(`Missing pillar content entry: ${entryId}`);
+}
+const { Content, headings } = await render(entry);
+const d = entry.data;
+---
+<ArticleLayout
+  title={d.title}
+  seoTitle={d.seoTitle}
+  description={d.description}
+  canonicalPath={d.canonicalPath}
+  directAnswer={d.directAnswer}
+  contentGrade={d.contentGrade}
+  topicLevel={d.topicLevel}
+  updatedAt={d.updatedAt}
+  evidenceIds={d.evidenceIds}
+  breadcrumbs={breadcrumbs}
+  headings={headings}
+  parentLink={d.parentTitle && d.parentHref ? { title: d.parentTitle, href: d.parentHref } : undefined}
+  relatedTools={d.relatedTools}
+  nextSteps={d.nextSteps}
+  limitations={d.limitations}
+>
+  <slot name="before" />
+  <Content />
+  <slot name="after" />
+</ArticleLayout>

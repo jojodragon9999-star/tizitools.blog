@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const tools = [
+  { num: '01', title: '流量需求计算器', href: '/tools/traffic/', group: '流量与倍率', desc: '支持日均、工作日/休息日、多设备独立用量与自定义冗余预留。' },
+  { num: '02', title: '节点倍率计算器', href: '/tools/multiplier/', group: '流量与倍率', desc: '实际传输换算计费量、额度反推可传输量，自动拦截已计费重复乘倍率。' },
+  { num: '03', title: '混合倍率计算器', href: '/tools/mixed-multiplier/', group: '流量与倍率', desc: '多组流量或占比加权核算，还原 1x / 1.5x / 2x 混合使用的真实加权倍率。' },
+  { num: '04', title: '套餐成本计算器', href: '/tools/plan-cost/', group: '费用与周期', desc: '分离实付首付与月均折算，核算指定使用月数下的总现金支出。' },
+  { num: '05', title: '一次性流量计算器', href: '/tools/one-time-data/', group: '费用与周期', desc: '按一次性总额度计算名义单价与预计可用周期，不混入月付折算。' },
+  { num: '06', title: '客户端适配查询', href: '/tools/client-check/', group: '客户端与交付', desc: '结合系统、CPU 架构与服务商交付方式分级输出适配结论。' },
+  { num: '07', title: '品牌交付方式查询', href: '/tools/brand-client/', group: '客户端与交付', desc: '覆盖 34 家授权品牌（含光年梯），速查专属客户端与订阅说明。' },
+  { num: '08', title: '品牌套餐客观对比', href: '/tools/compare/', group: '费用与周期', desc: '自选 2–4 家品牌同口径对比首付、月均、额度与证据状态，独立于推广顺位。' },
+  { num: '09', title: '网络故障诊断助手', href: '/tools/diagnosis/', group: '诊断与排错', desc: '本地规则决策树分步排查订阅导入失败、超时与异常扣量，不收集隐私。' },
+  { num: '10', title: '延迟与抖动分析', href: '/tools/latency/', group: '诊断与排错', desc: '输入合法测速样本计算中位数、均值、P95 与相邻绝对差抖动。' },
+  { num: '11', title: '流量重置日计算器', href: '/tools/reset-date/', group: '流量与倍率', desc: '支持固定日、购买日、滚动 30 天与一次性包，自动处理短月份与到期先于刷新。' },
+  { num: '12', title: '购买前检查工具', href: '/tools/purchase-check/', group: '消费决策', desc: '9 项购前风险自查，输出未确认事项清单，不构成官方安全认证。' },
+];
+---
+<BaseLayout
+  title="工具箱 - 12 项本地机场流量、成本与客户端诊断工具 | 梯子工具"
+  description="梯子工具完整工具箱：全部 12 项工具默认在浏览器本地运行，无需粘贴订阅链接，支持流量倍率、混合倍率、套餐首付成本、客户端适配与故障诊断。"
+  canonicalPath="/tools/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <div style="max-width:760px;margin-bottom:32px;">
+      <span class="badge badge-yellow mono">12 LOCAL TOOLS · 零上传本地计算</span>
+      <h1 style="font-size:clamp(1.9rem, 3.6vw, 2.6rem);margin:12px 0;">梯子工具箱：算清流量、费用与设备兼容</h1>
+      <p style="font-size:1.04rem;color:var(--ink-secondary);margin:0;">
+        所有计算与查询均在浏览器本地完成，不收集订阅地址、账号或个人配置。每项工具均公开计算公式、输入边界与局限说明，并关联完整知识专题。
+      </p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:18px;">
+      {tools.map((t) => (
+        <a href={t.href} class="card" style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="badge badge-gray">{t.group}</span>
+            <span class="mono" style="font-size:0.8rem;color:var(--ink-secondary);">TOOL {t.num}</span>
+          </div>
+          <h2 style="margin:0;font-size:1.18rem;">{t.title} →</h2>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);line-height:1.65;">{t.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

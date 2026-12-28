@@ -1,0 +1,30 @@
+---
+import PillarPageView from '../../components/content/PillarPageView.astro';
+import { clients } from '../../lib/data';
+---
+<PillarPageView
+  entryId="clients"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '全平台客户端大全', url: '/clients/' }]}
+>
+  <div slot="after" style="margin-top:32px;" data-pagefind-ignore>
+    <h2>28 款代理客户端结构化总表（6 大平台）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>软件名称</th><th>支持平台</th><th>底层内核</th><th>许可模式</th><th>档案</th></tr>
+        </thead>
+        <tbody>
+          {clients.map((c) => (
+            <tr>
+              <td><strong>{c.name}</strong>{c.aliases.length > 0 ? ` (${c.aliases[0]})` : ''}</td>
+              <td>{c.supportedPlatforms.join(' / ')}</td>
+              <td>{c.core.join(' / ')}</td>
+              <td>{c.paidApp ? '商业付费授权' : c.license}</td>
+              <td><a href={`/clients/${c.slug}/`} style="font-weight:600;">查看档案 →</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</PillarPageView>

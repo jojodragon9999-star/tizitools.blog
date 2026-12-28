@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const scenarios = [
+  { label: '情景 A：100% 使用 1x 节点', weighted: '1.00x', q60: '60.00 GB', q150: '150.00 GB', q300: '300.00 GB' },
+  { label: '情景 B：75% 使用 1x + 25% 使用 2x', weighted: '1.25x', q60: '48.00 GB', q150: '120.00 GB', q300: '240.00 GB' },
+  { label: '情景 C：50% 使用 1x + 50% 使用 2x', weighted: '1.50x', q60: '40.00 GB', q150: '100.00 GB', q300: '200.00 GB' },
+  { label: '情景 D：100% 使用 1.5x 节点', weighted: '1.50x', q60: '40.00 GB', q150: '100.00 GB', q300: '200.00 GB' },
+  { label: '情景 E：100% 使用 2x 节点', weighted: '2.00x', q60: '30.00 GB', q150: '75.00 GB', q300: '150.00 GB' },
+];
+---
+<BaseLayout
+  title="R02 研究：流量倍率与实际可传输额度情景演算 | 梯子工具"
+  description="通过可复算的加权倍率公式，定量对比 60GB、150GB 与 300GB 套餐在 1x、1.25x、1.5x 与 2x 混合使用情景下的真实可传输上限。"
+  canonicalPath="/research/traffic-multiplier/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '数据研究', url: '/research/' }, { name: 'R02 流量倍率演算', url: '/research/traffic-multiplier/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-dark mono">R02 · CALCULATED 公式演算数据集</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">流量倍率与实际可传输额度情景演算</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      核心结论：在 60GB 标称额度下，全部使用 1x 节点可实际传输 60GB；当 1x 与 2x 节点各占实际传输量 50% 时，加权倍率为 1.5x，实际可传输降至 40GB；全部使用 2x 节点仅可传输 30GB。本数据集严格为数学公式演算，非真实网络测速。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>混合使用情景</th><th>加权倍率 M</th><th>60GB 额度可传</th><th>150GB 额度可传</th><th>300GB 额度可传</th></tr>
+        </thead>
+        <tbody>
+          {scenarios.map((s) => (
+            <tr>
+              <td><strong>{s.label}</strong></td>
+              <td class="mono">{s.weighted}</td>
+              <td class="mono">{s.q60}</td>
+              <td class="mono">{s.q150}</td>
+              <td class="mono">{s.q300}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:24px;">
+      <h2 style="margin-top:0;font-size:1.15rem;">复算公式与命令</h2>
+      <p style="font-size:0.92rem;">加权倍率 <code class="mono">M = Σ(Wi × Mi)</code>，实际可传输量 <code class="mono">T = Quota ÷ M</code>。工程内复算命令：<code class="mono">npm run research:recalculate</code>。</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="/tools/mixed-multiplier/?quota=60&w1=50&m1=1&w2=50&m2=2" class="btn btn-primary btn-sm">带入混合倍率计算器复算 →</a>
+        <a href="/traffic/" class="btn btn-secondary btn-sm">阅读机场流量完整指南</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

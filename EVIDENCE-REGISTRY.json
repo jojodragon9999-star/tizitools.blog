@@ -1,0 +1,29 @@
+[
+  {
+    "evidenceId": "EV-KEXINYUN-01",
+    "sourceId": "SRC-KEXINYUN-V1",
+    "title": "可信云重点品牌资料（2026-12-26）",
+    "sourceType": "BRAND_CLAIM",
+    "observedAt": "2026-12-26",
+    "publicationPermission": "SANITIZED_FACTS_ONLY",
+    "notes": "含六档套餐、地区节点、优惠码线索与介绍文字，存在协议/线路/节点数/客户端4项内部冲突已登记"
+  },
+  {
+    "evidenceId": "EV-BRANDS-V22",
+    "sourceId": "SRC-BRANDS-V2.2",
+    "title": "推广机场品牌清单 V2.2（2026-12-28）",
+    "sourceType": "USER_PROVIDED",
+    "observedAt": "2026-12-28",
+    "publicationPermission": "SANITIZED_FACTS_ONLY",
+    "notes": "覆盖 34 家品牌档案、初始价格线索、客户端交付描述与 22 条优惠线索；非实时在售核验"
+  },
+  {
+    "evidenceId": "EV-CLIENTS-V20",
+    "sourceId": "SRC-CLIENTS-V2.0",
+    "title": "通用机场代理客户端大全知识库 V2.0（2026-12-22）",
+    "sourceType": "USER_PROVIDED",
+    "observedAt": "2026-12-22",
+    "publicationPermission": "SANITIZED_FACTS_ONLY",
+    "notes": "覆盖 6 大平台与 28 款软件档案；具体版本与商店可用性仍需逐版本核验"
+  }
+]

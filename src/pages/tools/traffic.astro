@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="流量需求计算器 - 按日常与多设备估算周期计费流量 | 梯子工具"
+  description="按日均传输量、工作日/休息日或各设备独立用量估算机场周期实际传输量与计费流量，支持自定义预留比例，避免多设备重复乘法。"
+  canonicalPath="/tools/traffic/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '流量需求计算器', url: '/tools/traffic/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 01 · 本地离线计算</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">机场流量需求计算器</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      根据日均传输量、周期天数、设备数量、节点倍率与冗余预留，估算每月需要购买的套餐额度。若输入值已汇总全部设备，请勾选“已含全部设备总量”以避免重复乘设备数。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:28px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));gap:16px;margin-bottom:18px;">
+        <div>
+          <label for="t1-daily" style="display:block;font-weight:600;margin-bottom:6px;">日均实际传输量（GB/天）</label>
+          <input id="t1-daily" type="number" min="0" max="10000" step="0.5" value="2.5" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+        <div>
+          <label for="t1-days" style="display:block;font-weight:600;margin-bottom:6px;">周期天数（天）</label>
+          <input id="t1-days" type="number" min="1" max="366" step="1" value="30" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+        <div>
+          <label for="t1-dev" style="display:block;font-weight:600;margin-bottom:6px;">设备数量（台）</label>
+          <input id="t1-dev" type="number" min="1" max="500" step="1" value="2" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+        <div>
+          <label for="t1-mult" style="display:block;font-weight:600;margin-bottom:6px;">节点计费倍率</label>
+          <input id="t1-mult" type="number" min="0" max="100" step="0.1" value="1" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+        <div>
+          <label for="t1-res" style="display:block;font-weight:600;margin-bottom:6px;">自定义预留比例（%）</label>
+          <input id="t1-res" type="number" min="0" max="200" step="5" value="20" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+      </div>
+
+      <label style="display:flex;align-items:center;gap:8px;margin-bottom:18px;font-size:0.92rem;cursor:pointer;">
+        <input id="t1-total-chk" type="checkbox" checked />
+        <span>我填写的日均传输量<strong>已包含全部设备总量</strong>（不重复乘以设备数）</span>
+      </label>
+
+      <div style="background:var(--soft-gray);padding:20px;border-radius:18px;display:grid;grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));gap:16px;">
+        <div>
+          <div style="font-size:0.82rem;color:var(--ink-secondary);">周期实际传输量</div>
+          <div id="t1-actual" class="mono" style="font-size:1.8rem;font-weight:800;">75 GB</div>
+        </div>
+        <div>
+          <div style="font-size:0.82rem;color:var(--ink-secondary);">预计后台计费量</div>
+          <div id="t1-billed" class="mono" style="font-size:1.8rem;font-weight:800;color:#9C350D;">75 GB</div>
+        </div>
+        <div>
+          <div style="font-size:0.82rem;color:var(--ink-secondary);">含预留建议额度</div>
+          <div id="t1-rec" class="mono" style="font-size:1.8rem;font-weight:800;color:#214E38;">90 GB</div>
+        </div>
+      </div>
+      <div id="t1-msg" style="margin-top:12px;font-size:0.85rem;color:var(--ink-secondary);"></div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;font-size:1.2rem;">公式与边界说明</h2>
+      <p style="font-size:0.92rem;">周期实际传输量 = 日均传输量 × 周期天数 ×（若未汇总总量则 × 设备数）；预计计费量 = 周期实际传输量 × 节点倍率；预留比例仅为用户自定义冗余假设，并非服务商额外扣费。</p>
+      <p style="font-size:0.92rem;margin-bottom:0;">延伸阅读：<a href="/traffic/" style="text-decoration:underline;color:#B43D0E;">机场流量怎么算完整指南</a> · <a href="/tools/mixed-multiplier/" style="text-decoration:underline;color:#B43D0E;">多倍率混合计算器</a> · <a href="/plans/" style="text-decoration:underline;color:#B43D0E;">机场套餐怎么选</a></p>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const ids = ['t1-daily', 't1-days', 't1-dev', 't1-mult', 't1-res', 't1-total-chk'];
+      function calc() {
+        const daily = Number(document.getElementById('t1-daily').value);
+        const days = Number(document.getElementById('t1-days').value);
+        const dev = Number(document.getElementById('t1-dev').value);
+        const mult = Number(document.getElementById('t1-mult').value);
+        const res = Number(document.getElementById('t1-res').value);
+        const isTotal = document.getElementById('t1-total-chk').checked;
+        const msg = document.getElementById('t1-msg');
+        if (!Number.isFinite(daily) || daily < 0 || !Number.isFinite(days) || days <= 0 || days > 366 || !Number.isFinite(mult) || mult < 0 || mult > 100 || !Number.isFinite(res) || res < 0 || res > 200) {
+          msg.textContent = '输入超出有效范围，请检查各数值。';
+          return;
+        }
+        const factor = isTotal ? 1 : Math.max(1, dev);
+        const actual = Math.round(daily * days * factor * 100) / 100;
+        const billed = Math.round(actual * mult * 100) / 100;
+        const rec = Math.round(billed * (1 + res / 100) * 100) / 100;
+        document.getElementById('t1-actual').textContent = actual + ' GB';
+        document.getElementById('t1-billed').textContent = billed + ' GB';
+        document.getElementById('t1-rec').textContent = rec + ' GB';
+        msg.textContent = isTotal ? '已按“输入值含全部设备总量”计算，未重复乘设备数。' : `已按 ${factor} 台设备分别累计实际传输量。`;
+      }
+      ids.forEach((id) => document.getElementById(id).addEventListener('input', calc));
+      document.getElementById('t1-total-chk').addEventListener('change', calc);
+      calc();
+    })();
+  </script>
+</BaseLayout>

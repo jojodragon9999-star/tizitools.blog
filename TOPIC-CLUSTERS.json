@@ -1,0 +1,1031 @@
+{
+  "generatedAt": "2026-12-28T08:44:52.441Z",
+  "totalKeywords": 3109,
+  "totalClusters": 82,
+  "clusters": [
+    {
+      "clusterId": "CLU-FIX",
+      "canonicalURL": "/fix/",
+      "intent": "troubleshooting",
+      "count": 109,
+      "samples": [
+        "机场故障排查",
+        "Windows 11 订阅导入失败 怎么排查",
+        "Windows 11 订阅更新报错 怎么排查",
+        "Windows 11 节点全部超时 怎么排查",
+        "Windows 11 间歇断流 怎么排查"
+      ]
+    },
+    {
+      "clusterId": "CLU-TOOL-DIAG",
+      "canonicalURL": "/tools/diagnosis/",
+      "intent": "troubleshooting",
+      "count": 108,
+      "samples": [
+        "Windows 11 机场订阅导入失败解决办法",
+        "Windows 11 机场订阅更新报错解决办法",
+        "Windows 11 机场节点全部超时解决办法",
+        "Windows 11 机场间歇断流解决办法",
+        "Windows 11 机场DNS无法解析解决办法"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-HIDDIFY",
+      "canonicalURL": "/clients/hiddify/",
+      "intent": "informational",
+      "count": 80,
+      "samples": [
+        "Hiddify Windows 官方下载渠道",
+        "Hiddify Windows 安装前检查",
+        "Hiddify Windows 导入订阅失败",
+        "Hiddify Windows 内核版本核对",
+        "Hiddify Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-RECOMMEND",
+      "canonicalURL": "/recommend/",
+      "intent": "commercial",
+      "count": 74,
+      "samples": [
+        "梯子推荐",
+        "多设备梯子怎么选",
+        "15元以内 ChatGPT办公 梯子怎么选",
+        "20元左右 ChatGPT办公 梯子怎么选",
+        "25元档 ChatGPT办公 梯子怎么选"
+      ]
+    },
+    {
+      "clusterId": "CLU-AIRPORTS",
+      "canonicalURL": "/airports/",
+      "intent": "commercial",
+      "count": 74,
+      "samples": [
+        "机场推荐",
+        "机场怎么选择",
+        "15元以内 ChatGPT办公 机场推荐对比",
+        "20元左右 ChatGPT办公 机场推荐对比",
+        "25元档 ChatGPT办公 机场推荐对比"
+      ]
+    },
+    {
+      "clusterId": "CLU-TRAFFIC",
+      "canonicalURL": "/traffic/",
+      "intent": "informational",
+      "count": 67,
+      "samples": [
+        "机场流量怎么算",
+        "机场40GB流量0.5倍倍率实际可传多少",
+        "机场40GB流量1倍倍率实际可传多少",
+        "机场40GB流量1.5倍倍率实际可传多少",
+        "机场40GB流量2倍倍率实际可传多少"
+      ]
+    },
+    {
+      "clusterId": "CLU-TOOL-MULT",
+      "canonicalURL": "/tools/multiplier/",
+      "intent": "tool",
+      "count": 67,
+      "samples": [
+        "机场倍率计算器",
+        "40GB走0.5倍节点能用多少",
+        "40GB走1倍节点能用多少",
+        "40GB走1.5倍节点能用多少",
+        "40GB走2倍节点能用多少"
+      ]
+    },
+    {
+      "clusterId": "CLU-TOOL-MIXED",
+      "canonicalURL": "/tools/mixed-multiplier/",
+      "intent": "tool",
+      "count": 67,
+      "samples": [
+        "混合倍率计算器",
+        "40GB套餐一半1倍一半0.5倍怎么算",
+        "40GB套餐一半1倍一半1倍怎么算",
+        "40GB套餐一半1倍一半1.5倍怎么算",
+        "40GB套餐一半1倍一半2倍怎么算"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-FLCLASH",
+      "canonicalURL": "/clients/flclash/",
+      "intent": "informational",
+      "count": 64,
+      "samples": [
+        "FlClash Windows 官方下载渠道",
+        "FlClash Windows 安装前检查",
+        "FlClash Windows 导入订阅失败",
+        "FlClash Windows 内核版本核对",
+        "FlClash Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-KARING",
+      "canonicalURL": "/clients/karing/",
+      "intent": "informational",
+      "count": 64,
+      "samples": [
+        "Karing Windows 官方下载渠道",
+        "Karing Windows 安装前检查",
+        "Karing Windows 导入订阅失败",
+        "Karing Windows 内核版本核对",
+        "Karing Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-CLASH-MI",
+      "canonicalURL": "/clients/clash-mi/",
+      "intent": "informational",
+      "count": 64,
+      "samples": [
+        "Clash Mi Windows 官方下载渠道",
+        "Clash Mi Windows 安装前检查",
+        "Clash Mi Windows 导入订阅失败",
+        "Clash Mi Windows 内核版本核对",
+        "Clash Mi Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-TOOL-TRAFFIC",
+      "canonicalURL": "/tools/traffic/",
+      "intent": "tool",
+      "count": 49,
+      "samples": [
+        "机场流量计算器",
+        "ChatGPT办公 月付 流量够不够用",
+        "ChatGPT办公 季付 流量够不够用",
+        "ChatGPT办公 年付 流量够不够用",
+        "ChatGPT办公 一次性不限时 流量够不够用"
+      ]
+    },
+    {
+      "clusterId": "CLU-PLANS",
+      "canonicalURL": "/plans/",
+      "intent": "commercial",
+      "count": 49,
+      "samples": [
+        "机场套餐怎么选",
+        "ChatGPT办公选月付机场套餐怎么算",
+        "ChatGPT办公选季付机场套餐怎么算",
+        "ChatGPT办公选年付机场套餐怎么算",
+        "ChatGPT办公选一次性不限时机场套餐怎么算"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-KEXINYUN",
+      "canonicalURL": "/brands/kexinyun/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "可信云套餐价格",
+        "可信云 套餐价格 怎么选",
+        "可信云年付划算吗",
+        "可信云 年付划算吗 怎么选",
+        "可信云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-GUANGNIANTI",
+      "canonicalURL": "/brands/guangnianti/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "光年梯套餐价格",
+        "光年梯 套餐价格 怎么选",
+        "光年梯年付划算吗",
+        "光年梯 年付划算吗 怎么选",
+        "光年梯月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-MUGUANG",
+      "canonicalURL": "/brands/muguang/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "暮光加速套餐价格",
+        "暮光加速 套餐价格 怎么选",
+        "暮光加速年付划算吗",
+        "暮光加速 年付划算吗 怎么选",
+        "暮光加速月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-WEIFENG",
+      "canonicalURL": "/brands/weifeng/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "微风网络套餐价格",
+        "微风网络 套餐价格 怎么选",
+        "微风网络年付划算吗",
+        "微风网络 年付划算吗 怎么选",
+        "微风网络月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-FEIMAO",
+      "canonicalURL": "/brands/feimao/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "飞猫云套餐价格",
+        "飞猫云 套餐价格 怎么选",
+        "飞猫云年付划算吗",
+        "飞猫云 年付划算吗 怎么选",
+        "飞猫云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-DALAOYUN",
+      "canonicalURL": "/brands/dalaoyun/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "大佬云套餐价格",
+        "大佬云 套餐价格 怎么选",
+        "大佬云年付划算吗",
+        "大佬云 年付划算吗 怎么选",
+        "大佬云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-FIREFLY",
+      "canonicalURL": "/brands/firefly/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "Firefly套餐价格",
+        "Firefly 套餐价格 怎么选",
+        "Firefly年付划算吗",
+        "Firefly 年付划算吗 怎么选",
+        "Firefly月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-WUYOU",
+      "canonicalURL": "/brands/wuyou/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "无忧链接套餐价格",
+        "无忧链接 套餐价格 怎么选",
+        "无忧链接年付划算吗",
+        "无忧链接 年付划算吗 怎么选",
+        "无忧链接月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-SHANYUE",
+      "canonicalURL": "/brands/shanyue/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "闪跃套餐价格",
+        "闪跃 套餐价格 怎么选",
+        "闪跃年付划算吗",
+        "闪跃 年付划算吗 怎么选",
+        "闪跃月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-LINGMAO",
+      "canonicalURL": "/brands/lingmao/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "灵猫网络套餐价格",
+        "灵猫网络 套餐价格 怎么选",
+        "灵猫网络年付划算吗",
+        "灵猫网络 年付划算吗 怎么选",
+        "灵猫网络月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-KUAJIE",
+      "canonicalURL": "/brands/kuajie/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "跨界云套餐价格",
+        "跨界云 套餐价格 怎么选",
+        "跨界云年付划算吗",
+        "跨界云 年付划算吗 怎么选",
+        "跨界云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-WEITU",
+      "canonicalURL": "/brands/weitu/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "唯兔云套餐价格",
+        "唯兔云 套餐价格 怎么选",
+        "唯兔云年付划算吗",
+        "唯兔云 年付划算吗 怎么选",
+        "唯兔云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-U1S1",
+      "canonicalURL": "/brands/u1s1/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "U1S1套餐价格",
+        "U1S1 套餐价格 怎么选",
+        "U1S1年付划算吗",
+        "U1S1 年付划算吗 怎么选",
+        "U1S1月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-GUANGSU",
+      "canonicalURL": "/brands/guangsu/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "光速云套餐价格",
+        "光速云 套餐价格 怎么选",
+        "光速云年付划算吗",
+        "光速云 年付划算吗 怎么选",
+        "光速云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-SOGO",
+      "canonicalURL": "/brands/sogo/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "Sogo云套餐价格",
+        "Sogo云 套餐价格 怎么选",
+        "Sogo云年付划算吗",
+        "Sogo云 年付划算吗 怎么选",
+        "Sogo云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-XINGDAOMENG",
+      "canonicalURL": "/brands/xingdaomeng/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "星岛梦套餐价格",
+        "星岛梦 套餐价格 怎么选",
+        "星岛梦年付划算吗",
+        "星岛梦 年付划算吗 怎么选",
+        "星岛梦月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-ERMAO",
+      "canonicalURL": "/brands/ermao/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "二猫云套餐价格",
+        "二猫云 套餐价格 怎么选",
+        "二猫云年付划算吗",
+        "二猫云 年付划算吗 怎么选",
+        "二猫云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-YIFAN",
+      "canonicalURL": "/brands/yifan/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "一翻云套餐价格",
+        "一翻云 套餐价格 怎么选",
+        "一翻云年付划算吗",
+        "一翻云 年付划算吗 怎么选",
+        "一翻云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-QUANQIU",
+      "canonicalURL": "/brands/quanqiu/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "全球云套餐价格",
+        "全球云 套餐价格 怎么选",
+        "全球云年付划算吗",
+        "全球云 年付划算吗 怎么选",
+        "全球云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-YINXINGREN",
+      "canonicalURL": "/brands/yinxingren/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "隐形人套餐价格",
+        "隐形人 套餐价格 怎么选",
+        "隐形人年付划算吗",
+        "隐形人 年付划算吗 怎么选",
+        "隐形人月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-KUAILI",
+      "canonicalURL": "/brands/kuaili/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "快狸套餐价格",
+        "快狸 套餐价格 怎么选",
+        "快狸年付划算吗",
+        "快狸 年付划算吗 怎么选",
+        "快狸月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-LIULIAN",
+      "canonicalURL": "/brands/liulian/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "榴莲云套餐价格",
+        "榴莲云 套餐价格 怎么选",
+        "榴莲云年付划算吗",
+        "榴莲云 年付划算吗 怎么选",
+        "榴莲云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-SHANDIANSHU",
+      "canonicalURL": "/brands/shandianshu/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "闪电鼠套餐价格",
+        "闪电鼠 套餐价格 怎么选",
+        "闪电鼠年付划算吗",
+        "闪电鼠 年付划算吗 怎么选",
+        "闪电鼠月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-HUANQIUTI",
+      "canonicalURL": "/brands/huanqiuti/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "环球梯套餐价格",
+        "环球梯 套餐价格 怎么选",
+        "环球梯年付划算吗",
+        "环球梯 年付划算吗 怎么选",
+        "环球梯月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-SHENXING",
+      "canonicalURL": "/brands/shenxing/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "神行套餐价格",
+        "神行 套餐价格 怎么选",
+        "神行年付划算吗",
+        "神行 年付划算吗 怎么选",
+        "神行月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-YUNJIEXIAN",
+      "canonicalURL": "/brands/yunjiexian/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "云界线套餐价格",
+        "云界线 套餐价格 怎么选",
+        "云界线年付划算吗",
+        "云界线 年付划算吗 怎么选",
+        "云界线月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-YUZHOU",
+      "canonicalURL": "/brands/yuzhou/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "宇宙云套餐价格",
+        "宇宙云 套餐价格 怎么选",
+        "宇宙云年付划算吗",
+        "宇宙云 年付划算吗 怎么选",
+        "宇宙云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-FEIV",
+      "canonicalURL": "/brands/feiv/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "飞V套餐价格",
+        "飞V 套餐价格 怎么选",
+        "飞V年付划算吗",
+        "飞V 年付划算吗 怎么选",
+        "飞V月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-TIZIYUN",
+      "canonicalURL": "/brands/tiziyun/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "梯子云套餐价格",
+        "梯子云 套餐价格 怎么选",
+        "梯子云年付划算吗",
+        "梯子云 年付划算吗 怎么选",
+        "梯子云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-LINGDONG",
+      "canonicalURL": "/brands/lingdong/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "灵动云套餐价格",
+        "灵动云 套餐价格 怎么选",
+        "灵动云年付划算吗",
+        "灵动云 年付划算吗 怎么选",
+        "灵动云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-SUJIE",
+      "canonicalURL": "/brands/sujie/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "速界套餐价格",
+        "速界 套餐价格 怎么选",
+        "速界年付划算吗",
+        "速界 年付划算吗 怎么选",
+        "速界月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-LANGWANG",
+      "canonicalURL": "/brands/langwang/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "浪网套餐价格",
+        "浪网 套餐价格 怎么选",
+        "浪网年付划算吗",
+        "浪网 年付划算吗 怎么选",
+        "浪网月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-BIANYUAN",
+      "canonicalURL": "/brands/bianyuan/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "边缘节点套餐价格",
+        "边缘节点 套餐价格 怎么选",
+        "边缘节点年付划算吗",
+        "边缘节点 年付划算吗 怎么选",
+        "边缘节点月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-BR-JILIAN",
+      "canonicalURL": "/brands/jilian/",
+      "intent": "commercial",
+      "count": 48,
+      "samples": [
+        "极连云套餐价格",
+        "极连云 套餐价格 怎么选",
+        "极连云年付划算吗",
+        "极连云 年付划算吗 怎么选",
+        "极连云月付多少钱"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-CLASH-VERGE-REV",
+      "canonicalURL": "/clients/clash-verge-rev/",
+      "intent": "informational",
+      "count": 42,
+      "samples": [
+        "Clash Verge Rev Windows 官方下载渠道",
+        "Clash Verge Rev Windows 安装前检查",
+        "Clash Verge Rev Windows 导入订阅失败",
+        "Clash Verge Rev Windows 内核版本核对",
+        "Clash Verge Rev Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-V2RAYN",
+      "canonicalURL": "/clients/v2rayn/",
+      "intent": "informational",
+      "count": 42,
+      "samples": [
+        "v2rayN Windows 官方下载渠道",
+        "v2rayN Windows 安装前检查",
+        "v2rayN Windows 导入订阅失败",
+        "v2rayN Windows 内核版本核对",
+        "v2rayN Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-CLASH-NYANPASU",
+      "canonicalURL": "/clients/clash-nyanpasu/",
+      "intent": "informational",
+      "count": 42,
+      "samples": [
+        "Clash Nyanpasu Windows 官方下载渠道",
+        "Clash Nyanpasu Windows 安装前检查",
+        "Clash Nyanpasu Windows 导入订阅失败",
+        "Clash Nyanpasu Windows 内核版本核对",
+        "Clash Nyanpasu Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-CLASH-PARTY",
+      "canonicalURL": "/clients/clash-party/",
+      "intent": "informational",
+      "count": 42,
+      "samples": [
+        "Clash Party Windows 官方下载渠道",
+        "Clash Party Windows 安装前检查",
+        "Clash Party Windows 导入订阅失败",
+        "Clash Party Windows 内核版本核对",
+        "Clash Party Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-V2RAYA",
+      "canonicalURL": "/clients/v2raya/",
+      "intent": "informational",
+      "count": 42,
+      "samples": [
+        "v2rayA Linux 官方下载渠道",
+        "v2rayA Linux 安装前检查",
+        "v2rayA Linux 导入订阅失败",
+        "v2rayA Linux 内核版本核对",
+        "v2rayA Linux 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SING-BOX-FOR-DESKTOP",
+      "canonicalURL": "/clients/sing-box-for-desktop/",
+      "intent": "informational",
+      "count": 42,
+      "samples": [
+        "sing-box for Desktop Windows 官方下载渠道",
+        "sing-box for Desktop Windows 安装前检查",
+        "sing-box for Desktop Windows 导入订阅失败",
+        "sing-box for Desktop Windows 内核版本核对",
+        "sing-box for Desktop Windows 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-ONECLICK",
+      "canonicalURL": "/clients/oneclick/",
+      "intent": "informational",
+      "count": 28,
+      "samples": [
+        "OneClick iOS/iPadOS 官方下载渠道",
+        "OneClick iOS/iPadOS 安装前检查",
+        "OneClick iOS/iPadOS 导入订阅失败",
+        "OneClick iOS/iPadOS 内核版本核对",
+        "OneClick iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-STASH",
+      "canonicalURL": "/clients/stash/",
+      "intent": "informational",
+      "count": 24,
+      "samples": [
+        "Stash iOS/iPadOS 官方下载渠道",
+        "Stash iOS/iPadOS 安装前检查",
+        "Stash iOS/iPadOS 导入订阅失败",
+        "Stash iOS/iPadOS 内核版本核对",
+        "Stash iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-OPENCLASH",
+      "canonicalURL": "/clients/openclash/",
+      "intent": "informational",
+      "count": 18,
+      "samples": [
+        "OpenClash OpenWrt 官方下载渠道",
+        "OpenClash OpenWrt 安装前检查",
+        "OpenClash OpenWrt 导入订阅失败",
+        "OpenClash OpenWrt 内核版本核对",
+        "OpenClash OpenWrt 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-PASSWALL2",
+      "canonicalURL": "/clients/passwall2/",
+      "intent": "informational",
+      "count": 18,
+      "samples": [
+        "PassWall2 OpenWrt 官方下载渠道",
+        "PassWall2 OpenWrt 安装前检查",
+        "PassWall2 OpenWrt 导入订阅失败",
+        "PassWall2 OpenWrt 内核版本核对",
+        "PassWall2 OpenWrt 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-V2RAYNG",
+      "canonicalURL": "/clients/v2rayng/",
+      "intent": "informational",
+      "count": 16,
+      "samples": [
+        "v2rayNG Android 官方下载渠道",
+        "v2rayNG Android 安装前检查",
+        "v2rayNG Android 导入订阅失败",
+        "v2rayNG Android 内核版本核对",
+        "v2rayNG Android 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-CLASH-META-FOR-ANDROID",
+      "canonicalURL": "/clients/clash-meta-for-android/",
+      "intent": "informational",
+      "count": 16,
+      "samples": [
+        "Clash Meta for Android Android 官方下载渠道",
+        "Clash Meta for Android Android 安装前检查",
+        "Clash Meta for Android Android 导入订阅失败",
+        "Clash Meta for Android Android 内核版本核对",
+        "Clash Meta for Android Android 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-NEKOBOX-FOR-ANDROID",
+      "canonicalURL": "/clients/nekobox-for-android/",
+      "intent": "informational",
+      "count": 14,
+      "samples": [
+        "NekoBox for Android Android 官方下载渠道",
+        "NekoBox for Android Android 安装前检查",
+        "NekoBox for Android Android 导入订阅失败",
+        "NekoBox for Android Android 内核版本核对",
+        "NekoBox for Android Android 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SING-BOX-FOR-ANDROID",
+      "canonicalURL": "/clients/sing-box-for-android/",
+      "intent": "informational",
+      "count": 14,
+      "samples": [
+        "sing-box for Android Android 官方下载渠道",
+        "sing-box for Android Android 安装前检查",
+        "sing-box for Android Android 导入订阅失败",
+        "sing-box for Android Android 内核版本核对",
+        "sing-box for Android Android 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SURGE-MAC",
+      "canonicalURL": "/clients/surge-mac/",
+      "intent": "informational",
+      "count": 14,
+      "samples": [
+        "Surge Mac macOS 官方下载渠道",
+        "Surge Mac macOS 安装前检查",
+        "Surge Mac macOS 导入订阅失败",
+        "Surge Mac macOS 内核版本核对",
+        "Surge Mac macOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SING-BOX-FOR-MACOS",
+      "canonicalURL": "/clients/sing-box-for-macos/",
+      "intent": "informational",
+      "count": 14,
+      "samples": [
+        "sing-box for macOS macOS 官方下载渠道",
+        "sing-box for macOS macOS 安装前检查",
+        "sing-box for macOS macOS 导入订阅失败",
+        "sing-box for macOS macOS 内核版本核对",
+        "sing-box for macOS macOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-NIKKI",
+      "canonicalURL": "/clients/nikki/",
+      "intent": "informational",
+      "count": 14,
+      "samples": [
+        "Nikki OpenWrt 官方下载渠道",
+        "Nikki OpenWrt 安装前检查",
+        "Nikki OpenWrt 导入订阅失败",
+        "Nikki OpenWrt 内核版本核对",
+        "Nikki OpenWrt 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-HOMEPROXY",
+      "canonicalURL": "/clients/homeproxy/",
+      "intent": "informational",
+      "count": 14,
+      "samples": [
+        "HomeProxy OpenWrt 官方下载渠道",
+        "HomeProxy OpenWrt 安装前检查",
+        "HomeProxy OpenWrt 导入订阅失败",
+        "HomeProxy OpenWrt 内核版本核对",
+        "HomeProxy OpenWrt 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SHADOWROCKET",
+      "canonicalURL": "/clients/shadowrocket/",
+      "intent": "informational",
+      "count": 12,
+      "samples": [
+        "Shadowrocket iOS/iPadOS 官方下载渠道",
+        "Shadowrocket iOS/iPadOS 安装前检查",
+        "Shadowrocket iOS/iPadOS 导入订阅失败",
+        "Shadowrocket iOS/iPadOS 内核版本核对",
+        "Shadowrocket iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-QUANTUMULT-X",
+      "canonicalURL": "/clients/quantumult-x/",
+      "intent": "informational",
+      "count": 12,
+      "samples": [
+        "Quantumult X iOS/iPadOS 官方下载渠道",
+        "Quantumult X iOS/iPadOS 安装前检查",
+        "Quantumult X iOS/iPadOS 导入订阅失败",
+        "Quantumult X iOS/iPadOS 内核版本核对",
+        "Quantumult X iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SURGE-5",
+      "canonicalURL": "/clients/surge-5/",
+      "intent": "informational",
+      "count": 12,
+      "samples": [
+        "Surge 5 iOS/iPadOS 官方下载渠道",
+        "Surge 5 iOS/iPadOS 安装前检查",
+        "Surge 5 iOS/iPadOS 导入订阅失败",
+        "Surge 5 iOS/iPadOS 内核版本核对",
+        "Surge 5 iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SING-BOX-FOR-IOS",
+      "canonicalURL": "/clients/sing-box-for-ios/",
+      "intent": "informational",
+      "count": 12,
+      "samples": [
+        "sing-box for iOS iOS/iPadOS 官方下载渠道",
+        "sing-box for iOS iOS/iPadOS 安装前检查",
+        "sing-box for iOS iOS/iPadOS 导入订阅失败",
+        "sing-box for iOS iOS/iPadOS 内核版本核对",
+        "sing-box for iOS iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-STREISAND",
+      "canonicalURL": "/clients/streisand/",
+      "intent": "informational",
+      "count": 12,
+      "samples": [
+        "Streisand iOS/iPadOS 官方下载渠道",
+        "Streisand iOS/iPadOS 安装前检查",
+        "Streisand iOS/iPadOS 导入订阅失败",
+        "Streisand iOS/iPadOS 内核版本核对",
+        "Streisand iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-POTATSO",
+      "canonicalURL": "/clients/potatso/",
+      "intent": "informational",
+      "count": 12,
+      "samples": [
+        "Potatso iOS/iPadOS 官方下载渠道",
+        "Potatso iOS/iPadOS 安装前检查",
+        "Potatso iOS/iPadOS 导入订阅失败",
+        "Potatso iOS/iPadOS 内核版本核对",
+        "Potatso iOS/iPadOS 系统代理与TUN区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-CLASH",
+      "canonicalURL": "/clash/",
+      "intent": "informational",
+      "count": 2,
+      "samples": [
+        "Clash教程",
+        "Mihomo是什么"
+      ]
+    },
+    {
+      "clusterId": "CLU-R01",
+      "canonicalURL": "/research/client-delivery/",
+      "intent": "research",
+      "count": 2,
+      "samples": [
+        "机场专属客户端",
+        "机场有没有订阅链接"
+      ]
+    },
+    {
+      "clusterId": "CLU-HOME",
+      "canonicalURL": "/",
+      "intent": "tool",
+      "count": 1,
+      "samples": [
+        "梯子工具"
+      ]
+    },
+    {
+      "clusterId": "CLU-TOOLS",
+      "canonicalURL": "/tools/",
+      "intent": "tool",
+      "count": 1,
+      "samples": [
+        "机场工具"
+      ]
+    },
+    {
+      "clusterId": "CLU-PAYMENT-CYCLE",
+      "canonicalURL": "/plans/payment-cycle/",
+      "intent": "commercial",
+      "count": 1,
+      "samples": [
+        "机场月付年付区别"
+      ]
+    },
+    {
+      "clusterId": "CLU-TOOL-ONETIME",
+      "canonicalURL": "/tools/one-time-data/",
+      "intent": "commercial",
+      "count": 1,
+      "samples": [
+        "一次性流量包划算吗"
+      ]
+    },
+    {
+      "clusterId": "CLU-CLIENTS",
+      "canonicalURL": "/clients/",
+      "intent": "informational",
+      "count": 1,
+      "samples": [
+        "机场客户端"
+      ]
+    },
+    {
+      "clusterId": "CLU-FIX-SUB",
+      "canonicalURL": "/fix/subscription/import-failed/",
+      "intent": "troubleshooting",
+      "count": 1,
+      "samples": [
+        "订阅导入失败怎么办"
+      ]
+    },
+    {
+      "clusterId": "CLU-FIX-TIMEOUT",
+      "canonicalURL": "/fix/connection/timeout/",
+      "intent": "troubleshooting",
+      "count": 1,
+      "samples": [
+        "节点连接超时怎么办"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-CVR",
+      "canonicalURL": "/clients/clash-verge-rev/",
+      "intent": "informational",
+      "count": 1,
+      "samples": [
+        "Clash Verge Rev下载"
+      ]
+    },
+    {
+      "clusterId": "CLU-CL-SR",
+      "canonicalURL": "/clients/shadowrocket/",
+      "intent": "informational",
+      "count": 1,
+      "samples": [
+        "Shadowrocket小火箭使用指南"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getDeliveryStats } from '../../lib/data';
+
+const stats = getDeliveryStats();
+const studies = [
+  { id: 'R01', status: 'COMPLETED_SNAPSHOT', title: '34 家机场客户端交付方式调查', href: '/research/client-delivery/', desc: `授权资料统计：${stats.noSubCount} / ${stats.total} 家（${stats.ratioPercent}%）明确写有“不提供订阅链接”；另 ${stats.otherCount} 家不得直接推定为支持。` },
+  { id: 'R02', status: 'CALCULATED', title: '流量倍率与混合扣量情景演算', href: '/research/traffic-multiplier/', desc: '可复算数学模型：对比 60GB / 150GB 额度在 1x、1.5x、2x 与混合倍率下的真实可传输上限。' },
+  { id: 'R03', status: 'CALCULATED', title: '首付、月均折算与使用期限成本研究', href: '/research/payment-cost/', desc: '分析 96 元年付（60GB/月）与 25 元月付（150GB/月）在 1–12 个月不同使用周期的现金支出与沉没成本。' },
+  { id: 'R04–R06', status: 'METHOD_READY / R06 NOT_RUN', title: '研究方法、跨平台兼容矩阵与长期网络观测方案', href: '/research/methodology/', desc: '公开 R04 兼容模型、R05 价格快照规范与 R06（28/90/365 天）网络观测设计；无实测样本时严格标记 NOT_RUN。' },
+];
+---
+<BaseLayout
+  title="数据研究 - 机场交付方式、流量倍率与套餐成本原创研究 | 梯子工具"
+  description="梯子工具独立研究计划 R01–R06：提供可复算脚本、样本口径、数据来源、冲突登记与局限说明，绝不伪造测速截图或历史价格。"
+  canonicalPath="/research/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '数据研究', url: '/research/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <span class="badge badge-dark mono">ORIGINAL RESEARCH · R01–R06</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.5rem);margin:12px 0;">原创研究与可复算数据资产</h1>
+    <p style="color:var(--ink-secondary);max-width:780px;margin:0 0 28px;">
+      所有研究均独立区分资料声明（<code>BRAND_CLAIM</code>）、公式演算（<code>CALCULATED</code>）与实测观察（<code>MEASURED</code>），未开展真实网络测试时明确标为 <code>NOT_RUN</code>。
+    </p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:18px;">
+      {studies.map((s) => (
+        <a href={s.href} class="card" style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="badge badge-yellow mono">{s.id}</span>
+            <span class="badge badge-gray mono">{s.status}</span>
+          </div>
+          <h2 style="margin:0;font-size:1.18rem;">{s.title} →</h2>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);line-height:1.7;">{s.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-28T08:13:03.571Z",
+  "sourcesTotal": 9,
+  "sourcesPresent": 9,
+  "brandsTotal": 34,
+  "brandsDeduplicated": 34,
+  "restoredBrands": [
+    "guangnianti"
+  ],
+  "explicitNoSubscriptionLinkCount": 13,
+  "explicitNoSubscriptionLinkRatio": 38.24,
+  "plansTotalNormalized": 263,
+  "personalPlansCount": 249,
+  "customPlansCount": 14,
+  "verifiedOnSalePlansCount": 0,
+  "couponCluesCount": 22,
+  "verifiedActiveCouponsCount": 0,
+  "clientsTotal": 28,
+  "platformsTotal": 6,
+  "conflictsOpenCount": 7,
+  "evidenceRecordsCount": 3
+}

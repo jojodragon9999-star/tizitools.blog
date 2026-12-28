@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { evidenceList } from '../../../lib/data';
+---
+<BaseLayout
+  title="资料来源与核验政策 | 梯子工具"
+  description="说明梯子工具的数据来源分类、未知值 null 原则、资料冲突保留机制与证据登记表。"
+  canonicalPath="/research/data-policy/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '数据研究', url: '/research/' }, { name: '资料来源政策', url: '/research/data-policy/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:920px;" data-pagefind-body>
+    <span class="badge badge-yellow">DATA POLICY</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">资料来源、证据登记与核验政策</h1>
+    <p style="color:var(--ink-secondary);">本站对所有结构化事实实行三项刚性约束：未知值一律使用 <code>null</code> 而非数字 0；资料冲突显式登记在 <code>data-conflicts.json</code> 而不静默覆盖；在售状态、核验状态与服务可用性分别管理。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>证据 ID</th><th>来源编号</th><th>资料名称</th><th>类型</th><th>观察日期</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          {evidenceList.map((e) => (
+            <tr>
+              <td class="mono"><strong>{e.evidenceId}</strong></td>
+              <td class="mono">{e.sourceId}</td>
+              <td>{e.title}</td>
+              <td class="mono">{e.sourceType}</td>
+              <td class="mono">{e.observedAt}</td>
+              <td style="font-size:0.84rem;">{e.notes}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>

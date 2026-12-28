@@ -1,0 +1,12 @@
+node_modules/
+.astro/
+dist-preview/
+dist-production/
+private/logs/
+private/sources/
+private/reports/
+private/keywords/
+reports/
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,163 @@
+---
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { clients } from '../../lib/data';
+
+export function getStaticPaths() {
+  const hubs: Record<string, { label: string; platformKey: 'Windows' | 'Android' | 'iOS/iPadOS' | 'macOS' | 'Linux' | 'OpenWrt'; desc: string }> = {
+    windows: { label: 'Windows 客户端专题', platformKey: 'Windows', desc: '核对 Windows 10/11、x64 与 ARM64 架构、系统代理与服务模式/TUN 权限边界。' },
+    android: { label: 'Android 客户端专题', platformKey: 'Android', desc: '核对 arm64-v8a 与 armeabi-v7a 安装包架构，覆盖 v2rayNG、FlClash、CMFA 与 sing-box。' },
+    ios: { label: 'iOS / iPadOS 客户端专题', platformKey: 'iOS/iPadOS', desc: '区分商业付费软件授权费与机场服务费，仅通过官方 App Store 获取 Shadowrocket、Stash 与 Surge 5。' },
+    macos: { label: 'macOS 客户端专题', platformKey: 'macOS', desc: '区分 Apple Silicon (arm64) 与 Intel (x64) 发行包，覆盖 Clash Verge Rev、FlClash 与 Surge Mac。' },
+    linux: { label: 'Linux 客户端专题', platformKey: 'Linux', desc: '覆盖桌面与无头服务器环境：Clash Verge Rev、v2rayA 与 sing-box。' },
+    openwrt: { label: 'OpenWrt 网关客户端专题', platformKey: 'OpenWrt', desc: '按固件版本（firewall4 / nftables）与 CPU 架构选择 OpenClash、PassWall2、Nikki 或 HomeProxy。' },
+  };
+  const clientPaths = clients.map((c) => ({
+    params: { slug: c.slug },
+    props: { kind: 'client' as const, client: c, platformHub: null },
+  }));
+  const platformPaths = Object.entries(hubs).map(([slug, hub]) => ({
+    params: { slug },
+    props: { kind: 'platform' as const, client: null, platformHub: hub },
+  }));
+  return [...clientPaths, ...platformPaths];
+}
+
+const { kind, client, platformHub } = Astro.props;
+const pillarMap: Record<string, string> = {
+  'clash-verge-rev': 'clients-clash-verge-rev',
+  shadowrocket: 'clients-shadowrocket',
+};
+const pillarId = kind === 'client' && client ? pillarMap[client.slug] : undefined;
+const pillarEntry = pillarId ? await getEntry('pillars', pillarId) : null;
+const pillarRendered = pillarEntry ? await render(pillarEntry) : null;
+---
+{kind === 'platform' && platformHub ? (
+  <BaseLayout
+    title={`${platformHub.label} - 架构核对与官方候选客户端 | 梯子工具`}
+    description={platformHub.desc}
+    canonicalPath={`/clients/${Astro.params.slug}/`}
+    breadcrumbs={[{ name: '首页', url: '/' }, { name: '客户端', url: '/clients/' }, { name: platformHub.label, url: `/clients/${Astro.params.slug}/` }]}
+  >
+    <section class="container" style="padding:36px 0 64px;max-width:980px;" data-pagefind-body>
+      <span class="badge badge-yellow">平台专题 · {platformHub.platformKey}</span>
+      <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.45rem);margin:12px 0;">{platformHub.label}</h1>
+      <p style="color:var(--ink-secondary);margin:0 0 24px;">{platformHub.desc}</p>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:16px;margin-bottom:28px;">
+        {clients
+          .filter((c) => c.supportedPlatforms.includes(platformHub.platformKey))
+          .map((c) => (
+            <a href={`/clients/${c.slug}/`} class="card" style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <strong style="font-size:1.1rem;">{c.name}</strong>
+                <span class="badge badge-gray">{c.core[0]}</span>
+              </div>
+              <div style="font-size:0.84rem;color:var(--ink-secondary);">最低系统：{c.minimumOS[platformHub.platformKey]}</div>
+              <div class="mono" style="font-size:0.78rem;color:var(--ink-secondary);">架构：{c.architectures.join(' / ')}</div>
+            </a>
+          ))}
+      </div>
+
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="/tools/client-check/" class="btn btn-primary btn-sm">使用客户端适配查询工具 →</a>
+        <a href="/tools/brand-client/" class="btn btn-secondary btn-sm">核查 34 家机场是否提供订阅链接</a>
+      </div>
+    </section>
+  </BaseLayout>
+) : pillarEntry && pillarRendered && client ? (
+  <ArticleLayout
+    title={pillarEntry.data.title}
+    seoTitle={pillarEntry.data.seoTitle}
+    description={pillarEntry.data.description}
+    canonicalPath={pillarEntry.data.canonicalPath}
+    directAnswer={pillarEntry.data.directAnswer}
+    contentGrade={pillarEntry.data.contentGrade}
+    topicLevel={pillarEntry.data.topicLevel}
+    updatedAt={pillarEntry.data.updatedAt}
+    evidenceIds={pillarEntry.data.evidenceIds}
+    breadcrumbs={[{ name: '首页', url: '/' }, { name: '客户端', url: '/clients/' }, { name: client.name, url: `/clients/${client.slug}/` }]}
+    headings={pillarRendered.headings}
+    parentLink={{ title: '全平台客户端总览', href: '/clients/' }}
+    relatedTools={pillarEntry.data.relatedTools}
+    nextSteps={pillarEntry.data.nextSteps}
+    limitations={pillarEntry.data.limitations}
+  >
+    <div class="table-wrap" style="margin-bottom:24px;" data-pagefind-ignore>
+      <table>
+        <tbody>
+          <tr><th style="width:170px;">软件全名 / 别名</th><td>{client.name}{client.aliases.length > 0 ? `（${client.aliases.join(' / ')}）` : ''}</td></tr>
+          <tr><th>支持平台与架构</th><td>{client.supportedPlatforms.join(' / ')} · <span class="mono">{client.architectures.join(' / ')}</span></td></tr>
+          <tr><th>底层内核与协议</th><td>{client.core.join(' / ')} · {client.protocols.join('、')}</td></tr>
+          <tr><th>官方项目 / 商店</th><td>{client.officialProject ? <a href={client.officialProject} target="_blank" rel="noopener noreferrer">{client.officialProject}</a> : client.officialStore ? <a href={client.officialStore} target="_blank" rel="noopener noreferrer">官方应用商店页面</a> : '请以官方渠道核实'}</td></tr>
+          <tr><th>许可与实测状态</th><td>{client.license} · 实测状态：<code class="mono">{client.testStatus}</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <pillarRendered.Content />
+  </ArticleLayout>
+) : client ? (
+  <BaseLayout
+    title={`${client.name} 客户端档案 - 支持平台、内核、官方渠道与排错 | 梯子工具`}
+    description={`${client.name} 客户端完整档案：支持 ${client.supportedPlatforms.join('/')}，底层内核 ${client.core.join('/')}，提供官方来源核对、安装前检查与卸载恢复说明。`}
+    canonicalPath={`/clients/${client.slug}/`}
+    breadcrumbs={[{ name: '首页', url: '/' }, { name: '客户端', url: '/clients/' }, { name: client.name, url: `/clients/${client.slug}/` }]}
+    jsonLd={{
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: client.name,
+      operatingSystem: client.supportedPlatforms.join(', '),
+      applicationCategory: 'NetworkingApplication',
+    }}
+  >
+    <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <span class="badge badge-yellow">软件档案</span>
+        <span class="badge badge-gray mono">核验：{client.verificationStatus}</span>
+        <span class="badge badge-gray mono">实测：{client.testStatus}</span>
+      </div>
+      <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:0 0 14px;">{client.name} 客户端档案与兼容说明</h1>
+      <p style="color:var(--ink-secondary);margin:0 0 24px;">
+        仅收录官方项目与官方商店渠道，不提供第三方未知安装包、破解版或共享付费账号。能否使用某家机场取决于该服务商是否提供对应格式的订阅链接。
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th style="width:180px;">软件全名 / 别名</th><td>{client.name}{client.aliases.length > 0 ? `（${client.aliases.join(' / ')}）` : ''}</td></tr>
+            <tr><th>支持平台</th><td>{client.supportedPlatforms.join(' / ')}</td></tr>
+            <tr><th>CPU 架构</th><td class="mono">{client.architectures.join(' / ')}</td></tr>
+            <tr><th>最低系统条件</th><td>{Object.entries(client.minimumOS).map(([k, v]) => `${k}: ${v}`).join('；')}</td></tr>
+            <tr><th>底层内核</th><td>{client.core.join(' / ')}</td></tr>
+            <tr><th>常见协议支持</th><td>{client.protocols.join('、')}</td></tr>
+            <tr><th>配置与订阅格式</th><td>{client.configFormats.join(' / ')}（订阅：{client.subscriptionFormats.join(' / ')}）</td></tr>
+            <tr><th>软件许可</th><td>{client.license}</td></tr>
+            <tr><th>官方来源</th><td>{client.officialProject ? <a href={client.officialProject} target="_blank" rel="noopener noreferrer">{client.officialProject}</a> : client.officialStore ? <a href={client.officialStore} target="_blank" rel="noopener noreferrer">{client.officialStore}</a> : '请核对官方发行页'}</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:18px;margin-top:24px;">
+        <div class="card">
+          <h2 style="margin-top:0;font-size:1.1rem;">安装前检查</h2>
+          <ul style="margin:0;padding-left:1.2em;font-size:0.9rem;line-height:1.8;">
+            {client.installChecklist.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+        <div class="card">
+          <h2 style="margin-top:0;font-size:1.1rem;">常见问题与卸载恢复</h2>
+          <ul style="margin:0 0 12px;padding-left:1.2em;font-size:0.9rem;line-height:1.8;">
+            {client.commonIssues.map((item) => <li>{item}</li>)}
+          </ul>
+          <p style="margin:0;font-size:0.86rem;color:#9C350D;"><strong>卸载恢复：</strong>{client.uninstallNotes}</p>
+        </div>
+      </div>
+
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="/tools/client-check/" class="btn btn-primary btn-sm">校验本机适配条件 →</a>
+        <a href="/clients/" class="btn btn-secondary btn-sm">返回 28 款客户端总表</a>
+      </div>
+    </section>
+  </BaseLayout>
+) : null}

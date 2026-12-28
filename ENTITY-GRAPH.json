@@ -1,0 +1,5068 @@
+{
+  "generatedAt": "2026-12-28T08:43:47.426Z",
+  "nodeCount": 347,
+  "edgeCount": 466,
+  "nodes": [
+    {
+      "id": "brand:kexinyun",
+      "type": "Brand",
+      "label": "可信云",
+      "canonicalURL": "/brands/kexinyun/"
+    },
+    {
+      "id": "brand:muguang",
+      "type": "Brand",
+      "label": "暮光加速",
+      "canonicalURL": "/brands/muguang/"
+    },
+    {
+      "id": "brand:weifeng",
+      "type": "Brand",
+      "label": "微风网络",
+      "canonicalURL": "/brands/weifeng/"
+    },
+    {
+      "id": "brand:feimao",
+      "type": "Brand",
+      "label": "飞猫云",
+      "canonicalURL": "/brands/feimao/"
+    },
+    {
+      "id": "brand:dalaoyun",
+      "type": "Brand",
+      "label": "大佬云",
+      "canonicalURL": "/brands/dalaoyun/"
+    },
+    {
+      "id": "brand:firefly",
+      "type": "Brand",
+      "label": "Firefly",
+      "canonicalURL": "/brands/firefly/"
+    },
+    {
+      "id": "brand:wuyou",
+      "type": "Brand",
+      "label": "无忧链接",
+      "canonicalURL": "/brands/wuyou/"
+    },
+    {
+      "id": "brand:shanyue",
+      "type": "Brand",
+      "label": "闪跃",
+      "canonicalURL": "/brands/shanyue/"
+    },
+    {
+      "id": "brand:lingmao",
+      "type": "Brand",
+      "label": "灵猫网络",
+      "canonicalURL": "/brands/lingmao/"
+    },
+    {
+      "id": "brand:kuajie",
+      "type": "Brand",
+      "label": "跨界云",
+      "canonicalURL": "/brands/kuajie/"
+    },
+    {
+      "id": "brand:weitu",
+      "type": "Brand",
+      "label": "唯兔云",
+      "canonicalURL": "/brands/weitu/"
+    },
+    {
+      "id": "brand:u1s1",
+      "type": "Brand",
+      "label": "U1S1",
+      "canonicalURL": "/brands/u1s1/"
+    },
+    {
+      "id": "brand:guangsu",
+      "type": "Brand",
+      "label": "光速云",
+      "canonicalURL": "/brands/guangsu/"
+    },
+    {
+      "id": "brand:sogo",
+      "type": "Brand",
+      "label": "Sogo云",
+      "canonicalURL": "/brands/sogo/"
+    },
+    {
+      "id": "brand:xingdaomeng",
+      "type": "Brand",
+      "label": "星岛梦",
+      "canonicalURL": "/brands/xingdaomeng/"
+    },
+    {
+      "id": "brand:ermao",
+      "type": "Brand",
+      "label": "二猫云",
+      "canonicalURL": "/brands/ermao/"
+    },
+    {
+      "id": "brand:yifan",
+      "type": "Brand",
+      "label": "一翻云",
+      "canonicalURL": "/brands/yifan/"
+    },
+    {
+      "id": "brand:quanqiu",
+      "type": "Brand",
+      "label": "全球云",
+      "canonicalURL": "/brands/quanqiu/"
+    },
+    {
+      "id": "brand:yinxingren",
+      "type": "Brand",
+      "label": "隐形人",
+      "canonicalURL": "/brands/yinxingren/"
+    },
+    {
+      "id": "brand:kuaili",
+      "type": "Brand",
+      "label": "快狸",
+      "canonicalURL": "/brands/kuaili/"
+    },
+    {
+      "id": "brand:liulian",
+      "type": "Brand",
+      "label": "榴莲云",
+      "canonicalURL": "/brands/liulian/"
+    },
+    {
+      "id": "brand:shandianshu",
+      "type": "Brand",
+      "label": "闪电鼠",
+      "canonicalURL": "/brands/shandianshu/"
+    },
+    {
+      "id": "brand:huanqiuti",
+      "type": "Brand",
+      "label": "环球梯",
+      "canonicalURL": "/brands/huanqiuti/"
+    },
+    {
+      "id": "brand:shenxing",
+      "type": "Brand",
+      "label": "神行",
+      "canonicalURL": "/brands/shenxing/"
+    },
+    {
+      "id": "brand:yunjiexian",
+      "type": "Brand",
+      "label": "云界线",
+      "canonicalURL": "/brands/yunjiexian/"
+    },
+    {
+      "id": "brand:yuzhou",
+      "type": "Brand",
+      "label": "宇宙云",
+      "canonicalURL": "/brands/yuzhou/"
+    },
+    {
+      "id": "brand:feiv",
+      "type": "Brand",
+      "label": "飞V",
+      "canonicalURL": "/brands/feiv/"
+    },
+    {
+      "id": "brand:tiziyun",
+      "type": "Brand",
+      "label": "梯子云",
+      "canonicalURL": "/brands/tiziyun/"
+    },
+    {
+      "id": "brand:lingdong",
+      "type": "Brand",
+      "label": "灵动云",
+      "canonicalURL": "/brands/lingdong/"
+    },
+    {
+      "id": "brand:sujie",
+      "type": "Brand",
+      "label": "速界",
+      "canonicalURL": "/brands/sujie/"
+    },
+    {
+      "id": "brand:guangnianti",
+      "type": "Brand",
+      "label": "光年梯",
+      "canonicalURL": "/brands/guangnianti/"
+    },
+    {
+      "id": "brand:langwang",
+      "type": "Brand",
+      "label": "浪网",
+      "canonicalURL": "/brands/langwang/"
+    },
+    {
+      "id": "brand:bianyuan",
+      "type": "Brand",
+      "label": "边缘节点",
+      "canonicalURL": "/brands/bianyuan/"
+    },
+    {
+      "id": "brand:jilian",
+      "type": "Brand",
+      "label": "极连云",
+      "canonicalURL": "/brands/jilian/"
+    },
+    {
+      "id": "plan:kexinyun-plan-01",
+      "type": "Plan",
+      "label": "年费小礼包"
+    },
+    {
+      "id": "plan:kexinyun-plan-02",
+      "type": "Plan",
+      "label": "基础版"
+    },
+    {
+      "id": "plan:kexinyun-plan-03",
+      "type": "Plan",
+      "label": "可信云 月付"
+    },
+    {
+      "id": "plan:kexinyun-plan-04",
+      "type": "Plan",
+      "label": "标准版"
+    },
+    {
+      "id": "plan:kexinyun-plan-05",
+      "type": "Plan",
+      "label": "可信云 月付"
+    },
+    {
+      "id": "plan:kexinyun-plan-06",
+      "type": "Plan",
+      "label": "专业版"
+    },
+    {
+      "id": "plan:kexinyun-plan-07",
+      "type": "Plan",
+      "label": "可信云 月付"
+    },
+    {
+      "id": "plan:kexinyun-plan-08",
+      "type": "Plan",
+      "label": "旗舰版"
+    },
+    {
+      "id": "plan:kexinyun-plan-09",
+      "type": "Plan",
+      "label": "可信云 月付"
+    },
+    {
+      "id": "plan:kexinyun-plan-10",
+      "type": "Plan",
+      "label": "轻量不限时包"
+    },
+    {
+      "id": "plan:muguang-plan-01",
+      "type": "Plan",
+      "label": "暮光加速 月付 120GB"
+    },
+    {
+      "id": "plan:muguang-plan-02",
+      "type": "Plan",
+      "label": "暮光加速 月付 240GB"
+    },
+    {
+      "id": "plan:muguang-plan-03",
+      "type": "Plan",
+      "label": "暮光加速 月付 700GB"
+    },
+    {
+      "id": "plan:muguang-plan-04",
+      "type": "Plan",
+      "label": "暮光加速 月付 1500GB"
+    },
+    {
+      "id": "plan:muguang-plan-05",
+      "type": "Plan",
+      "label": "暮光加速 年付 70GB"
+    },
+    {
+      "id": "plan:muguang-plan-06",
+      "type": "Plan",
+      "label": "暮光加速 一次性流量包 150GB"
+    },
+    {
+      "id": "plan:muguang-plan-07",
+      "type": "Plan",
+      "label": "暮光加速 一次性流量包 400GB"
+    },
+    {
+      "id": "plan:muguang-plan-08",
+      "type": "Plan",
+      "label": "暮光加速 一次性流量包 800GB"
+    },
+    {
+      "id": "plan:muguang-plan-09",
+      "type": "Plan",
+      "label": "暮光加速 定制方案 500GB"
+    },
+    {
+      "id": "plan:weifeng-plan-01",
+      "type": "Plan",
+      "label": "清风"
+    },
+    {
+      "id": "plan:weifeng-plan-02",
+      "type": "Plan",
+      "label": "微风网络 月付"
+    },
+    {
+      "id": "plan:weifeng-plan-03",
+      "type": "Plan",
+      "label": "乘风"
+    },
+    {
+      "id": "plan:weifeng-plan-04",
+      "type": "Plan",
+      "label": "微风网络 月付"
+    },
+    {
+      "id": "plan:weifeng-plan-05",
+      "type": "Plan",
+      "label": "破风"
+    },
+    {
+      "id": "plan:weifeng-plan-06",
+      "type": "Plan",
+      "label": "微风网络 月付"
+    },
+    {
+      "id": "plan:weifeng-plan-07",
+      "type": "Plan",
+      "label": "御风"
+    },
+    {
+      "id": "plan:weifeng-plan-08",
+      "type": "Plan",
+      "label": "微风网络 月付"
+    },
+    {
+      "id": "plan:weifeng-plan-09",
+      "type": "Plan",
+      "label": "信风不限时"
+    },
+    {
+      "id": "plan:weifeng-plan-10",
+      "type": "Plan",
+      "label": "长风不限时"
+    },
+    {
+      "id": "plan:feimao-plan-01",
+      "type": "Plan",
+      "label": "飞猫云 年付 50GB"
+    },
+    {
+      "id": "plan:feimao-plan-02",
+      "type": "Plan",
+      "label": "飞猫云 月付 150GB"
+    },
+    {
+      "id": "plan:feimao-plan-03",
+      "type": "Plan",
+      "label": "飞猫云 月付 300GB"
+    },
+    {
+      "id": "plan:feimao-plan-04",
+      "type": "Plan",
+      "label": "飞猫云 月付 600GB"
+    },
+    {
+      "id": "plan:feimao-plan-05",
+      "type": "Plan",
+      "label": "飞猫云 月付 1000GB"
+    },
+    {
+      "id": "plan:feimao-plan-06",
+      "type": "Plan",
+      "label": "飞猫云 一次性流量包 1000GB"
+    },
+    {
+      "id": "plan:feimao-plan-07",
+      "type": "Plan",
+      "label": "飞猫云 定制方案 500GB"
+    },
+    {
+      "id": "plan:dalaoyun-plan-01",
+      "type": "Plan",
+      "label": "起步参考档（资料不完整）"
+    },
+    {
+      "id": "plan:firefly-plan-01",
+      "type": "Plan",
+      "label": "Firefly"
+    },
+    {
+      "id": "plan:firefly-plan-02",
+      "type": "Plan",
+      "label": "Firefly 月付"
+    },
+    {
+      "id": "plan:firefly-plan-03",
+      "type": "Plan",
+      "label": "Firefly"
+    },
+    {
+      "id": "plan:firefly-plan-04",
+      "type": "Plan",
+      "label": "Firefly 月付"
+    },
+    {
+      "id": "plan:firefly-plan-05",
+      "type": "Plan",
+      "label": "Firefly"
+    },
+    {
+      "id": "plan:firefly-plan-06",
+      "type": "Plan",
+      "label": "Firefly 月付"
+    },
+    {
+      "id": "plan:firefly-plan-07",
+      "type": "Plan",
+      "label": "Firefly"
+    },
+    {
+      "id": "plan:firefly-plan-08",
+      "type": "Plan",
+      "label": "Firefly 月付"
+    },
+    {
+      "id": "plan:firefly-plan-09",
+      "type": "Plan",
+      "label": "Firefly"
+    },
+    {
+      "id": "plan:firefly-plan-10",
+      "type": "Plan",
+      "label": "Firefly 月付"
+    },
+    {
+      "id": "plan:firefly-plan-11",
+      "type": "Plan",
+      "label": "Firefly"
+    },
+    {
+      "id": "plan:firefly-plan-12",
+      "type": "Plan",
+      "label": "Firefly 月付"
+    },
+    {
+      "id": "plan:wuyou-plan-01",
+      "type": "Plan",
+      "label": "MINI链接"
+    },
+    {
+      "id": "plan:wuyou-plan-02",
+      "type": "Plan",
+      "label": "舒心链接"
+    },
+    {
+      "id": "plan:wuyou-plan-03",
+      "type": "Plan",
+      "label": "省心链接"
+    },
+    {
+      "id": "plan:wuyou-plan-04",
+      "type": "Plan",
+      "label": "随心链接"
+    },
+    {
+      "id": "plan:wuyou-plan-05",
+      "type": "Plan",
+      "label": "忘忧链接"
+    },
+    {
+      "id": "plan:wuyou-plan-06",
+      "type": "Plan",
+      "label": "100G永久不限时"
+    },
+    {
+      "id": "plan:wuyou-plan-07",
+      "type": "Plan",
+      "label": "300G永久不限时"
+    },
+    {
+      "id": "plan:shanyue-plan-01",
+      "type": "Plan",
+      "label": "闪跃年付版"
+    },
+    {
+      "id": "plan:shanyue-plan-02",
+      "type": "Plan",
+      "label": "闪动"
+    },
+    {
+      "id": "plan:shanyue-plan-03",
+      "type": "Plan",
+      "label": "闪跃 月付"
+    },
+    {
+      "id": "plan:shanyue-plan-04",
+      "type": "Plan",
+      "label": "跃跃"
+    },
+    {
+      "id": "plan:shanyue-plan-05",
+      "type": "Plan",
+      "label": "闪跃 月付"
+    },
+    {
+      "id": "plan:shanyue-plan-06",
+      "type": "Plan",
+      "label": "闪跃"
+    },
+    {
+      "id": "plan:shanyue-plan-07",
+      "type": "Plan",
+      "label": "闪跃 月付"
+    },
+    {
+      "id": "plan:shanyue-plan-08",
+      "type": "Plan",
+      "label": "跃迁"
+    },
+    {
+      "id": "plan:shanyue-plan-09",
+      "type": "Plan",
+      "label": "闪跃 月付"
+    },
+    {
+      "id": "plan:lingmao-plan-01",
+      "type": "Plan",
+      "label": "灵猫网络 年付 45GB"
+    },
+    {
+      "id": "plan:lingmao-plan-02",
+      "type": "Plan",
+      "label": "灵猫网络 年付 150GB"
+    },
+    {
+      "id": "plan:lingmao-plan-03",
+      "type": "Plan",
+      "label": "灵猫网络 年付 300GB"
+    },
+    {
+      "id": "plan:lingmao-plan-04",
+      "type": "Plan",
+      "label": "灵猫网络 季付 300GB"
+    },
+    {
+      "id": "plan:lingmao-plan-05",
+      "type": "Plan",
+      "label": "灵猫网络 月付 150GB"
+    },
+    {
+      "id": "plan:lingmao-plan-06",
+      "type": "Plan",
+      "label": "灵猫网络 月付 300GB"
+    },
+    {
+      "id": "plan:kuajie-plan-01",
+      "type": "Plan",
+      "label": "跨界云 年付 60GB"
+    },
+    {
+      "id": "plan:kuajie-plan-02",
+      "type": "Plan",
+      "label": "跨界云 月付 120GB"
+    },
+    {
+      "id": "plan:kuajie-plan-03",
+      "type": "Plan",
+      "label": "跨界云 月付 330GB"
+    },
+    {
+      "id": "plan:kuajie-plan-04",
+      "type": "Plan",
+      "label": "跨界云 月付 830GB"
+    },
+    {
+      "id": "plan:kuajie-plan-05",
+      "type": "Plan",
+      "label": "跨界云 月付 1.5TB"
+    },
+    {
+      "id": "plan:weitu-plan-01",
+      "type": "Plan",
+      "label": "限量年付档"
+    },
+    {
+      "id": "plan:weitu-plan-02",
+      "type": "Plan",
+      "label": "节假日限量年付"
+    },
+    {
+      "id": "plan:weitu-plan-03",
+      "type": "Plan",
+      "label": "唯兔云 月付 100GB"
+    },
+    {
+      "id": "plan:weitu-plan-04",
+      "type": "Plan",
+      "label": "唯兔云 月付 150GB"
+    },
+    {
+      "id": "plan:weitu-plan-05",
+      "type": "Plan",
+      "label": "唯兔云 月付 200GB"
+    },
+    {
+      "id": "plan:weitu-plan-06",
+      "type": "Plan",
+      "label": "唯兔云 月付 500GB"
+    },
+    {
+      "id": "plan:weitu-plan-07",
+      "type": "Plan",
+      "label": "唯兔云 月付 1000GB"
+    },
+    {
+      "id": "plan:weitu-plan-08",
+      "type": "Plan",
+      "label": "唯兔云 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:weitu-plan-09",
+      "type": "Plan",
+      "label": "唯兔云 一次性流量包 200GB"
+    },
+    {
+      "id": "plan:weitu-plan-10",
+      "type": "Plan",
+      "label": "唯兔云 一次性流量包 500GB"
+    },
+    {
+      "id": "plan:u1s1-plan-01",
+      "type": "Plan",
+      "label": "U1S1 年付 60GB"
+    },
+    {
+      "id": "plan:u1s1-plan-02",
+      "type": "Plan",
+      "label": "U1S1 月付 120GB"
+    },
+    {
+      "id": "plan:u1s1-plan-03",
+      "type": "Plan",
+      "label": "U1S1 月付 300GB"
+    },
+    {
+      "id": "plan:u1s1-plan-04",
+      "type": "Plan",
+      "label": "U1S1 月付 700GB"
+    },
+    {
+      "id": "plan:u1s1-plan-05",
+      "type": "Plan",
+      "label": "U1S1 月付 1500GB"
+    },
+    {
+      "id": "plan:guangsu-plan-01",
+      "type": "Plan",
+      "label": "光速云 年付 59GB"
+    },
+    {
+      "id": "plan:guangsu-plan-02",
+      "type": "Plan",
+      "label": "光速云 月付 138GB"
+    },
+    {
+      "id": "plan:guangsu-plan-03",
+      "type": "Plan",
+      "label": "光速云 月付 220GB"
+    },
+    {
+      "id": "plan:guangsu-plan-04",
+      "type": "Plan",
+      "label": "光速云 月付 450GB"
+    },
+    {
+      "id": "plan:guangsu-plan-05",
+      "type": "Plan",
+      "label": "光速云 月付 900GB"
+    },
+    {
+      "id": "plan:guangsu-plan-06",
+      "type": "Plan",
+      "label": "光速云 一次性流量包 1000GB"
+    },
+    {
+      "id": "plan:guangsu-plan-07",
+      "type": "Plan",
+      "label": "光速云 定制方案 500GB"
+    },
+    {
+      "id": "plan:sogo-plan-01",
+      "type": "Plan",
+      "label": "Sogo云 年付 60GB"
+    },
+    {
+      "id": "plan:sogo-plan-02",
+      "type": "Plan",
+      "label": "Sogo云 月付 150GB"
+    },
+    {
+      "id": "plan:sogo-plan-03",
+      "type": "Plan",
+      "label": "Sogo云 月付 350GB"
+    },
+    {
+      "id": "plan:sogo-plan-04",
+      "type": "Plan",
+      "label": "Sogo云 月付 550GB"
+    },
+    {
+      "id": "plan:sogo-plan-05",
+      "type": "Plan",
+      "label": "Sogo云 月付 1.1TB"
+    },
+    {
+      "id": "plan:sogo-plan-06",
+      "type": "Plan",
+      "label": "Sogo云 一次性流量包 120GB"
+    },
+    {
+      "id": "plan:sogo-plan-07",
+      "type": "Plan",
+      "label": "Sogo云 一次性流量包 250GB"
+    },
+    {
+      "id": "plan:sogo-plan-08",
+      "type": "Plan",
+      "label": "Sogo云 一次性流量包 500GB"
+    },
+    {
+      "id": "plan:sogo-plan-09",
+      "type": "Plan",
+      "label": "Sogo云 一次性流量包 1TB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-01",
+      "type": "Plan",
+      "label": "星岛梦 年付 60GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-02",
+      "type": "Plan",
+      "label": "星岛梦 月付 150GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-03",
+      "type": "Plan",
+      "label": "星岛梦 月付 300GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-04",
+      "type": "Plan",
+      "label": "星岛梦 月付 500GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-05",
+      "type": "Plan",
+      "label": "星岛梦 月付 1000GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-06",
+      "type": "Plan",
+      "label": "星岛梦 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-07",
+      "type": "Plan",
+      "label": "星岛梦 一次性流量包 300GB"
+    },
+    {
+      "id": "plan:xingdaomeng-plan-08",
+      "type": "Plan",
+      "label": "星岛梦 一次性流量包 1000GB"
+    },
+    {
+      "id": "plan:ermao-plan-01",
+      "type": "Plan",
+      "label": "二猫云 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:ermao-plan-02",
+      "type": "Plan",
+      "label": "二猫云 年付 60GB"
+    },
+    {
+      "id": "plan:ermao-plan-03",
+      "type": "Plan",
+      "label": "二猫云 月付 130GB"
+    },
+    {
+      "id": "plan:ermao-plan-04",
+      "type": "Plan",
+      "label": "二猫云 月付 230GB"
+    },
+    {
+      "id": "plan:yifan-plan-01",
+      "type": "Plan",
+      "label": "一翻云 年付 60GB"
+    },
+    {
+      "id": "plan:yifan-plan-02",
+      "type": "Plan",
+      "label": "一翻云 月付 150GB"
+    },
+    {
+      "id": "plan:yifan-plan-03",
+      "type": "Plan",
+      "label": "一翻云 月付 350GB"
+    },
+    {
+      "id": "plan:yifan-plan-04",
+      "type": "Plan",
+      "label": "一翻云 月付 600GB"
+    },
+    {
+      "id": "plan:yifan-plan-05",
+      "type": "Plan",
+      "label": "一翻云 月付 1.2TB"
+    },
+    {
+      "id": "plan:quanqiu-plan-01",
+      "type": "Plan",
+      "label": "全球云 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-02",
+      "type": "Plan",
+      "label": "全球云 一次性流量包 400GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-03",
+      "type": "Plan",
+      "label": "全球云 一次性流量包 800GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-04",
+      "type": "Plan",
+      "label": "全球云 年付 59GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-05",
+      "type": "Plan",
+      "label": "全球云 月付 120GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-06",
+      "type": "Plan",
+      "label": "全球云 月付 300GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-07",
+      "type": "Plan",
+      "label": "全球云 月付 700GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-08",
+      "type": "Plan",
+      "label": "全球云 月付 1500GB"
+    },
+    {
+      "id": "plan:quanqiu-plan-09",
+      "type": "Plan",
+      "label": "全球云 定制方案 500GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-01",
+      "type": "Plan",
+      "label": "隐形人 年付 80GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-02",
+      "type": "Plan",
+      "label": "隐形人 月付 144GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-03",
+      "type": "Plan",
+      "label": "隐形人 月付 360GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-04",
+      "type": "Plan",
+      "label": "隐形人 月付 750GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-05",
+      "type": "Plan",
+      "label": "隐形人 月付 1.6TB"
+    },
+    {
+      "id": "plan:yinxingren-plan-06",
+      "type": "Plan",
+      "label": "隐形人 定制方案 500GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-07",
+      "type": "Plan",
+      "label": "隐形人 一次性流量包 160GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-08",
+      "type": "Plan",
+      "label": "隐形人 一次性流量包 420GB"
+    },
+    {
+      "id": "plan:yinxingren-plan-09",
+      "type": "Plan",
+      "label": "隐形人 一次性流量包 1TB"
+    },
+    {
+      "id": "plan:kuaili-plan-01",
+      "type": "Plan",
+      "label": "快狸 月付 66GB"
+    },
+    {
+      "id": "plan:kuaili-plan-02",
+      "type": "Plan",
+      "label": "快狸 月付 150GB"
+    },
+    {
+      "id": "plan:kuaili-plan-03",
+      "type": "Plan",
+      "label": "快狸 月付 300GB"
+    },
+    {
+      "id": "plan:kuaili-plan-04",
+      "type": "Plan",
+      "label": "快狸 月付 1000GB"
+    },
+    {
+      "id": "plan:kuaili-plan-05",
+      "type": "Plan",
+      "label": "快狸 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:kuaili-plan-06",
+      "type": "Plan",
+      "label": "快狸 年付 66GB"
+    },
+    {
+      "id": "plan:liulian-plan-01",
+      "type": "Plan",
+      "label": "榴莲云 年付 60GB"
+    },
+    {
+      "id": "plan:liulian-plan-02",
+      "type": "Plan",
+      "label": "榴莲云 月付 140GB"
+    },
+    {
+      "id": "plan:liulian-plan-03",
+      "type": "Plan",
+      "label": "榴莲云 月付 260GB"
+    },
+    {
+      "id": "plan:liulian-plan-04",
+      "type": "Plan",
+      "label": "榴莲云 月付 420GB"
+    },
+    {
+      "id": "plan:liulian-plan-05",
+      "type": "Plan",
+      "label": "榴莲云 月付 1000GB"
+    },
+    {
+      "id": "plan:liulian-plan-06",
+      "type": "Plan",
+      "label": "榴莲云 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:liulian-plan-07",
+      "type": "Plan",
+      "label": "榴莲云 一次性流量包 500GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-01",
+      "type": "Plan",
+      "label": "闪电鼠 年付 60GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-02",
+      "type": "Plan",
+      "label": "闪电鼠 月付 100GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-03",
+      "type": "Plan",
+      "label": "闪电鼠 月付 150GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-04",
+      "type": "Plan",
+      "label": "闪电鼠 月付 250GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-05",
+      "type": "Plan",
+      "label": "闪电鼠 月付 500GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-06",
+      "type": "Plan",
+      "label": "闪电鼠 一次性流量包 200GB"
+    },
+    {
+      "id": "plan:shandianshu-plan-07",
+      "type": "Plan",
+      "label": "闪电鼠 一次性流量包 500GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-01",
+      "type": "Plan",
+      "label": "环球梯 年付 60GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-02",
+      "type": "Plan",
+      "label": "环球梯 月付 120GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-03",
+      "type": "Plan",
+      "label": "环球梯 月付 240GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-04",
+      "type": "Plan",
+      "label": "环球梯 月付 420GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-05",
+      "type": "Plan",
+      "label": "环球梯 月付 600GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-06",
+      "type": "Plan",
+      "label": "环球梯 月付 1200GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-07",
+      "type": "Plan",
+      "label": "环球梯 一次性流量包 80GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-08",
+      "type": "Plan",
+      "label": "环球梯 一次性流量包 400GB"
+    },
+    {
+      "id": "plan:huanqiuti-plan-09",
+      "type": "Plan",
+      "label": "环球梯 一次性流量包 650GB"
+    },
+    {
+      "id": "plan:shenxing-plan-01",
+      "type": "Plan",
+      "label": "神行 月付 100GB"
+    },
+    {
+      "id": "plan:shenxing-plan-02",
+      "type": "Plan",
+      "label": "神行 月付 150GB"
+    },
+    {
+      "id": "plan:shenxing-plan-03",
+      "type": "Plan",
+      "label": "神行 月付 300GB"
+    },
+    {
+      "id": "plan:shenxing-plan-04",
+      "type": "Plan",
+      "label": "神行 月付 666GB"
+    },
+    {
+      "id": "plan:shenxing-plan-05",
+      "type": "Plan",
+      "label": "神行 月付 1000GB"
+    },
+    {
+      "id": "plan:shenxing-plan-06",
+      "type": "Plan",
+      "label": "神行 年付 60GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-01",
+      "type": "Plan",
+      "label": "云界线 年付 60GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-02",
+      "type": "Plan",
+      "label": "云界线 月付 100GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-03",
+      "type": "Plan",
+      "label": "云界线 月付 150GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-04",
+      "type": "Plan",
+      "label": "云界线 月付 300GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-05",
+      "type": "Plan",
+      "label": "云界线 月付 520GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-06",
+      "type": "Plan",
+      "label": "云界线 一次性流量包 50GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-07",
+      "type": "Plan",
+      "label": "云界线 一次性流量包 100GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-08",
+      "type": "Plan",
+      "label": "云界线 一次性流量包 200GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-09",
+      "type": "Plan",
+      "label": "云界线 一次性流量包 400GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-10",
+      "type": "Plan",
+      "label": "云界线 一次性流量包 800GB"
+    },
+    {
+      "id": "plan:yunjiexian-plan-11",
+      "type": "Plan",
+      "label": "云界线 定制方案 500GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-01",
+      "type": "Plan",
+      "label": "宇宙云 年付 60GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-02",
+      "type": "Plan",
+      "label": "宇宙云 月付 160GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-03",
+      "type": "Plan",
+      "label": "宇宙云 月付 300GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-04",
+      "type": "Plan",
+      "label": "宇宙云 月付 700GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-05",
+      "type": "Plan",
+      "label": "宇宙云 月付 1500GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-06",
+      "type": "Plan",
+      "label": "宇宙云 一次性流量包 120GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-07",
+      "type": "Plan",
+      "label": "宇宙云 一次性流量包 240GB"
+    },
+    {
+      "id": "plan:yuzhou-plan-08",
+      "type": "Plan",
+      "label": "宇宙云 定制方案"
+    },
+    {
+      "id": "plan:feiv-plan-01",
+      "type": "Plan",
+      "label": "飞V 年付 65GB"
+    },
+    {
+      "id": "plan:feiv-plan-02",
+      "type": "Plan",
+      "label": "飞V 月付 150GB"
+    },
+    {
+      "id": "plan:feiv-plan-03",
+      "type": "Plan",
+      "label": "飞V 月付 380GB"
+    },
+    {
+      "id": "plan:feiv-plan-04",
+      "type": "Plan",
+      "label": "飞V 月付 800GB"
+    },
+    {
+      "id": "plan:feiv-plan-05",
+      "type": "Plan",
+      "label": "飞V 月付 1.8TB"
+    },
+    {
+      "id": "plan:feiv-plan-06",
+      "type": "Plan",
+      "label": "飞V 一次性流量包 130GB"
+    },
+    {
+      "id": "plan:feiv-plan-07",
+      "type": "Plan",
+      "label": "飞V 一次性流量包 380GB"
+    },
+    {
+      "id": "plan:feiv-plan-08",
+      "type": "Plan",
+      "label": "飞V 一次性流量包 600GB"
+    },
+    {
+      "id": "plan:feiv-plan-09",
+      "type": "Plan",
+      "label": "飞V 定制方案 500GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-01",
+      "type": "Plan",
+      "label": "梯子云 年付 60GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-02",
+      "type": "Plan",
+      "label": "梯子云 月付 125GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-03",
+      "type": "Plan",
+      "label": "梯子云 月付 350GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-04",
+      "type": "Plan",
+      "label": "梯子云 月付 750GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-05",
+      "type": "Plan",
+      "label": "梯子云 月付 1.6TB"
+    },
+    {
+      "id": "plan:tiziyun-plan-06",
+      "type": "Plan",
+      "label": "梯子云 一次性流量包 120GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-07",
+      "type": "Plan",
+      "label": "梯子云 一次性流量包 350GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-08",
+      "type": "Plan",
+      "label": "梯子云 一次性流量包 700GB"
+    },
+    {
+      "id": "plan:tiziyun-plan-09",
+      "type": "Plan",
+      "label": "梯子云 定制方案 500GB"
+    },
+    {
+      "id": "plan:lingdong-plan-01",
+      "type": "Plan",
+      "label": "灵动云 月付 100GB"
+    },
+    {
+      "id": "plan:lingdong-plan-02",
+      "type": "Plan",
+      "label": "灵动云 月付 300GB"
+    },
+    {
+      "id": "plan:lingdong-plan-03",
+      "type": "Plan",
+      "label": "灵动云 月付 700GB"
+    },
+    {
+      "id": "plan:lingdong-plan-04",
+      "type": "Plan",
+      "label": "灵动云 月付 1.5TB"
+    },
+    {
+      "id": "plan:lingdong-plan-05",
+      "type": "Plan",
+      "label": "灵动云 年付 70GB"
+    },
+    {
+      "id": "plan:lingdong-plan-06",
+      "type": "Plan",
+      "label": "灵动云 一次性流量包 150GB"
+    },
+    {
+      "id": "plan:lingdong-plan-07",
+      "type": "Plan",
+      "label": "灵动云 一次性流量包 400GB"
+    },
+    {
+      "id": "plan:lingdong-plan-08",
+      "type": "Plan",
+      "label": "灵动云 一次性流量包 800GB"
+    },
+    {
+      "id": "plan:lingdong-plan-09",
+      "type": "Plan",
+      "label": "灵动云 定制方案 500GB"
+    },
+    {
+      "id": "plan:sujie-plan-01",
+      "type": "Plan",
+      "label": "速界 月付 50GB"
+    },
+    {
+      "id": "plan:sujie-plan-02",
+      "type": "Plan",
+      "label": "速界 年付 70GB"
+    },
+    {
+      "id": "plan:sujie-plan-03",
+      "type": "Plan",
+      "label": "速界 月付 130GB"
+    },
+    {
+      "id": "plan:sujie-plan-04",
+      "type": "Plan",
+      "label": "速界 月付 260GB"
+    },
+    {
+      "id": "plan:sujie-plan-05",
+      "type": "Plan",
+      "label": "速界 月付 550GB"
+    },
+    {
+      "id": "plan:sujie-plan-06",
+      "type": "Plan",
+      "label": "速界 月付 1TB"
+    },
+    {
+      "id": "plan:guangnianti-plan-01",
+      "type": "Plan",
+      "label": "光年梯 一次性流量包 200GB"
+    },
+    {
+      "id": "plan:guangnianti-plan-02",
+      "type": "Plan",
+      "label": "光年梯 年付 50GB"
+    },
+    {
+      "id": "plan:guangnianti-plan-03",
+      "type": "Plan",
+      "label": "光年梯 月付 110GB"
+    },
+    {
+      "id": "plan:guangnianti-plan-04",
+      "type": "Plan",
+      "label": "光年梯 月付 220GB"
+    },
+    {
+      "id": "plan:guangnianti-plan-05",
+      "type": "Plan",
+      "label": "光年梯 月付 450GB"
+    },
+    {
+      "id": "plan:guangnianti-plan-06",
+      "type": "Plan",
+      "label": "光年梯 月付 900GB"
+    },
+    {
+      "id": "plan:guangnianti-plan-07",
+      "type": "Plan",
+      "label": "光年梯 定制方案 500GB"
+    },
+    {
+      "id": "plan:langwang-plan-01",
+      "type": "Plan",
+      "label": "浪网 年付 80GB"
+    },
+    {
+      "id": "plan:langwang-plan-02",
+      "type": "Plan",
+      "label": "浪网 月付 150GB"
+    },
+    {
+      "id": "plan:langwang-plan-03",
+      "type": "Plan",
+      "label": "浪网 月付 400GB"
+    },
+    {
+      "id": "plan:langwang-plan-04",
+      "type": "Plan",
+      "label": "浪网 月付 800GB"
+    },
+    {
+      "id": "plan:langwang-plan-05",
+      "type": "Plan",
+      "label": "浪网 月付 2TB"
+    },
+    {
+      "id": "plan:langwang-plan-06",
+      "type": "Plan",
+      "label": "浪网 一次性流量包 180GB"
+    },
+    {
+      "id": "plan:langwang-plan-07",
+      "type": "Plan",
+      "label": "浪网 一次性流量包 450GB"
+    },
+    {
+      "id": "plan:langwang-plan-08",
+      "type": "Plan",
+      "label": "浪网 一次性流量包 900GB"
+    },
+    {
+      "id": "plan:langwang-plan-09",
+      "type": "Plan",
+      "label": "浪网 定制方案 500GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-01",
+      "type": "Plan",
+      "label": "边缘节点 月付 50GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-02",
+      "type": "Plan",
+      "label": "边缘节点 月付 120GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-03",
+      "type": "Plan",
+      "label": "边缘节点 月付 200GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-04",
+      "type": "Plan",
+      "label": "边缘节点 月付 250GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-05",
+      "type": "Plan",
+      "label": "边缘节点 月付 499GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-06",
+      "type": "Plan",
+      "label": "边缘节点 月付 1TB"
+    },
+    {
+      "id": "plan:bianyuan-plan-07",
+      "type": "Plan",
+      "label": "边缘节点 年付 45GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-08",
+      "type": "Plan",
+      "label": "边缘节点 定制方案"
+    },
+    {
+      "id": "plan:bianyuan-plan-09",
+      "type": "Plan",
+      "label": "边缘节点 一次性流量包 200GB"
+    },
+    {
+      "id": "plan:bianyuan-plan-10",
+      "type": "Plan",
+      "label": "边缘节点 一次性流量包 450GB"
+    },
+    {
+      "id": "plan:jilian-plan-01",
+      "type": "Plan",
+      "label": "极连云 年付 60GB"
+    },
+    {
+      "id": "plan:jilian-plan-02",
+      "type": "Plan",
+      "label": "极连云 月付 100GB"
+    },
+    {
+      "id": "plan:jilian-plan-03",
+      "type": "Plan",
+      "label": "极连云 月付 200GB"
+    },
+    {
+      "id": "plan:jilian-plan-04",
+      "type": "Plan",
+      "label": "极连云 月付 500GB"
+    },
+    {
+      "id": "plan:jilian-plan-05",
+      "type": "Plan",
+      "label": "极连云 月付 1TB"
+    },
+    {
+      "id": "plan:jilian-plan-06",
+      "type": "Plan",
+      "label": "极连云 一次性流量包 200GB"
+    },
+    {
+      "id": "plan:jilian-plan-07",
+      "type": "Plan",
+      "label": "极连云 一次性流量包 600GB"
+    },
+    {
+      "id": "plan:jilian-plan-08",
+      "type": "Plan",
+      "label": "极连云 定制方案 500GB"
+    },
+    {
+      "id": "coupon:CPN-01",
+      "type": "CouponClue",
+      "label": "kexin888"
+    },
+    {
+      "id": "coupon:CPN-02",
+      "type": "CouponClue",
+      "label": "firefly"
+    },
+    {
+      "id": "coupon:CPN-03",
+      "type": "CouponClue",
+      "label": "weifengse"
+    },
+    {
+      "id": "coupon:CPN-04",
+      "type": "CouponClue",
+      "label": "wuyou666"
+    },
+    {
+      "id": "coupon:CPN-05",
+      "type": "CouponClue",
+      "label": "shanyue"
+    },
+    {
+      "id": "coupon:CPN-06",
+      "type": "CouponClue",
+      "label": "lingmao"
+    },
+    {
+      "id": "coupon:CPN-07",
+      "type": "CouponClue",
+      "label": "kuajie"
+    },
+    {
+      "id": "coupon:CPN-08",
+      "type": "CouponClue",
+      "label": "flycatess"
+    },
+    {
+      "id": "coupon:CPN-09",
+      "type": "CouponClue",
+      "label": "rabbit"
+    },
+    {
+      "id": "coupon:CPN-10",
+      "type": "CouponClue",
+      "label": "U1S1"
+    },
+    {
+      "id": "coupon:CPN-11",
+      "type": "CouponClue",
+      "label": "AMM"
+    },
+    {
+      "id": "coupon:CPN-12",
+      "type": "CouponClue",
+      "label": "sogo10000"
+    },
+    {
+      "id": "coupon:CPN-13",
+      "type": "CouponClue",
+      "label": "nmw88s"
+    },
+    {
+      "id": "coupon:CPN-14",
+      "type": "CouponClue",
+      "label": "1FLYYUN"
+    },
+    {
+      "id": "coupon:CPN-15",
+      "type": "CouponClue",
+      "label": "mm88"
+    },
+    {
+      "id": "coupon:CPN-16",
+      "type": "CouponClue",
+      "label": "988"
+    },
+    {
+      "id": "coupon:CPN-17",
+      "type": "CouponClue",
+      "label": "moonse"
+    },
+    {
+      "id": "coupon:CPN-18",
+      "type": "CouponClue",
+      "label": "dly88"
+    },
+    {
+      "id": "coupon:CPN-19",
+      "type": "CouponClue",
+      "label": "yjx888"
+    },
+    {
+      "id": "coupon:CPN-20",
+      "type": "CouponClue",
+      "label": "yjx888"
+    },
+    {
+      "id": "coupon:CPN-21",
+      "type": "CouponClue",
+      "label": "by668"
+    },
+    {
+      "id": "coupon:CPN-22",
+      "type": "CouponClue",
+      "label": "xk808"
+    },
+    {
+      "id": "client:clash-verge-rev",
+      "type": "Client",
+      "label": "Clash Verge Rev",
+      "canonicalURL": "/clients/clash-verge-rev/"
+    },
+    {
+      "id": "client:v2rayn",
+      "type": "Client",
+      "label": "v2rayN",
+      "canonicalURL": "/clients/v2rayn/"
+    },
+    {
+      "id": "client:flclash",
+      "type": "Client",
+      "label": "FlClash",
+      "canonicalURL": "/clients/flclash/"
+    },
+    {
+      "id": "client:clash-nyanpasu",
+      "type": "Client",
+      "label": "Clash Nyanpasu",
+      "canonicalURL": "/clients/clash-nyanpasu/"
+    },
+    {
+      "id": "client:hiddify",
+      "type": "Client",
+      "label": "Hiddify",
+      "canonicalURL": "/clients/hiddify/"
+    },
+    {
+      "id": "client:karing",
+      "type": "Client",
+      "label": "Karing",
+      "canonicalURL": "/clients/karing/"
+    },
+    {
+      "id": "client:clash-mi",
+      "type": "Client",
+      "label": "Clash Mi",
+      "canonicalURL": "/clients/clash-mi/"
+    },
+    {
+      "id": "client:clash-party",
+      "type": "Client",
+      "label": "Clash Party",
+      "canonicalURL": "/clients/clash-party/"
+    },
+    {
+      "id": "client:v2rayng",
+      "type": "Client",
+      "label": "v2rayNG",
+      "canonicalURL": "/clients/v2rayng/"
+    },
+    {
+      "id": "client:clash-meta-for-android",
+      "type": "Client",
+      "label": "Clash Meta for Android",
+      "canonicalURL": "/clients/clash-meta-for-android/"
+    },
+    {
+      "id": "client:nekobox-for-android",
+      "type": "Client",
+      "label": "NekoBox for Android",
+      "canonicalURL": "/clients/nekobox-for-android/"
+    },
+    {
+      "id": "client:sing-box-for-android",
+      "type": "Client",
+      "label": "sing-box for Android",
+      "canonicalURL": "/clients/sing-box-for-android/"
+    },
+    {
+      "id": "client:shadowrocket",
+      "type": "Client",
+      "label": "Shadowrocket",
+      "canonicalURL": "/clients/shadowrocket/"
+    },
+    {
+      "id": "client:stash",
+      "type": "Client",
+      "label": "Stash",
+      "canonicalURL": "/clients/stash/"
+    },
+    {
+      "id": "client:quantumult-x",
+      "type": "Client",
+      "label": "Quantumult X",
+      "canonicalURL": "/clients/quantumult-x/"
+    },
+    {
+      "id": "client:surge-5",
+      "type": "Client",
+      "label": "Surge 5",
+      "canonicalURL": "/clients/surge-5/"
+    },
+    {
+      "id": "client:sing-box-for-ios",
+      "type": "Client",
+      "label": "sing-box for iOS",
+      "canonicalURL": "/clients/sing-box-for-ios/"
+    },
+    {
+      "id": "client:streisand",
+      "type": "Client",
+      "label": "Streisand",
+      "canonicalURL": "/clients/streisand/"
+    },
+    {
+      "id": "client:potatso",
+      "type": "Client",
+      "label": "Potatso",
+      "canonicalURL": "/clients/potatso/"
+    },
+    {
+      "id": "client:oneclick",
+      "type": "Client",
+      "label": "OneClick",
+      "canonicalURL": "/clients/oneclick/"
+    },
+    {
+      "id": "client:surge-mac",
+      "type": "Client",
+      "label": "Surge Mac",
+      "canonicalURL": "/clients/surge-mac/"
+    },
+    {
+      "id": "client:sing-box-for-macos",
+      "type": "Client",
+      "label": "sing-box for macOS",
+      "canonicalURL": "/clients/sing-box-for-macos/"
+    },
+    {
+      "id": "client:v2raya",
+      "type": "Client",
+      "label": "v2rayA",
+      "canonicalURL": "/clients/v2raya/"
+    },
+    {
+      "id": "client:sing-box-for-desktop",
+      "type": "Client",
+      "label": "sing-box for Desktop",
+      "canonicalURL": "/clients/sing-box-for-desktop/"
+    },
+    {
+      "id": "client:openclash",
+      "type": "Client",
+      "label": "OpenClash",
+      "canonicalURL": "/clients/openclash/"
+    },
+    {
+      "id": "client:passwall2",
+      "type": "Client",
+      "label": "PassWall2",
+      "canonicalURL": "/clients/passwall2/"
+    },
+    {
+      "id": "client:nikki",
+      "type": "Client",
+      "label": "Nikki",
+      "canonicalURL": "/clients/nikki/"
+    },
+    {
+      "id": "client:homeproxy",
+      "type": "Client",
+      "label": "HomeProxy",
+      "canonicalURL": "/clients/homeproxy/"
+    }
+  ],
+  "edges": [
+    {
+      "from": "brand:kexinyun",
+      "to": "delivery:THIRD_PARTY_MENTIONED_CONFLICT",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "CONFLICT",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:dalaoyun",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:ermao",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "delivery:NO_SUBSCRIPTION_LINK_STATED",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "delivery:UNSPECIFIED_IN_SOURCE",
+      "relation": "HAS_DELIVERY_METHOD",
+      "certainty": "EXPLICIT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "plan:kexinyun-plan-10",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-KEXINYUN-01"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "plan:muguang-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "plan:weifeng-plan-10",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "plan:feimao-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:dalaoyun",
+      "to": "plan:dalaoyun-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-10",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-11",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "plan:firefly-plan-12",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "plan:wuyou-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "plan:shanyue-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "plan:lingmao-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "plan:lingmao-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "plan:lingmao-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "plan:lingmao-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "plan:lingmao-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "plan:lingmao-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "plan:kuajie-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "plan:kuajie-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "plan:kuajie-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "plan:kuajie-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "plan:kuajie-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "plan:weitu-plan-10",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "plan:u1s1-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "plan:u1s1-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "plan:u1s1-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "plan:u1s1-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "plan:u1s1-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "plan:guangsu-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "plan:sogo-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "plan:xingdaomeng-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:ermao",
+      "to": "plan:ermao-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:ermao",
+      "to": "plan:ermao-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:ermao",
+      "to": "plan:ermao-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:ermao",
+      "to": "plan:ermao-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "plan:yifan-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "plan:yifan-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "plan:yifan-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "plan:yifan-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "plan:yifan-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "plan:quanqiu-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "plan:yinxingren-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "plan:kuaili-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "plan:kuaili-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "plan:kuaili-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "plan:kuaili-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "plan:kuaili-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kuaili",
+      "to": "plan:kuaili-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:liulian",
+      "to": "plan:liulian-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shandianshu",
+      "to": "plan:shandianshu-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:huanqiuti",
+      "to": "plan:huanqiuti-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "plan:shenxing-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "plan:shenxing-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "plan:shenxing-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "plan:shenxing-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "plan:shenxing-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "plan:shenxing-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-10",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "plan:yunjiexian-plan-11",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:yuzhou",
+      "to": "plan:yuzhou-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:feiv",
+      "to": "plan:feiv-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:tiziyun",
+      "to": "plan:tiziyun-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:lingdong",
+      "to": "plan:lingdong-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "plan:sujie-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "plan:sujie-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "plan:sujie-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "plan:sujie-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "plan:sujie-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:sujie",
+      "to": "plan:sujie-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:guangnianti",
+      "to": "plan:guangnianti-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:langwang",
+      "to": "plan:langwang-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CONFLICT",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-09",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "plan:bianyuan-plan-10",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-01",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-02",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-03",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-04",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-05",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-06",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-07",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:jilian",
+      "to": "plan:jilian-plan-08",
+      "relation": "OFFERS_PLAN",
+      "certainty": "CANDIDATE",
+      "source": "EV-BRANDS-V22"
+    },
+    {
+      "from": "brand:kexinyun",
+      "to": "coupon:CPN-01",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-KEXINYUN-V1"
+    },
+    {
+      "from": "brand:firefly",
+      "to": "coupon:CPN-02",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:weifeng",
+      "to": "coupon:CPN-03",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:wuyou",
+      "to": "coupon:CPN-04",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:shanyue",
+      "to": "coupon:CPN-05",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:lingmao",
+      "to": "coupon:CPN-06",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:kuajie",
+      "to": "coupon:CPN-07",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:feimao",
+      "to": "coupon:CPN-08",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:weitu",
+      "to": "coupon:CPN-09",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:u1s1",
+      "to": "coupon:CPN-10",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:guangsu",
+      "to": "coupon:CPN-11",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:sogo",
+      "to": "coupon:CPN-12",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:xingdaomeng",
+      "to": "coupon:CPN-13",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:yifan",
+      "to": "coupon:CPN-14",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:muguang",
+      "to": "coupon:CPN-15",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:quanqiu",
+      "to": "coupon:CPN-16",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:yinxingren",
+      "to": "coupon:CPN-17",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:dalaoyun",
+      "to": "coupon:CPN-18",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:shenxing",
+      "to": "coupon:CPN-19",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CONFLICT",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:yunjiexian",
+      "to": "coupon:CPN-20",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CONFLICT",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "coupon:CPN-21",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "brand:bianyuan",
+      "to": "coupon:CPN-22",
+      "relation": "HAS_COUPON_CLUE",
+      "certainty": "CANDIDATE",
+      "source": "SRC-BRANDS-V2.2"
+    },
+    {
+      "from": "client:clash-verge-rev",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-verge-rev",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-verge-rev",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-verge-rev",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-verge-rev",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-verge-rev",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "core:Xray-core",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayn",
+      "to": "core:Mihomo",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:flclash",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "core:Mihomo",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-nyanpasu",
+      "to": "core:Clash-rs",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:hiddify",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:karing",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-mi",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-party",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-party",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-party",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-party",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-party",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-party",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayng",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayng",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayng",
+      "to": "arch:armeabi-v7a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayng",
+      "to": "arch:x86_64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2rayng",
+      "to": "core:Xray-core",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-meta-for-android",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-meta-for-android",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-meta-for-android",
+      "to": "arch:armeabi-v7a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-meta-for-android",
+      "to": "arch:x86_64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:clash-meta-for-android",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nekobox-for-android",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nekobox-for-android",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nekobox-for-android",
+      "to": "arch:armeabi-v7a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nekobox-for-android",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-android",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-android",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-android",
+      "to": "arch:armeabi-v7a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-android",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:shadowrocket",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:shadowrocket",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:shadowrocket",
+      "to": "core:自研商业内核",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:stash",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:stash",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:stash",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:stash",
+      "to": "core:Clash 规则兼容商业内核",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:quantumult-x",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:quantumult-x",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:quantumult-x",
+      "to": "core:自研商业内核",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-5",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-5",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-5",
+      "to": "core:Surge 商业网络栈",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-ios",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-ios",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-ios",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:streisand",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:streisand",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:streisand",
+      "to": "core:Xray-core / sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:potatso",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:potatso",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:potatso",
+      "to": "core:传统轻量代理内核",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:oneclick",
+      "to": "os:iOS/iPadOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:oneclick",
+      "to": "os:Android",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:oneclick",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:oneclick",
+      "to": "arch:arm64-v8a",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:oneclick",
+      "to": "core:V2Ray / Trojan 兼容内核",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-mac",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-mac",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-mac",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:surge-mac",
+      "to": "core:Surge 商业网络栈",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-macos",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-macos",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-macos",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-macos",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "core:Xray-core",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:v2raya",
+      "to": "core:v2ray-core",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-desktop",
+      "to": "os:Windows",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-desktop",
+      "to": "os:macOS",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-desktop",
+      "to": "os:Linux",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-desktop",
+      "to": "arch:x64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-desktop",
+      "to": "arch:arm64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:sing-box-for-desktop",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:openclash",
+      "to": "os:OpenWrt",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:openclash",
+      "to": "arch:x86_64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:openclash",
+      "to": "arch:aarch64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:openclash",
+      "to": "arch:mipsel",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:openclash",
+      "to": "arch:armv7",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:openclash",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "os:OpenWrt",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "arch:x86_64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "arch:aarch64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "arch:mipsel",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "arch:armv7",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "core:Xray-core",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:passwall2",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nikki",
+      "to": "os:OpenWrt",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nikki",
+      "to": "arch:x86_64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nikki",
+      "to": "arch:aarch64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:nikki",
+      "to": "core:Mihomo (Clash.Meta)",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:homeproxy",
+      "to": "os:OpenWrt",
+      "relation": "SUPPORTS_OS",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:homeproxy",
+      "to": "arch:x86_64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:homeproxy",
+      "to": "arch:aarch64",
+      "relation": "SUPPORTS_ARCH",
+      "certainty": "CANDIDATE",
+      "source": "EV-CLIENTS-V20"
+    },
+    {
+      "from": "client:homeproxy",
+      "to": "core:sing-box",
+      "relation": "USES_CORE",
+      "certainty": "EXPLICIT",
+      "source": "EV-CLIENTS-V20"
+    }
+  ]
+}

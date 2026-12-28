@@ -1,0 +1,1732 @@
+[
+  {
+    "clientId": "clash-verge-rev",
+    "slug": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "aliases": [
+      "Clash Verge",
+      "CVR"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10/11",
+      "macOS": "macOS 11+",
+      "Linux": "Ubuntu 20.04+ / 主流发行版"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": "以官方 GitHub Releases 最新稳定版为准",
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "v2rayn",
+    "slug": "v2rayn",
+    "name": "v2rayN",
+    "aliases": [
+      "V2RayN"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10/11 (.NET Desktop Runtime)",
+      "macOS": "macOS 12+",
+      "Linux": "主流桌面发行版"
+    },
+    "core": [
+      "Xray-core",
+      "sing-box",
+      "Mihomo"
+    ],
+    "protocols": [
+      "VMess",
+      "VLESS",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "JSON",
+      "URI Share Links"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "JSON",
+      "Clash"
+    ],
+    "officialProject": "https://github.com/2dust/v2rayN",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": "以官方 GitHub Releases 为准",
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "flclash",
+    "slug": "flclash",
+    "name": "FlClash",
+    "aliases": [
+      "FLClash"
+    ],
+    "category": "cross_platform",
+    "supportedPlatforms": [
+      "Windows",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64",
+      "arm64-v8a"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10+",
+      "Android": "Android 8.0+",
+      "macOS": "macOS 11+",
+      "Linux": "x64/arm64"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/chen08209/FlClash",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": "以官方 GitHub Releases 为准",
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "clash-nyanpasu",
+    "slug": "clash-nyanpasu",
+    "name": "Clash Nyanpasu",
+    "aliases": [
+      "Nyanpasu"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10/11",
+      "macOS": "macOS 11+",
+      "Linux": "主流发行版"
+    },
+    "core": [
+      "Mihomo",
+      "Clash-rs"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/libnyanpasu/clash-nyanpasu",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "hiddify",
+    "slug": "hiddify",
+    "name": "Hiddify",
+    "aliases": [
+      "Hiddify App",
+      "Hiddify Next"
+    ],
+    "category": "cross_platform",
+    "supportedPlatforms": [
+      "Windows",
+      "Android",
+      "iOS/iPadOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64",
+      "arm64-v8a"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10+",
+      "Android": "Android 8.0+",
+      "iOS/iPadOS": "iOS 15+（逐版本核验）",
+      "macOS": "macOS 11+",
+      "Linux": "x64/arm64"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC",
+      "SSH"
+    ],
+    "configFormats": [
+      "sing-box JSON",
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "sing-box",
+      "Base64",
+      "Clash"
+    ],
+    "officialProject": "https://github.com/hiddify/hiddify-app",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "karing",
+    "slug": "karing",
+    "name": "Karing",
+    "aliases": [
+      "Karing Proxy"
+    ],
+    "category": "cross_platform",
+    "supportedPlatforms": [
+      "Windows",
+      "Android",
+      "iOS/iPadOS",
+      "macOS"
+    ],
+    "architectures": [
+      "x64",
+      "arm64",
+      "arm64-v8a"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10+",
+      "Android": "Android 8.0+",
+      "iOS/iPadOS": "iOS 15+（以商店页面为准）",
+      "macOS": "macOS 12+"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box JSON",
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash",
+      "sing-box",
+      "V2Ray Base64"
+    ],
+    "officialProject": "https://github.com/KaringX/karing",
+    "officialStore": null,
+    "license": "专有/开源混合（以官方仓库声明为准）",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "clash-mi",
+    "slug": "clash-mi",
+    "name": "Clash Mi",
+    "aliases": [
+      "ClashMi"
+    ],
+    "category": "cross_platform",
+    "supportedPlatforms": [
+      "Windows",
+      "Android",
+      "iOS/iPadOS",
+      "macOS"
+    ],
+    "architectures": [
+      "x64",
+      "arm64",
+      "arm64-v8a"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10+",
+      "Android": "Android 8.0+",
+      "iOS/iPadOS": "iOS 15+（逐版本核验）",
+      "macOS": "macOS 12+"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/KaringX/clashmi",
+    "officialStore": null,
+    "license": "以官方仓库为准",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "clash-party",
+    "slug": "clash-party",
+    "name": "Clash Party",
+    "aliases": [
+      "Mihomo Party"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10+",
+      "macOS": "macOS 11+",
+      "Linux": "主流桌面发行版"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/mihomo-party-org/clash-party",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "v2rayng",
+    "slug": "v2rayng",
+    "name": "v2rayNG",
+    "aliases": [
+      "V2RayNG"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "minimumOS": {
+      "Android": "Android 6.0+（建议 Android 9+）"
+    },
+    "core": [
+      "Xray-core"
+    ],
+    "protocols": [
+      "VMess",
+      "VLESS",
+      "Shadowsocks",
+      "Trojan",
+      "Hysteria2",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "JSON",
+      "URI"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "JSON"
+    ],
+    "officialProject": "https://github.com/2dust/v2rayNG",
+    "officialStore": "https://play.google.com/store/apps/details?id=com.v2ray.ang",
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": "以官方 GitHub Releases 为准",
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "clash-meta-for-android",
+    "slug": "clash-meta-for-android",
+    "name": "Clash Meta for Android",
+    "aliases": [
+      "CMFA"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "minimumOS": {
+      "Android": "Android 7.0+"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "nekobox-for-android",
+    "slug": "nekobox-for-android",
+    "name": "NekoBox for Android",
+    "aliases": [
+      "NekoBox"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "minimumOS": {
+      "Android": "Android 7.0+"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box JSON",
+      "URI"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "sing-box"
+    ],
+    "officialProject": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "sing-box-for-android",
+    "slug": "sing-box-for-android",
+    "name": "sing-box for Android",
+    "aliases": [
+      "SFA"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "minimumOS": {
+      "Android": "Android 8.0+"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "sing-box JSON"
+    ],
+    "subscriptionFormats": [
+      "sing-box 远程配置"
+    ],
+    "officialProject": "https://github.com/SagerNet/sing-box",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "shadowrocket",
+    "slug": "shadowrocket",
+    "name": "Shadowrocket",
+    "aliases": [
+      "小火箭"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 12.0+（以 App Store 当期要求为准，其他 Apple 设备需另行核对）"
+    },
+    "core": [
+      "自研商业内核"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "Shadowrocket Conf",
+      "URI"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "SIP008",
+      "Clash 转换兼容"
+    ],
+    "officialProject": null,
+    "officialStore": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "license": "商业付费软件（软件授权费与机场服务费完全独立）",
+    "paidApp": true,
+    "releaseVersion": "以 App Store 为准",
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "stash",
+    "slug": "stash",
+    "name": "Stash",
+    "aliases": [
+      "Stash iOS"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS",
+      "macOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 14+",
+      "macOS": "macOS 12+ (Apple Silicon/对应版本)"
+    },
+    "core": [
+      "Clash 规则兼容商业内核"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://stash.wiki/",
+    "officialStore": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "license": "商业付费软件",
+    "paidApp": true,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "quantumult-x",
+    "slug": "quantumult-x",
+    "name": "Quantumult X",
+    "aliases": [
+      "圈X",
+      "QX"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 13+"
+    },
+    "core": [
+      "自研商业内核"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan",
+      "HTTP/SOCKS5"
+    ],
+    "configFormats": [
+      "Quantumult X Conf"
+    ],
+    "subscriptionFormats": [
+      "QX 订阅格式"
+    ],
+    "officialProject": null,
+    "officialStore": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "license": "商业付费软件",
+    "paidApp": true,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "surge-5",
+    "slug": "surge-5",
+    "name": "Surge 5",
+    "aliases": [
+      "Surge iOS"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 15+"
+    },
+    "core": [
+      "Surge 商业网络栈"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan",
+      "TUIC",
+      "Hysteria2",
+      "Snell",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "Surge Conf"
+    ],
+    "subscriptionFormats": [
+      "Surge Managed Profile"
+    ],
+    "officialProject": "https://nssurge.com/",
+    "officialStore": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "license": "商业订阅/买断授权",
+    "paidApp": true,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "sing-box-for-ios",
+    "slug": "sing-box-for-ios",
+    "name": "sing-box for iOS",
+    "aliases": [
+      "SFI"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 15+"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box JSON"
+    ],
+    "subscriptionFormats": [
+      "sing-box 远程配置"
+    ],
+    "officialProject": "https://github.com/SagerNet/sing-box",
+    "officialStore": "https://apps.apple.com/us/app/sing-box-vt/id6673731168",
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "streisand",
+    "slug": "streisand",
+    "name": "Streisand",
+    "aliases": [],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 14+"
+    },
+    "core": [
+      "Xray-core / sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2"
+    ],
+    "configFormats": [
+      "URI",
+      "JSON"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "JSON"
+    ],
+    "officialProject": null,
+    "officialStore": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "license": "免费闭源（含内购项以商店为准）",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "MAINTAINED_VERIFY_RELEASE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "potatso",
+    "slug": "potatso",
+    "name": "Potatso",
+    "aliases": [
+      "Potatso Lite"
+    ],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS"
+    ],
+    "architectures": [
+      "arm64"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 12+"
+    },
+    "core": [
+      "传统轻量代理内核"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "SOCKS5",
+      "HTTP"
+    ],
+    "configFormats": [
+      "URI"
+    ],
+    "subscriptionFormats": [
+      "基础订阅（新协议支持有限）"
+    ],
+    "officialProject": null,
+    "officialStore": null,
+    "license": "免费/内购（维护状态需核验）",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "LEGACY_OR_VERIFY",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "oneclick",
+    "slug": "oneclick",
+    "name": "OneClick",
+    "aliases": [],
+    "category": "mobile",
+    "supportedPlatforms": [
+      "iOS/iPadOS",
+      "Android"
+    ],
+    "architectures": [
+      "arm64",
+      "arm64-v8a"
+    ],
+    "minimumOS": {
+      "iOS/iPadOS": "iOS 13+",
+      "Android": "Android 7.0+"
+    },
+    "core": [
+      "V2Ray / Trojan 兼容内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "configFormats": [
+      "URI"
+    ],
+    "subscriptionFormats": [
+      "Base64 订阅"
+    ],
+    "officialProject": null,
+    "officialStore": null,
+    "license": "免费闭源（协议与维护状态需核验）",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "LEGACY_OR_VERIFY",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "surge-mac",
+    "slug": "surge-mac",
+    "name": "Surge Mac",
+    "aliases": [
+      "Surge for macOS"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "macOS"
+    ],
+    "architectures": [
+      "arm64",
+      "x64"
+    ],
+    "minimumOS": {
+      "macOS": "macOS 12+"
+    },
+    "core": [
+      "Surge 商业网络栈"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan",
+      "TUIC",
+      "Hysteria2",
+      "Snell",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "Surge Conf"
+    ],
+    "subscriptionFormats": [
+      "Surge Managed Profile"
+    ],
+    "officialProject": "https://nssurge.com/",
+    "officialStore": null,
+    "license": "商业付费授权",
+    "paidApp": true,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "sing-box-for-macos",
+    "slug": "sing-box-for-macos",
+    "name": "sing-box for macOS",
+    "aliases": [
+      "SFM"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "macOS"
+    ],
+    "architectures": [
+      "arm64",
+      "x64"
+    ],
+    "minimumOS": {
+      "macOS": "macOS 13+"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box JSON"
+    ],
+    "subscriptionFormats": [
+      "sing-box 远程配置"
+    ],
+    "officialProject": "https://github.com/SagerNet/sing-box",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "v2raya",
+    "slug": "v2raya",
+    "name": "v2rayA",
+    "aliases": [
+      "V2RayA"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "minimumOS": {
+      "Linux": "systemd / Docker 主流 Linux",
+      "Windows": "Windows 10+",
+      "macOS": "macOS 11+"
+    },
+    "core": [
+      "Xray-core",
+      "v2ray-core"
+    ],
+    "protocols": [
+      "VMess",
+      "VLESS",
+      "Shadowsocks",
+      "Trojan",
+      "SSR"
+    ],
+    "configFormats": [
+      "Web UI 管理",
+      "JSON"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "URI"
+    ],
+    "officialProject": "https://github.com/v2rayA/v2rayA",
+    "officialStore": null,
+    "license": "AGPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "sing-box-for-desktop",
+    "slug": "sing-box-for-desktop",
+    "name": "sing-box for Desktop",
+    "aliases": [
+      "sing-box CLI/Desktop"
+    ],
+    "category": "desktop",
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "minimumOS": {
+      "Windows": "Windows 10+",
+      "macOS": "macOS 12+",
+      "Linux": "glibc / musl 发行版"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "sing-box JSON"
+    ],
+    "subscriptionFormats": [
+      "手动/脚本拉取 JSON"
+    ],
+    "officialProject": "https://github.com/SagerNet/sing-box",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "openclash",
+    "slug": "openclash",
+    "name": "OpenClash",
+    "aliases": [
+      "luci-app-openclash"
+    ],
+    "category": "router_gateway",
+    "supportedPlatforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "mipsel",
+      "armv7"
+    ],
+    "minimumOS": {
+      "OpenWrt": "OpenWrt 21.02+（需核对防火墙 nftables/iptables 及固件架构）"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/vernesong/OpenClash",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "passwall2",
+    "slug": "passwall2",
+    "name": "PassWall2",
+    "aliases": [
+      "luci-app-passwall2"
+    ],
+    "category": "router_gateway",
+    "supportedPlatforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "mipsel",
+      "armv7"
+    ],
+    "minimumOS": {
+      "OpenWrt": "OpenWrt 22.03+（以固件与架构依赖为准）"
+    },
+    "core": [
+      "Xray-core",
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2"
+    ],
+    "configFormats": [
+      "LuCI UCI",
+      "JSON"
+    ],
+    "subscriptionFormats": [
+      "Base64",
+      "JSON"
+    ],
+    "officialProject": "https://github.com/xiaorouji/openwrt-passwall2",
+    "officialStore": null,
+    "license": "MIT",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "nikki",
+    "slug": "nikki",
+    "name": "Nikki",
+    "aliases": [
+      "OpenWrt Nikki",
+      "MihomoTProxy"
+    ],
+    "category": "router_gateway",
+    "supportedPlatforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64"
+    ],
+    "minimumOS": {
+      "OpenWrt": "OpenWrt 23.05+ (nftables / firewall4)"
+    },
+    "core": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "subscriptionFormats": [
+      "Clash / Mihomo 订阅"
+    ],
+    "officialProject": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "officialStore": null,
+    "license": "MIT",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  },
+  {
+    "clientId": "homeproxy",
+    "slug": "homeproxy",
+    "name": "HomeProxy",
+    "aliases": [
+      "luci-app-homeproxy"
+    ],
+    "category": "router_gateway",
+    "supportedPlatforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "aarch64"
+    ],
+    "minimumOS": {
+      "OpenWrt": "ImmortalWrt / OpenWrt 23.05+ (firewall4)"
+    },
+    "core": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box JSON",
+      "LuCI UCI"
+    ],
+    "subscriptionFormats": [
+      "sing-box / Base64 转换"
+    ],
+    "officialProject": "https://github.com/immortalwrt/homeproxy",
+    "officialStore": null,
+    "license": "GPL-3.0",
+    "paidApp": false,
+    "releaseVersion": null,
+    "releaseDate": null,
+    "maintenanceStatus": "ACTIVE_CANDIDATE",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "testStatus": "DOCS_ONLY",
+    "installChecklist": [
+      "核对当前设备操作系统版本与 CPU 架构（x64 / arm64 / arm64-v8a）",
+      "仅从官方 GitHub Releases 或官方应用商店获取安装包，切勿使用未知第三方打包文件",
+      "确认所用服务商是否提供对应格式的第三方订阅（若服务商仅限专属客户端，则无法直接导入）"
+    ],
+    "commonIssues": [
+      "安装包架构选错（例如在 ARM64 设备误装 x64 安装包）导致无法运行",
+      "服务商订阅格式与客户端内核版本不匹配导致解析报错",
+      "系统代理开关与 TUN 虚拟网卡模式混用造成 DNS 异常或回环"
+    ],
+    "uninstallNotes": "卸载前先关闭系统代理与 TUN 模式，避免残留代理地址导致本地断网；必要时重置系统网络代理设置。",
+    "evidenceIds": [
+      "EV-CLIENTS-V20"
+    ]
+  }
+]

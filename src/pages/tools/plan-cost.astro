@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="套餐成本计算器 - 首付实付与月均折算对照 | 梯子工具"
+  description="分离机场套餐首付实付金额与月均折算价，按实际计划使用月数对比年付 96 元与月付 25 元的真实现金支出。"
+  canonicalPath="/tools/plan-cost/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '套餐成本计算器', url: '/tools/plan-cost/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 04 · 套餐成本核算</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">套餐成本计算器</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      年付 96 元折合 8 元/月，不代表可以按 8 元单月购买。输入首付、周期与计划使用月数，核算真实累计支出与单位流量成本。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(190px, 1fr));gap:14px;margin-bottom:18px;">
+        <div><label>实付首付（元）</label><input id="c-pay" type="number" min="0" value="96" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>付款周期（月）</label><input id="c-months" type="number" min="1" max="120" value="12" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>每月额度（GB）</label><input id="c-quota" type="number" min="0" value="60" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>计划使用（月）</label><input id="c-use" type="number" min="1" max="120" value="3" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+      </div>
+
+      <div style="background:var(--soft-gray);padding:20px;border-radius:16px;display:grid;grid-template-columns:repeat(auto-fit, minmax(170px, 1fr));gap:14px;">
+        <div><div style="font-size:0.8rem;color:var(--ink-secondary);">首付实付</div><div id="c-o1" class="mono" style="font-size:1.7rem;font-weight:800;">¥96</div></div>
+        <div><div style="font-size:0.8rem;color:var(--ink-secondary);">月均折算（非月付价）</div><div id="c-o2" class="mono" style="font-size:1.7rem;font-weight:800;">¥8/月</div></div>
+        <div><div style="font-size:0.8rem;color:var(--ink-secondary);">计划期内总支出</div><div id="c-o3" class="mono" style="font-size:1.7rem;font-weight:800;color:#9C350D;">¥96</div></div>
+        <div><div style="font-size:0.8rem;color:var(--ink-secondary);">名义单位成本</div><div id="c-o4" class="mono" style="font-size:1.7rem;font-weight:800;">¥0.1333/GB</div></div>
+      </div>
+      <div id="c-note" style="margin-top:12px;font-size:0.86rem;color:var(--ink-secondary);"></div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;font-size:1.15rem;">对照案例：96 元年付（60GB/月）vs 25 元月付（150GB/月）</h2>
+      <p style="margin-bottom:0;font-size:0.92rem;">假设价格不变且无退款：连续用 3 个月时，月付总计 75 元（低于年付 96 元且额度更高）；用满 4 个月时，月付总计 100 元（高于年付 96 元，但每月额度 150GB 与 60GB 不同）。详见 <a href="/plans/payment-cycle/" style="text-decoration:underline;color:#B43D0E;">付款周期对比专题</a>。</p>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      function run() {
+        const pay = Number(document.getElementById('c-pay').value);
+        const m = Number(document.getElementById('c-months').value);
+        const q = Number(document.getElementById('c-quota').value);
+        const use = Number(document.getElementById('c-use').value);
+        if (!Number.isFinite(pay) || pay < 0 || !Number.isFinite(m) || m <= 0 || !Number.isFinite(use) || use <= 0) {
+          document.getElementById('c-note').textContent = '请输入有效的首付金额、付款周期与使用月数。'; return;
+        }
+        const eq = Math.round((pay / m) * 100) / 100;
+        const cycles = Math.ceil(use / m);
+        const total = Math.round(cycles * pay * 100) / 100;
+        const eff = Math.round((total / use) * 100) / 100;
+        const unit = q > 0 ? Math.round((eq / q) * 10000) / 10000 : null;
+        document.getElementById('c-o1').textContent = `¥${pay}`;
+        document.getElementById('c-o2').textContent = `¥${eq}/月`;
+        document.getElementById('c-o3').textContent = `¥${total}`;
+        document.getElementById('c-o4').textContent = unit !== null ? `¥${unit}/GB` : '未知';
+        document.getElementById('c-note').textContent = `需购买 ${cycles} 个周期，按实际使用 ${use} 个月摊销约 ¥${eff}/月（假设不退款且续费价不变）。一次性流量包请改用一次性流量计算器。`;
+      }
+      ['c-pay', 'c-months', 'c-quota', 'c-use'].forEach((id) => document.getElementById(id).addEventListener('input', run));
+      run();
+    })();
+  </script>
+</BaseLayout>

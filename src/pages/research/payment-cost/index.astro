@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const rows = [
+  { months: 1, annualTotal: '¥96', monthlyTotal: '¥25', oneTime50: '¥50', note: '短期 1 个月体验时，月付现金支出最低' },
+  { months: 2, annualTotal: '¥96', monthlyTotal: '¥50', oneTime50: '¥50', note: '月付累计仍低于年付，且月流量 150GB > 60GB' },
+  { months: 3, annualTotal: '¥96', monthlyTotal: '¥75', oneTime50: '¥50', note: '连续 3 个月月付 ¥75，仍低于年付首付 ¥96' },
+  { months: 4, annualTotal: '¥96', monthlyTotal: '¥100', oneTime50: '¥50（若月用≤12.5GB）', note: '第 4 个月月付总支出 ¥100 首次超过年付 ¥96，但两者额度不同（150GB vs 60GB）' },
+  { months: 12, annualTotal: '¥96（折 ¥8/月）', monthlyTotal: '¥300（¥25/月）', oneTime50: '视消耗速率定', note: '长期稳定轻度使用（≤60GB/月）时年付总支出显著更低，但须承担 12 个月预付风险' },
+];
+---
+<BaseLayout
+  title="R03 研究：机场首付、月均折算与使用期限成本分析 | 梯子工具"
+  description="对照 96 元年付（60GB/月）、25 元月付（150GB/月）与 50 元一次性 50GB 在不同实际使用月数下的真实现金支出与风险边界。"
+  canonicalPath="/research/payment-cost/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '数据研究', url: '/research/' }, { name: 'R03 首付与周期成本', url: '/research/payment-cost/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-dark mono">R03 · CALCULATED 消费成本研究</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">机场首付、月均与使用期限成本研究</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      以可信云资料档位为演算基准（年付 ¥96/60GB/月 vs 月付 ¥25/150GB/月 vs 一次性 ¥50/50GB），假设价格不变且不支持按比例退款，比较 1–12 个月使用周期下的实际现金支出。
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>实际使用月数</th><th>96 元年付累计实付</th><th>25 元月付累计实付</th><th>50 元一次性参考</th><th>关键消费观察</th></tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <td class="mono"><strong>{r.months} 个月</strong></td>
+              <td class="mono">{r.annualTotal}</td>
+              <td class="mono">{r.monthlyTotal}</td>
+              <td class="mono">{r.oneTime50}</td>
+              <td style="font-size:0.86rem;">{r.note}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+      <a href="/tools/plan-cost/" class="btn btn-primary btn-sm">用你的预算复算 →</a>
+      <a href="/plans/payment-cycle/" class="btn btn-secondary btn-sm">阅读付款周期完整指南</a>
+    </div>
+  </section>
+</BaseLayout>

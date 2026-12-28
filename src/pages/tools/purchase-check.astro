@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const checkItems = [
+  { id: 'c1', label: '我已明确今天下单的“实际首付金额”，而非仅看年付月均折算价。', risk: '未区分首付与月均容易在短期退出时承担更高单月成本。' },
+  { id: 'c2', label: '我已确认套餐流量额度、刷新周期（自然月/滚动30天/一次性）及是否结转。', risk: '容易在月底或年付月中误以为流量异常消失。' },
+  { id: 'c3', label: '我已核对常用节点的流量倍率（1x / 1.5x / 2x），并按混合倍率估算过实际可传量。', risk: '高倍率节点可能让 100GB 实际只能传输 50GB。' },
+  { id: 'c4', label: '我已核实该品牌是否提供第三方订阅链接，还是仅限专属客户端登录。', risk: '34 家授权样本中有 13 家（38.24%）明确不提供订阅链接。' },
+  { id: 'c5', label: '我已确认自己全部设备的系统版本与 CPU 架构（x64 / ARM64 / iOS / OpenWrt）有匹配软件。', risk: '旧系统或 ARM 设备可能缺少专属客户端支持。' },
+  { id: 'c6', label: '我已查看设备数量与同时在线并发限制。', risk: '多设备同时使用可能触发风控或限流。' },
+  { id: 'c7', label: '我已阅读服务商官网最新退款条款（或已接受不退款风险）。', risk: '部分品牌资料记录不接受退款，年付前务必确认。' },
+  { id: 'c8', label: '若使用优惠码，我已核对当前是否有效以及目标档位是否被排除（如一次性包/年付档）。', risk: '资料优惠码线索可能过期或限定档位。' },
+  { id: 'c9', label: '我理解长期预付（年付/大额不限时包）存在服务变更或停止运营风险，并愿意自行承担。', risk: '任何“长期有效”都不构成永久运营保证。' },
+];
+---
+<BaseLayout
+  title="机场购买前检查工具 - 9项消费风险自查清单 | 梯子工具"
+  description="下单机场套餐前逐项核对首付、额度、倍率、客户端交付、设备并发、退款条款与长期预付风险，自动生成未确认事项提醒。"
+  canonicalPath="/tools/purchase-check/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '购买前检查工具', url: '/tools/purchase-check/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:920px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 12 · 购前风险自查</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">机场套餐购买前检查工具</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      逐项勾选你已经确认的条件，系统将在本地实时列出尚未核实的风控事项。本检查结果不构成对任何品牌的官方安全认证。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:20px;">
+        {checkItems.map((item) => (
+          <label style="display:flex;align-items:flex-start;gap:10px;padding:12px 14px;background:var(--soft-gray);border-radius:14px;cursor:pointer;">
+            <input type="checkbox" class="pc-chk" data-risk={item.risk} data-label={item.label} style="margin-top:4px;" />
+            <span style="font-size:0.94rem;">{item.label}</span>
+          </label>
+        ))}
+      </div>
+
+      <div id="pc-out" style="background:var(--soft-peach);padding:20px;border-radius:16px;"></div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const chks = Array.from(document.querySelectorAll('.pc-chk'));
+      const out = document.getElementById('pc-out');
+      function run() {
+        const unconfirmed = chks.filter((c) => !c.checked);
+        if (unconfirmed.length === 0) {
+          out.style.background = 'var(--soft-green)';
+          out.innerHTML = '<strong>已全部自查确认（9/9）。</strong><p style="margin:6px 0 0;font-size:0.86rem;">提示：本清单仅代表你已完成自我核对，不构成对任何机场服务商的官方安全认证或履约担保。</p>';
+          return;
+        }
+        out.style.background = 'var(--soft-peach)';
+        out.innerHTML = `<strong>尚有 ${unconfirmed.length} 项未确认事项（建议下单前核实）：</strong>
+          <ul style="margin:8px 0 0;padding-left:1.2em;font-size:0.88rem;line-height:1.75;">
+            ${unconfirmed.map((c) => `<li>${c.dataset.risk}</li>`).join('')}
+          </ul>`;
+      }
+      chks.forEach((c) => c.addEventListener('change', run));
+      run();
+    })();
+  </script>
+</BaseLayout>

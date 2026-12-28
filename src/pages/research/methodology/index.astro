@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="研究方法与长期观测计划（R01–R06）| 梯子工具"
+  description="公开梯子工具 R01–R06 研究方法、样本纳入排除规则、缺失值处理、商业隔离原则及 R06 真实网络性能观测（28/90/365天）设计。"
+  canonicalPath="/research/methodology/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '数据研究', url: '/research/' }, { name: '研究方法', url: '/research/methodology/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:900px;" data-pagefind-body>
+    <span class="badge badge-dark mono">METHODOLOGY · R01–R06</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">研究方法、数据口径与长期观测设计</h1>
+    <div class="article-body" style="max-width:100%;">
+      <h2>一、四类事实标签严格分离</h2>
+      <ul>
+        <li><code>BRAND_CLAIM</code>：来自品牌介绍、截图或价格表的单方声明，不视作本站实测。</li>
+        <li><code>CALCULATED</code>：基于公开数学公式在本地复算得出的情景结果（如 R02、R03）。</li>
+        <li><code>EDITORIAL</code>：编辑基于多源事实整理的结构化判断与风险提示。</li>
+        <li><code>MEASURED</code>：仅在自有或明确授权环境下执行并保留原始日志的实测记录。</li>
+      </ul>
+
+      <h2>二、R04–R06 当前执行状态</h2>
+      <ul>
+        <li><strong>R04 客户端与系统版本兼容性</strong>：已完成 6 大平台 × 28 款客户端的结构化文档建模，当前测试状态标记为 <code>DOCS_ONLY</code>，与真机实测分离。</li>
+        <li><strong>R05 长期价格变化研究</strong>：已建立第一份基准快照（2026-12-28，263 条规范记录）；在缺乏历史快照前绝不补造过去价格曲线。</li>
+        <li><strong>R06 真实网络性能观察（28 / 90 / 365 天规划）</strong>：已完成数据结构、指标定义（成功率 = 成功次数 ÷ 实际执行次数；计划完成率 = 实际执行次数 ÷ 计划次数；超时与未执行分离）及复算程序；因当前未取得真实测试环境与订阅授权，实测状态明确标为 <code>NOT_RUN</code>，全站不生成任何网络速度排行榜。</li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

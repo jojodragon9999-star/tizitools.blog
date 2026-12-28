@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+---
+<ArticleLayout
+  title="流量异常消耗怎么查？倍率扣量、全局模式与后台更新排查"
+  description="解释机场后台流量消耗远超预期的四大常见原因：高倍率节点扣量、全局代理误走大文件与系统更新、双向统计差异及订阅泄露排查。"
+  canonicalPath="/fix/data-usage/"
+  directAnswer="流量消耗异常快通常由四个因素叠加造成：第一，日常误用了 1.5x、2x 甚至更高倍率节点；第二，开启了全局模式（Global），导致系统更新、云盘同步与国内视频走代理；第三，后台计费同时累计上传与下载；第四，极端情况下订阅链接泄露导致他人共享消耗。"
+  contentGrade="A"
+  topicLevel={2}
+  updatedAt="2026-12-28"
+  evidenceIds={['EV-BRANDS-V22']}
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '故障排查', url: '/fix/' }, { name: '流量异常消耗', url: '/fix/data-usage/' }]}
+  parentLink={{ title: '机场故障排查中心', href: '/fix/' }}
+  relatedTools={[{ title: '混合倍率计算器', href: '/tools/mixed-multiplier/' }, { title: '节点倍率计算器', href: '/tools/multiplier/' }]}
+  nextSteps={[{ title: '机场流量与倍率完整指南', href: '/traffic/', desc: '系统理解 GB/GiB、双向计费与加权倍率' }]}
+  limitations="本站不收集任何账号或订阅日志，具体异常时段扣量明细需以服务商后台记录为准。"
+>
+  <h2>核查高倍率节点与混合加权扣量</h2>
+  <p>如果你购买的是 60GB 套餐，但一半时间使用 1x 节点、一半时间使用 2x 节点，加权倍率会升至 1.5x，实际只能传输 40GB 数据；若全程走 2x 节点则只剩 30GB。建议立即使用 <a href="/tools/mixed-multiplier/">混合倍率计算器</a> 复算自己的真实扣量。</p>
+
+  <h2>检查是否误开全局模式（Global）</h2>
+  <p>在全局模式下，Windows Update、macOS 系统更新、iCloud 照片同步、Steam/网盘下载以及国内 4K 流媒体全部会经过代理节点，数小时即可消耗几十 GB。请确认客户端处于规则分流模式（Rule），并核对分流规则是否正常更新。</p>
+
+  <h2>怀疑订阅泄露时的应急处理</h2>
+  <p>如果关闭全部个人设备后，服务商后台的已用流量仍在持续增长，应立即在后台重置订阅链接（Reset Subscription Token），并更新所有个人设备上的配置。</p>
+</ArticleLayout>

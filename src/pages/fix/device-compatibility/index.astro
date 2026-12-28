@@ -1,0 +1,25 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+---
+<ArticleLayout
+  title="设备系统与 CPU 架构不兼容排查指南"
+  description="解决客户端安装包无法运行或启动闪退：区分 Windows x64/ARM64、macOS Apple Silicon/Intel 与 Android arm64-v8a/v7a。"
+  canonicalPath="/fix/device-compatibility/"
+  directAnswer="客户端安装失败或双击无响应，最常见原因是下载了与本机 CPU 架构不匹配的安装包（如在 ARM64 笔记本误装 x64 版本，或在旧版 32 位 Android 设备安装 arm64-v8a），或系统版本低于软件最低要求、缺少必要运行时。"
+  contentGrade="B"
+  topicLevel={2}
+  updatedAt="2026-12-28"
+  evidenceIds={['EV-CLIENTS-V20']}
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '故障排查', url: '/fix/' }, { name: '设备系统不兼容', url: '/fix/device-compatibility/' }]}
+  parentLink={{ title: '机场故障排查中心', href: '/fix/' }}
+  relatedTools={[{ title: '客户端适配查询', href: '/tools/client-check/' }]}
+  nextSteps={[{ title: '全平台客户端大全', href: '/clients/', desc: '按 6 大平台核对 28 款软件档案' }]}
+>
+  <h2>核对本机 CPU 架构的快速方法</h2>
+  <ul>
+    <li><strong>Windows</strong>：打开“设置 → 系统 → 系统信息”，查看“系统类型”是 <code>x64</code> 还是 <code>ARM64</code>。</li>
+    <li><strong>macOS</strong>：点击左上角苹果图标“关于本机”，M1/M2/M3/M4 芯片选择 <code>arm64</code>（Apple Silicon），旧款 Intel 处理器选择 <code>x64</code>。</li>
+    <li><strong>Android</strong>：近五年主流手机均为 <code>arm64-v8a</code>；老旧或低配设备若安装失败再尝试 <code>armeabi-v7a</code> 或通用包。</li>
+    <li><strong>OpenWrt</strong>：先通过 SSH 执行 <code>uname -m</code> 与检查是否使用 <code>firewall4 (nftables)</code>，再选择 OpenClash、Nikki 或 HomeProxy。</li>
+  </ul>
+</ArticleLayout>

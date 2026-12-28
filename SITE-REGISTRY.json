@@ -1,0 +1,27 @@
+{
+  "siteId": "tizitools-blog",
+  "domain": "https://tizitools.blog/",
+  "brandZh": "梯子工具",
+  "brandEn": "TiZi Tools",
+  "slogan": "算清流量，选对工具。",
+  "language": "zh-CN",
+  "timezone": "Asia/Kuala_Lumpur",
+  "deployTarget": "Apache Static",
+  "firstRecommendedBrandId": "kexinyun",
+  "priorityBrandOrder": ["kexinyun", "muguang", "weifeng", "feimao", "dalaoyun"],
+  "authorizedBrandCount": 34,
+  "restoredBrands": ["guangnianti"],
+  "contact": {
+    "telegram": "@yzq1529561465",
+    "url": "https://t.me/yzq1529561465",
+    "role": "站点纠错与反馈，非任何品牌官方客服"
+  },
+  "authorization": {
+    "localDevelopment": true,
+    "privatePreview": true,
+    "productionDeploy": false,
+    "publicIndexing": false
+  },
+  "crossSiteAuditStatus": "NOT_RUN",
+  "crossSiteAuditReason": "未获得其他站点完整正文授权，仅维持本站独立内容指纹与内部查重"
+}

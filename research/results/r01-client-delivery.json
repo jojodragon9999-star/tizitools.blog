@@ -1,0 +1,47 @@
+{
+  "researchId": "R01",
+  "title": "34家机场客户端交付方式调查",
+  "version": "1.0.0",
+  "observedAt": "2026-12-28",
+  "sourceEvidence": [
+    "EV-BRANDS-V22",
+    "EV-KEXINYUN-01"
+  ],
+  "denominator": 34,
+  "explicitNoSubscriptionCount": 13,
+  "ratioPercent": 38.24,
+  "otherCount": 21,
+  "explicitNoSubscriptionBrandIds": [
+    "muguang",
+    "weifeng",
+    "feimao",
+    "dalaoyun",
+    "firefly",
+    "wuyou",
+    "shanyue",
+    "lingmao",
+    "weitu",
+    "u1s1",
+    "sogo",
+    "xingdaomeng",
+    "yinxingren"
+  ],
+  "explicitNoSubscriptionBrandNames": [
+    "暮光加速",
+    "微风网络",
+    "飞猫云",
+    "大佬云",
+    "Firefly",
+    "无忧链接",
+    "闪跃",
+    "灵猫网络",
+    "唯兔云",
+    "U1S1",
+    "Sogo云",
+    "星岛梦",
+    "隐形人"
+  ],
+  "limitations": "仅反映当前静态授权文本声明，另21家不得直接推定为支持第三方订阅；后续现场核验需建立新版本快照。",
+  "recalculateCommand": "npm run research:recalculate",
+  "status": "COMPLETED_SNAPSHOT"
+}

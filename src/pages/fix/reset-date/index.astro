@@ -1,0 +1,23 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+---
+<ArticleLayout
+  title="套餐仍有效却流量用完？重置日与到期日混淆排查"
+  description="区分机场套餐到期时间与周期流量重置日，说明年付每30天刷新、每月固定日重置与一次性流量包不重置的差异。"
+  canonicalPath="/fix/reset-date/"
+  directAnswer="套餐仍在有效期内却提示流量用尽，绝大多数并非账号异常，而是当月周期额度已经耗尽、尚未到达下一次流量刷新日，或者你购买的是一次性流量包（总流量用完即止，不会按月刷新）。"
+  contentGrade="B"
+  topicLevel={2}
+  updatedAt="2026-12-28"
+  evidenceIds={['EV-KEXINYUN-01', 'EV-BRANDS-V22']}
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '故障排查', url: '/fix/' }, { name: '重置日与到期日', url: '/fix/reset-date/' }]}
+  parentLink={{ title: '机场故障排查中心', href: '/fix/' }}
+  relatedTools={[{ title: '流量重置日计算器', href: '/tools/reset-date/' }]}
+  nextSteps={[{ title: '月付 vs 年付 vs 一次性对比', href: '/plans/payment-cycle/', desc: '理解不同周期套餐的刷新与有效期机制' }]}
+>
+  <h2>区分两种日期：到期日 ≠ 流量刷新日</h2>
+  <p>以年付套餐（例如可信云年费小礼包，资料描述每月 60GB、每 30 天自动刷新）为例，套餐有效期长达 12 个月，但每个 30 天周期内仅可使用 60GB。如果前 15 天耗尽 60GB，后 15 天将暂时无法使用，直至到达下一个 30 天刷新点。</p>
+
+  <h2>短月份与“到期先于刷新”边界</h2>
+  <p>部分服务商按每月固定日（如 31 日）刷新，在 2 月（28/29 天）或 30 天小月会顺应月末；而若套餐到期日早于下一次刷新日，则到期前不会再触发刷新。可使用本站 <a href="/tools/reset-date/">流量重置日计算器</a>（UTC+8）直接核算下一次刷新时间。</p>
+</ArticleLayout>

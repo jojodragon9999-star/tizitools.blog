@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="站点更新记录（Changelog）| 梯子工具"
+  description="记录梯子工具的版本迭代、数据快照更新、工具新增与研究复算变更。"
+  canonicalPath="/about/changelog/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '更新记录', url: '/about/changelog/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:860px;" data-pagefind-body>
+    <span class="badge badge-gray mono">CHANGELOG</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">站点更新记录</h1>
+    <div class="card">
+      <h2 style="margin-top:0;font-size:1.15rem;">v1.0.0 — 2026-12-28（私有预览基线）</h2>
+      <ul style="margin:0;padding-left:1.2em;line-height:1.85;font-size:0.93rem;">
+        <li>完成原创“黄色计量仪 × 奶油工业设计”视觉系统、独立 SVG Logo 与便携式模拟网络计量仪主图。</li>
+        <li>导入并校验 9 份授权资料，建立 34 家品牌（含本轮恢复的光年梯）、263 条规范套餐、22 条优惠线索、28 款客户端与 7 项显式资料冲突记录。</li>
+        <li>上线全部 12 项本地计算、兼容查询与故障诊断工具，并通过工具边界测试、兼容性测试与商业隔离测试。</li>
+        <li>上线首批 12 项 S++/S+ 核心旗舰正文、R01–R06 研究体系、Pagefind 全文搜索与搜索增长维护脚本。</li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

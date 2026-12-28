@@ -1,0 +1,50 @@
+{
+  "researchId": "R02",
+  "title": "流量倍率与实际可传输额度情景演算",
+  "version": "1.0.0",
+  "dataType": "CALCULATED",
+  "scenarios": [
+    {
+      "id": "S1",
+      "name": "100% 1x",
+      "weightedMultiplier": 1,
+      "transferable60GB": 60,
+      "transferable150GB": 150,
+      "transferable300GB": 300
+    },
+    {
+      "id": "S2",
+      "name": "75% 1x + 25% 2x",
+      "weightedMultiplier": 1.25,
+      "transferable60GB": 48,
+      "transferable150GB": 120,
+      "transferable300GB": 240
+    },
+    {
+      "id": "S3",
+      "name": "50% 1x + 50% 2x",
+      "weightedMultiplier": 1.5,
+      "transferable60GB": 40,
+      "transferable150GB": 100,
+      "transferable300GB": 200
+    },
+    {
+      "id": "S4",
+      "name": "100% 1.5x",
+      "weightedMultiplier": 1.5,
+      "transferable60GB": 40,
+      "transferable150GB": 100,
+      "transferable300GB": 200
+    },
+    {
+      "id": "S5",
+      "name": "100% 2x",
+      "weightedMultiplier": 2,
+      "transferable60GB": 30,
+      "transferable150GB": 75,
+      "transferable300GB": 150
+    }
+  ],
+  "recalculateCommand": "npm run research:recalculate",
+  "status": "COMPLETED_CALCULATED"
+}

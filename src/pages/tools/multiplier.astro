@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="机场倍率计算器 - 节点倍率与计费流量换算 | 梯子工具"
+  description="计算 100GB 走 2 倍节点能用多少、80GB 走 1.5 倍扣多少计费流量；内置已计费流量防重复乘倍率保护。"
+  canonicalPath="/tools/multiplier/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '节点倍率计算器', url: '/tools/multiplier/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 02 · 机场倍率计算器</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">节点倍率计算器</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      正向换算“实际传输量 × 节点倍率 = 计费流量”，或反向换算“剩余额度 ÷ 节点倍率 = 实际可传输量”。已计费流量禁止再次乘倍率。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:28px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:16px;margin-bottom:16px;">
+        <div>
+          <label for="t2-mode" style="display:block;font-weight:600;margin-bottom:6px;">换算方向</label>
+          <select id="t2-mode" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="actual_to_billed">实际传输量 → 计费流量（乘法）</option>
+            <option value="quota_to_transferable">剩余额度 → 实际可传输量（除法）</option>
+          </select>
+        </div>
+        <div>
+          <label for="t2-gb" style="display:block;font-weight:600;margin-bottom:6px;">流量数值（GB）</label>
+          <input id="t2-gb" type="number" min="0" max="1000000" step="1" value="100" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+        <div>
+          <label for="t2-mult" style="display:block;font-weight:600;margin-bottom:6px;">节点倍率</label>
+          <input id="t2-mult" type="number" min="0" max="100" step="0.1" value="2" style="width:100%;padding:10px 12px;border:1.5px solid var(--border-medium);border-radius:12px;" class="mono" />
+        </div>
+      </div>
+
+      <label style="display:flex;align-items:center;gap:8px;margin-bottom:18px;font-size:0.92rem;cursor:pointer;">
+        <input id="t2-billed" type="checkbox" />
+        <span>输入值已是后台<strong>已计费流量</strong>（禁用倍率乘法，避免 20GB 被误算成 40GB）</span>
+      </label>
+
+      <div style="background:var(--soft-gray);padding:20px;border-radius:18px;">
+        <div style="font-size:0.84rem;color:var(--ink-secondary);">计算结果</div>
+        <div id="t2-res" class="mono" style="font-size:2.2rem;font-weight:800;margin:6px 0;">200 GB</div>
+        <div id="t2-formula" class="mono" style="font-size:0.88rem;color:var(--ink-secondary);">计费流量 = 100 GB × 2 = 200 GB</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;font-size:1.2rem;">常见自然语言问题（AEO 直接答案）</h2>
+      <ul>
+        <li><strong>100GB 走 2 倍节点能用多少？</strong> 100 ÷ 2 = 50 GB 实际传输量（含上传与下载总和）。</li>
+        <li><strong>已扣流量需要再次乘倍率吗？</strong> 不需要。机场后台显示的已用流量已经乘过倍率，20GB 已计费流量不得再乘 2 变成 40GB。</li>
+        <li><strong>0 倍率节点等于无限流量吗？</strong> 不是。0 倍率仅在资料明确存在特殊免计费规则时适用，不用于普通除法，也不代表无限额度承诺。</li>
+      </ul>
+      <p style="margin-bottom:0;font-size:0.9rem;">关联阅读：<a href="/traffic/" style="text-decoration:underline;color:#B43D0E;">机场流量与倍率完整指南</a> · <a href="/tools/mixed-multiplier/" style="text-decoration:underline;color:#B43D0E;">混合倍率计算器</a></p>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const modeEl = document.getElementById('t2-mode');
+      const gbEl = document.getElementById('t2-gb');
+      const multEl = document.getElementById('t2-mult');
+      const billedEl = document.getElementById('t2-billed');
+      const resEl = document.getElementById('t2-res');
+      const fEl = document.getElementById('t2-formula');
+      function run() {
+        const gb = Number(gbEl.value);
+        const mult = Number(multEl.value);
+        const already = billedEl.checked;
+        multEl.disabled = already;
+        if (gbEl.value === '' || !Number.isFinite(gb) || gb < 0 || gb > 1000000) {
+          resEl.textContent = '输入无效'; fEl.textContent = '请输入 0–1,000,000 的有效流量数值。'; return;
+        }
+        if (already) {
+          const v = Math.round(gb * 100) / 100;
+          resEl.textContent = v + ' GB'; fEl.textContent = `已计费流量 ${v} GB 直接返回 ${v} GB（已禁用倍率重复乘法）`; return;
+        }
+        if (multEl.value === '' || !Number.isFinite(mult) || mult < 0 || mult > 100) {
+          resEl.textContent = '倍率无效'; fEl.textContent = '节点倍率须为 0–100 的非负数字。'; return;
+        }
+        if (modeEl.value === 'actual_to_billed') {
+          const out = Math.round(gb * mult * 100) / 100;
+          resEl.textContent = out + ' GB';
+          fEl.textContent = `计费流量 = ${gb} GB × ${mult} = ${out} GB`;
+        } else {
+          if (mult === 0) {
+            resEl.textContent = '不执行普通除法';
+            fEl.textContent = '0 倍率仅适用于明确免计费规则，不显示无限可传输额度。';
+            return;
+          }
+          const out = Math.round((gb / mult) * 100) / 100;
+          resEl.textContent = out + ' GB';
+          fEl.textContent = `实际可传输量 = ${gb} GB ÷ ${mult} = ${out} GB`;
+        }
+      }
+      [modeEl, gbEl, multEl, billedEl].forEach((el) => el.addEventListener('input', run));
+      billedEl.addEventListener('change', run);
+      modeEl.addEventListener('change', run);
+      run();
+    })();
+  </script>
+</BaseLayout>

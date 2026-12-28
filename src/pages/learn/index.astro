@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const terms = [
+  { term: '节点倍率（Multiplier）', def: '机场后台对特定节点设置的流量计费系数。计费流量 = 实际传输量 × 节点倍率。例如 10GB 实际传输走 2 倍节点计费 20GB。' },
+  { term: '延迟（Latency）与抖动（Jitter）', def: '延迟是数据包往返时间（ms），抖动反映连续延迟样本的波动程度。本站采用相邻有效延迟差的平均绝对值计算抖动。' },
+  { term: 'IEPL / IPLC 专线', def: '常见跨境内网专线术语。多数品牌页面中的线路描述属于单方声明（BRAND_CLAIM），需与实际晚高峰观测区分。' },
+  { term: 'GB 与 GiB', def: '十进制 1 GB = 1,000³ 字节，二进制 1 GiB = 1,024³ 字节，两者相差约 7.37%，是客户端与后台统计误差的常见来源之一。' },
+  { term: '系统代理 vs TUN 模式', def: '系统代理依赖应用遵循系统 HTTP/SOCKS 设置；TUN 模式创建虚拟网卡在网络层接管流量，需要较高系统权限。' },
+  { term: '原生 IP（Native IP）', def: '通常指 IP 注册地与广播地一致的网络地址属性，常被服务商用于描述流媒体与 AI 访问场景，具体可用性会随平台策略动态变化。' },
+];
+---
+<BaseLayout
+  title="网络基础与技术百科 - 延迟、抖动、IEPL、倍率与协议词典 | 梯子工具"
+  description="面向中文用户的网络基础知识百科：简明解释节点倍率、延迟与抖动、IEPL/IPLC、GB 与 GiB、系统代理与 TUN 等核心术语。"
+  canonicalPath="/learn/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '网络知识百科', url: '/learn/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-green">NETWORK GLOSSARY</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.45rem);margin:12px 0;">网络基础与计量术语百科</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">每个术语均采用独立可提取定义，可直接关联到对应旗舰专题与本地计算工具。</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:16px;">
+      {terms.map((t) => (
+        <article class="card">
+          <h2 style="margin:0 0 8px;font-size:1.1rem;">{t.term}</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);line-height:1.75;">{t.def}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

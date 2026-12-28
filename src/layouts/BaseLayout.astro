@@ -1,0 +1,153 @@
+---
+import Header from '../components/navigation/Header.astro';
+import Footer from '../components/navigation/Footer.astro';
+import SearchModal from '../components/navigation/SearchModal.astro';
+import '../styles/global.css';
+
+interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  breadcrumbs?: BreadcrumbItem[];
+  updatedAt?: string;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  ogType = 'website',
+  noindex = false,
+  jsonLd,
+  breadcrumbs,
+  updatedAt,
+} = Astro.props;
+
+const isProductionBuild = process.env.TIZI_BUILD_MODE === 'production';
+const shouldNoIndex = noindex || !isProductionBuild;
+const normalizedPath = canonicalPath.endsWith('/') || canonicalPath === '/404.html' ? canonicalPath : `${canonicalPath}/`;
+const canonicalUrl = `https://tizitools.blog${normalizedPath}`;
+
+const baseSchemas: Array<Record<string, unknown>> = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: '梯子工具 TiZi Tools',
+    url: 'https://tizitools.blog/',
+    logo: 'https://tizitools.blog/images/logo-192.png',
+    sameAs: ['https://t.me/yzq1529561465'],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: '梯子工具 TiZi Tools',
+    url: 'https://tizitools.blog/',
+    inLanguage: 'zh-CN',
+  },
+];
+
+if (breadcrumbs && breadcrumbs.length > 0) {
+  baseSchemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((b, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: b.name,
+      item: b.url.startsWith('http') ? b.url : `https://tizitools.blog${b.url}`,
+    })),
+  });
+}
+
+if (jsonLd) {
+  if (Array.isArray(jsonLd)) baseSchemas.push(...jsonLd);
+  else baseSchemas.push(jsonLd);
+}
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {shouldNoIndex && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:site_name" content="梯子工具 TiZi Tools" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content="https://tizitools.blog/images/og-default.png" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {updatedAt && <meta property="article:modified_time" content={updatedAt} />}
+    {baseSchemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only">跳至正文内容</a>
+    <Header currentPath={normalizedPath} />
+    <main id="main-content">
+      <slot />
+    </main>
+    <Footer />
+    <SearchModal />
+    <script is:inline>
+      (function () {
+        function copyText(text) {
+          if (navigator.clipboard && window.isSecureContext) {
+            return navigator.clipboard.writeText(text).catch(function () { return fallbackCopy(text); });
+          }
+          return fallbackCopy(text);
+        }
+        function fallbackCopy(text) {
+          return new Promise(function (resolve, reject) {
+            try {
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.focus();
+              ta.select();
+              const ok = document.execCommand('copy');
+              document.body.removeChild(ta);
+              if (ok) resolve(); else reject(new Error('copy failed'));
+            } catch (err) {
+              reject(err);
+            }
+          });
+        }
+        document.addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-copy-code]');
+          if (!btn) return;
+          const code = btn.getAttribute('data-copy-code') || '';
+          if (!code) return;
+          const hint = btn.querySelector('.copy-hint');
+          copyText(code).then(function () {
+            btn.classList.add('copied');
+            if (hint) hint.textContent = '已复制';
+            clearTimeout(btn._copyTimer);
+            btn._copyTimer = setTimeout(function () {
+              btn.classList.remove('copied');
+              if (hint) hint.textContent = '复制';
+            }, 1800);
+          }).catch(function () {
+            if (hint) hint.textContent = '复制失败';
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../../../layouts/ArticleLayout.astro';
+---
+<ArticleLayout
+  title="订阅导入失败怎么排查？交付方式、格式与本地网络三步定位"
+  description="按服务商交付方式（13/34家不提供订阅链接）、客户端内核格式与本地代理回环三层排查机场订阅导入失败问题。"
+  canonicalPath="/fix/subscription/import-failed/"
+  directAnswer="订阅导入失败最常见原因有三类：第一，该品牌仅提供专属客户端而不提供第三方订阅链接（本站 R01 调查中 34 家有 13 家即 38.24% 属于此类）；第二，订阅格式（Clash YAML / sing-box JSON / Base64）与客户端内核不匹配；第三，本机残留旧代理回环或系统时间误差过大导致 HTTPS 拉取失败。"
+  contentGrade="A"
+  topicLevel={3}
+  updatedAt="2026-12-28"
+  evidenceIds={['EV-BRANDS-V22', 'EV-CLIENTS-V20']}
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '故障排查', url: '/fix/' }, { name: '订阅导入失败', url: '/fix/subscription/import-failed/' }]}
+  parentLink={{ title: '机场故障排查中心', href: '/fix/' }}
+  relatedTools={[{ title: '品牌交付方式查询', href: '/tools/brand-client/' }, { title: '网络故障诊断助手', href: '/tools/diagnosis/' }]}
+  nextSteps={[{ title: 'R01 客户端交付方式调查', href: '/research/client-delivery/', desc: '查看 13 家明确不提供订阅链接的品牌名单' }, { title: 'Clash Verge Rev 指南', href: '/clients/clash-verge-rev/', desc: '核对 Mihomo 内核与配置导入要点' }]}
+  limitations="排查全程在本地进行，切勿在公开群组或第三方网页粘贴你的真实订阅链接，也不要关闭系统防火墙。"
+>
+  <h2>第一步：核对服务商是否真的提供第三方订阅链接</h2>
+  <p>在反复重试导入前，先确认你的机场是否允许第三方客户端。根据本站 <a href="/research/client-delivery/">R01 调查</a>，34 家授权品牌中有 13 家（38.24%）在资料中明确写有“不提供订阅链接”，仅支持下载专属客户端登录使用。若属于此类品牌，任何第三方客户端（如 Clash Verge Rev 或 Shadowrocket）均无法直接导入。</p>
+
+  <h2>第二步：核对订阅格式与客户端内核版本</h2>
+  <p>部分机场后台同时提供 V2Ray Base64、Clash YAML 与 sing-box JSON 多种链接。若将 Base64 链接直接填入 Clash Verge Rev，或用停止维护的旧版客户端解析 VLESS / Hysteria2 节点，往往会在解析阶段直接报错。建议先通过 <a href="/tools/client-check/">客户端适配查询</a> 核对内核与格式匹配关系。</p>
+
+  <h2>第三步：排除本机系统时间与旧代理回环</h2>
+  <p>若浏览器也无法打开订阅域名，请检查是否开启了已失效的旧系统代理或残留 TUN 虚拟网卡，导致订阅请求先走失效代理而超时。同时确保操作系统时间误差在 30 秒以内，避免 TLS 证书校验失败。若多台设备在不同宽带/4G 网络下均返回 403 或 404，则应携带错误码联系对应服务商工单。</p>
+</ArticleLayout>

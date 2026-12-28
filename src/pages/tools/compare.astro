@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { brands, plans } from '../../lib/data';
+
+const brandPayload = brands.map((b) => ({
+  id: b.brandId,
+  name: b.name,
+  deliveryStatus: b.deliveryStatus,
+  explicitNoSub: b.explicitNoSubscriptionLink,
+  refund: b.refundPolicyClaim,
+  complete: b.hasCompletePlanTable,
+}));
+
+const planPayload = plans
+  .filter((p) => !p.isCustomEnterprise)
+  .map((p) => ({
+    planId: p.planId,
+    brandId: p.brandId,
+    planName: p.planName,
+    period: p.billingPeriod,
+    firstPayment: p.firstPayment,
+    isStarting: p.isStartingPrice,
+    monthlyEq: p.monthlyEquivalent,
+    quota: p.quota,
+    unit: p.quotaUnit,
+    quotaPeriod: p.quotaPeriod,
+    resetRule: p.resetRule,
+    status: p.verificationStatus,
+  }));
+---
+<BaseLayout
+  title="品牌套餐客观对比工具 - 多选2至4家机场同口径对照 | 梯子工具"
+  description="主动选择 2–4 家机场品牌，按首付、月均折算、流量额度、交付方式与核验状态同口径对比；客观排序完全不受商业推广优先级影响。"
+  canonicalPath="/tools/compare/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '品牌套餐客观对比', url: '/tools/compare/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 08 · 商业隔离客观对比</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">品牌套餐客观对比工具</h1>
+    <p style="color:var(--ink-secondary);max-width:780px;margin:0 0 22px;">
+      自由勾选 2–4 家品牌进行同口径横向比较。定制方案已自动隔离，疑似价格与起步价不会混入精确最低价排序，商业展示顺位不参与排序计算。
+    </p>
+
+    <div class="panel" style="padding:24px;margin-bottom:24px;">
+      <div style="font-weight:700;margin-bottom:10px;">选择要对比的品牌（默认已选 4 家，最多建议 4 家）：</div>
+      <div id="cmp-checks" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;">
+        {brandPayload.map((b) => (
+          <label style="display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:10px;background:var(--soft-gray);font-size:0.86rem;cursor:pointer;">
+            <input type="checkbox" value={b.id} checked={['kexinyun', 'muguang', 'weifeng', 'guangnianti'].includes(b.id)} />
+            <span>{b.name}</span>
+          </label>
+        ))}
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+        <select id="cmp-period" style="padding:9px 12px;border:1.5px solid var(--border-medium);border-radius:10px;">
+          <option value="all">全部个人套餐周期</option>
+          <option value="monthly" selected>仅看月付</option>
+          <option value="annual">仅看年付</option>
+          <option value="one_time">仅看一次性流量包</option>
+        </select>
+        <select id="cmp-sort" style="padding:9px 12px;border:1.5px solid var(--border-medium);border-radius:10px;">
+          <option value="firstPayment_asc">按实付首付从低到高</option>
+          <option value="monthlyEq_asc">按月均折算从低到高</option>
+        </select>
+        <span class="badge badge-green">算法独立性：商业推广顺位权重 = 0</span>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>品牌</th>
+            <th>套餐名称</th>
+            <th>周期</th>
+            <th>实付首付</th>
+            <th>月均折算</th>
+            <th>原始额度</th>
+            <th>交付方式</th>
+            <th>核验状态</th>
+          </tr>
+        </thead>
+        <tbody id="cmp-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ brandPayload, planPayload }}>
+    (function () {
+      const bMap = new Map(brandPayload.map((b) => [b.id, b]));
+      const periodLabel = { monthly: '月付', annual: '年付', quarterly: '季付', one_time: '一次性' };
+
+      function render() {
+        const checked = Array.from(document.querySelectorAll('#cmp-checks input:checked')).map((i) => i.value);
+        const period = document.getElementById('cmp-period').value;
+        const sort = document.getElementById('cmp-sort').value;
+        const rows = planPayload
+          .filter((p) => checked.includes(p.brandId))
+          .filter((p) => period === 'all' || p.period === period);
+
+        rows.sort((a, b) => {
+          if (sort === 'monthlyEq_asc') {
+            const av = a.monthlyEq ?? 1e9;
+            const bv = b.monthlyEq ?? 1e9;
+            return av - bv;
+          }
+          const av = a.firstPayment !== null && !a.isStarting ? a.firstPayment : 1e9;
+          const bv = b.firstPayment !== null && !b.isStarting ? b.firstPayment : 1e9;
+          return av - bv;
+        });
+
+        const tbody = document.getElementById('cmp-tbody');
+        if (rows.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--ink-secondary);">暂无符合当前筛选条件的个人套餐记录。</td></tr>';
+          return;
+        }
+        tbody.innerHTML = rows
+          .map((p) => {
+            const b = bMap.get(p.brandId);
+            const deliv = b.explicitNoSub ? '明确不提供订阅链接' : b.deliveryStatus === 'THIRD_PARTY_MENTIONED_CONFLICT' ? '自研/第三方存在冲突' : '资料未明确';
+            return `<tr>
+              <td><a href="/brands/${b.id}/" style="font-weight:700;text-decoration:underline;">${b.name}</a></td>
+              <td>${p.planName}</td>
+              <td>${periodLabel[p.period] || p.period}</td>
+              <td class="mono">${p.firstPayment !== null ? `¥${p.firstPayment}${p.isStarting ? '+' : ''}` : '待复核'}</td>
+              <td class="mono">${p.monthlyEq !== null ? `¥${p.monthlyEq}/月` : '不折算'}</td>
+              <td class="mono">${p.quota !== null ? `${p.quota}${p.unit}${p.quotaPeriod === 'per_month' ? '/月' : ' 总量'}` : '待核实'}</td>
+              <td style="font-size:0.84rem;">${deliv}</td>
+              <td class="mono" style="font-size:0.8rem;">${p.status}</td>
+            </tr>`;
+          })
+          .join('');
+      }
+      document.getElementById('cmp-checks').addEventListener('change', render);
+      document.getElementById('cmp-period').addEventListener('change', render);
+      document.getElementById('cmp-sort').addEventListener('change', render);
+      render();
+    })();
+  </script>
+</BaseLayout>

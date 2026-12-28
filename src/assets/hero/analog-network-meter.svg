@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 660" width="880" height="660" role="img" aria-label="梯子工具便携式模拟网络计量仪工业设计主视觉（品牌形象装饰，非实时测速读数）">
+  <defs>
+    <!-- Soft Studio Shadow -->
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#23231F" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#23231F" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#23231F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cableShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#23231F" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#23231F" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Matte Sunflower Yellow Body Shell -->
+    <linearGradient id="yellowShell" x1="12%" y1="5%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#FFE063"/>
+      <stop offset="28%" stop-color="#FFD134"/>
+      <stop offset="78%" stop-color="#F2BC16"/>
+      <stop offset="100%" stop-color="#DDA40B"/>
+    </linearGradient>
+
+    <!-- Yellow Shell Top Specular Edge -->
+    <linearGradient id="yellowBevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B0" stop-opacity="0.85"/>
+      <stop offset="30%" stop-color="#FFD134" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#A87A00" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Cream Industrial Base -->
+    <linearGradient id="creamBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F3EFE6"/>
+      <stop offset="100%" stop-color="#DDD6C7"/>
+    </linearGradient>
+
+    <!-- Dial Outer Bezel -->
+    <linearGradient id="dialBezel" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#E5B112"/>
+      <stop offset="50%" stop-color="#FFF2B3"/>
+      <stop offset="100%" stop-color="#C89306"/>
+    </linearGradient>
+
+    <!-- Ivory Dial Face -->
+    <radialGradient id="ivoryDial" cx="44%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="70%" stop-color="#F8F3E4"/>
+      <stop offset="100%" stop-color="#E6DEC8"/>
+    </radialGradient>
+
+    <!-- Glass Dome Highlight -->
+    <linearGradient id="glassReflect" x1="20%" y1="8%" x2="70%" y2="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="38%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#23231F" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Knurled Black Rotary Knob -->
+    <radialGradient id="knobBody" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#4B4B44"/>
+      <stop offset="45%" stop-color="#2A2A25"/>
+      <stop offset="100%" stop-color="#141411"/>
+    </radialGradient>
+    <radialGradient id="knobCap" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#3F3F39"/>
+      <stop offset="100%" stop-color="#1E1E1A"/>
+    </radialGradient>
+
+    <!-- Tactile White & Black Buttons -->
+    <linearGradient id="whiteBtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7E3D9"/>
+    </linearGradient>
+    <linearGradient id="blackBtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A3A34"/>
+      <stop offset="100%" stop-color="#1D1D19"/>
+    </linearGradient>
+
+    <!-- Transparent RJ45 Plug -->
+    <linearGradient id="rj45Clear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#DFE3E6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#AAB1B8" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <!-- Soft Drop Shadow Filter -->
+    <filter id="softDrop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#23231F" flood-opacity="0.16"/>
+    </filter>
+    <filter id="btnShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#23231F" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle Studio Floor Contact Shadows -->
+  <ellipse cx="430" cy="542" rx="330" ry="52" fill="url(#floorShadow)"/>
+  <ellipse cx="695" cy="560" rx="108" ry="20" fill="url(#cableShadow)"/>
+
+  <!-- Curved Dark Gray Ethernet Cable emerging from rear-top/right -->
+  <g id="ethernet-cable">
+    <!-- Cable floor shadow -->
+    <path d="M 650 220 C 760 220, 818 288, 796 396 C 776 490, 694 522, 622 544"
+          fill="none" stroke="#23231F" stroke-opacity="0.09" stroke-width="24" stroke-linecap="round" transform="translate(4, 18)"/>
+    <!-- Cable outer matte sheath -->
+    <path d="M 650 218 C 764 218, 822 288, 798 398 C 778 492, 696 520, 624 542"
+          fill="none" stroke="#3D3E3A" stroke-width="18" stroke-linecap="round"/>
+    <!-- Cable studio highlight -->
+    <path d="M 650 214 C 762 214, 818 284, 794 394 C 774 486, 694 514, 622 536"
+          fill="none" stroke="#646660" stroke-width="5" stroke-linecap="round" stroke-opacity="0.6"/>
+
+    <!-- Strain relief boot -->
+    <g transform="translate(622, 542) rotate(163)">
+      <rect x="0" y="-12" width="32" height="24" rx="6" fill="#2D2E2A"/>
+      <line x1="8" y1="-10" x2="8" y2="10" stroke="#4D4F49" stroke-width="2"/>
+      <line x1="16" y1="-10" x2="16" y2="10" stroke="#4D4F49" stroke-width="2"/>
+      <line x1="24" y1="-10" x2="24" y2="10" stroke="#4D4F49" stroke-width="2"/>
+
+      <!-- Transparent RJ45 Connector -->
+      <rect x="30" y="-15" width="44" height="30" rx="4" fill="url(#rj45Clear)" stroke="#8B9299" stroke-width="1.5"/>
+      <!-- Retention Latch -->
+      <path d="M 42 -15 L 62 -23 L 68 -21 L 52 -15 Z" fill="#FFFFFF" fill-opacity="0.7" stroke="#9AA1A8" stroke-width="1"/>
+      <!-- Internal twisted pair wires hint -->
+      <line x1="33" y1="-7" x2="56" y2="-7" stroke="#E95921" stroke-width="2.2" stroke-opacity="0.75"/>
+      <line x1="33" y1="-2" x2="56" y2="-2" stroke="#3B82F6" stroke-width="2.2" stroke-opacity="0.75"/>
+      <line x1="33" y1="3" x2="56" y2="3" stroke="#22C55E" stroke-width="2.2" stroke-opacity="0.75"/>
+      <line x1="33" y1="8" x2="56" y2="8" stroke="#A16207" stroke-width="2.2" stroke-opacity="0.75"/>
+      <!-- Gold Contacts -->
+      <g fill="#EAB308" stroke="#A16207" stroke-width="0.5">
+        <rect x="59" y="-11" width="13" height="2.4" rx="0.6"/>
+        <rect x="59" y="-7" width="13" height="2.4" rx="0.6"/>
+        <rect x="59" y="-3" width="13" height="2.4" rx="0.6"/>
+        <rect x="59" y="1" width="13" height="2.4" rx="0.6"/>
+        <rect x="59" y="5" width="13" height="2.4" rx="0.6"/>
+        <rect x="59" y="9" width="13" height="2.4" rx="0.6"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Main Portable Analog Meter Chassis -->
+  <g id="meter-chassis" filter="url(#softDrop)">
+    <!-- Rubber Feet -->
+    <rect x="148" y="502" width="64" height="16" rx="8" fill="#2B2B26"/>
+    <rect x="594" y="502" width="64" height="16" rx="8" fill="#2B2B26"/>
+
+    <!-- Cream-White Rounded Base -->
+    <rect x="92" y="148" width="622" height="362" rx="68" fill="url(#creamBase)" stroke="#D9D1C0" stroke-width="2"/>
+
+    <!-- Seam Groove between Cream Base and Yellow Casing -->
+    <rect x="102" y="132" width="602" height="354" rx="62" fill="#C49A12" fill-opacity="0.25"/>
+
+    <!-- Matte Sunflower Yellow Upper Casing -->
+    <rect x="102" y="114" width="602" height="364" rx="60" fill="url(#yellowShell)"/>
+    <!-- Subtle Inner Rim Bevel -->
+    <rect x="104" y="116" width="598" height="360" rx="58" fill="none" stroke="url(#yellowBevel)" stroke-width="4"/>
+
+    <!-- Top Vent Slots (Industrial detail) -->
+    <g fill="#C99608" fill-opacity="0.55">
+      <rect x="364" y="136" width="24" height="5" rx="2.5"/>
+      <rect x="396" y="136" width="24" height="5" rx="2.5"/>
+      <rect x="428" y="136" width="24" height="5" rx="2.5"/>
+      <rect x="460" y="136" width="24" height="5" rx="2.5"/>
+    </g>
+
+    <!-- LEFT: Large Circular Analog Dial Gauge -->
+    <g id="analog-dial" transform="translate(292, 298)">
+      <!-- Recessed Bezel Shadow -->
+      <circle cx="0" cy="4" r="142" fill="#B58405" fill-opacity="0.38"/>
+      <!-- Outer Bezel Ring -->
+      <circle cx="0" cy="0" r="138" fill="url(#dialBezel)"/>
+      <!-- Inner Dark Graphite Trim Ring -->
+      <circle cx="0" cy="0" r="127" fill="#23231F"/>
+      <!-- Ivory Dial Face -->
+      <circle cx="0" cy="0" r="121" fill="url(#ivoryDial)"/>
+
+      <!-- Subtle Inner Arc Guide -->
+      <path d="M -86 42 A 96 96 0 1 1 86 42" fill="none" stroke="#D7CEB7" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Accent High-Multiplier Zone Arc -->
+      <path d="M 52 -78 A 94 94 0 0 1 86 42" fill="none" stroke="#E95921" stroke-width="6" stroke-linecap="round" stroke-opacity="0.88"/>
+
+      <!-- Graphite Graduation Ticks (generated cleanly around -145deg to +145deg) -->
+      <g stroke="#23231F" stroke-linecap="round">
+        <!-- Major Ticks -->
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(-120)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(-90)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(-60)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(-30)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(0)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(30)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(60)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(90)"/>
+        <line x1="0" y1="-96" x2="0" y2="-112" stroke-width="3.6" transform="rotate(120)"/>
+
+        <!-- Minor Ticks -->
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(-105)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(-75)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(-45)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(-15)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(15)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(45)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(75)"/>
+        <line x1="0" y1="-102" x2="0" y2="-111" stroke-width="1.8" stroke-opacity="0.7" transform="rotate(105)"/>
+      </g>
+
+      <!-- Minimalist Scale Dots (no clutter text) -->
+      <circle cx="-72" cy="40" r="3.5" fill="#23231F" fill-opacity="0.45"/>
+      <circle cx="0" cy="-82" r="3.5" fill="#23231F" fill-opacity="0.45"/>
+      <circle cx="72" cy="40" r="4" fill="#E95921"/>
+
+      <!-- Needle Shadow -->
+      <g transform="rotate(34) translate(4, 6)">
+        <polygon points="-4,26 4,26 1.5,-92 -1.5,-92" fill="#23231F" fill-opacity="0.16"/>
+      </g>
+
+      <!-- Orange-Red Precision Needle -->
+      <g transform="rotate(34)">
+        <polygon points="-4.5,28 4.5,28 1.6,-94 -1.6,-94" fill="#E95921"/>
+        <circle cx="0" cy="0" r="16" fill="#23231F"/>
+        <circle cx="0" cy="0" r="8" fill="#5A5A52"/>
+        <circle cx="-2" cy="-2" r="3" fill="#9A9A90"/>
+      </g>
+
+      <!-- Curved Transparent Glass Dome & Specular Reflection -->
+      <circle cx="0" cy="0" r="121" fill="url(#glassReflect)"/>
+      <path d="M -86 -66 A 106 106 0 0 1 62 -86 A 120 88 0 0 0 -86 -66 Z" fill="#FFFFFF" fill-opacity="0.42"/>
+      <circle cx="0" cy="0" r="121" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+    </g>
+
+    <!-- RIGHT: Controls Column -->
+    <g id="control-panel">
+      <!-- Status Indicator LED (Cream/Amber recessed dot, decorative) -->
+      <circle cx="566" cy="170" r="8" fill="#D5A10C"/>
+      <circle cx="566" cy="170" r="5" fill="#23231F"/>
+      <circle cx="564.5" cy="168.5" r="1.5" fill="#77776F"/>
+
+      <!-- Matte Black Finely Knurled Rotary Knob -->
+      <g transform="translate(566, 266)" filter="url(#btnShadow)">
+        <!-- Recessed Well -->
+        <circle cx="0" cy="0" r="64" fill="#C9970A" fill-opacity="0.45"/>
+        <!-- Knurled Outer Ring -->
+        <circle cx="0" cy="0" r="56" fill="url(#knobBody)" stroke="#161613" stroke-width="3" stroke-dasharray="4 3.5"/>
+        <!-- Inner Smooth Knob Cap -->
+        <circle cx="0" cy="0" r="46" fill="url(#knobCap)" stroke="#484842" stroke-width="1.5"/>
+        <!-- Tactile Orange-Red Position Marker -->
+        <rect x="-3" y="-38" width="6" height="16" rx="3" fill="#E95921" transform="rotate(28)"/>
+      </g>
+
+      <!-- Tactile Plus (+) and Minus (-) Buttons -->
+      <g transform="translate(504, 376)" filter="url(#btnShadow)">
+        <!-- Minus Button (Matte Black) -->
+        <rect x="0" y="0" width="54" height="54" rx="16" fill="url(#blackBtn)" stroke="#141411" stroke-width="1.5"/>
+        <line x1="17" y1="27" x2="37" y2="27" stroke="#FCF9F4" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- Plus Button (Warm Ivory White) -->
+        <rect x="70" y="0" width="54" height="54" rx="16" fill="url(#whiteBtn)" stroke="#D7D1C2" stroke-width="1.5"/>
+        <line x1="87" y1="27" x2="107" y2="27" stroke="#23231F" stroke-width="4" stroke-linecap="round"/>
+        <line x1="97" y1="17" x2="97" y2="37" stroke="#23231F" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

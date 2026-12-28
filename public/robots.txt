@@ -1,0 +1,4 @@
+# TiZi Tools (tizitools.blog) — Private Preview Default
+# Public indexing is NOT authorized yet. Do not switch to Allow until explicit indexing authorization is granted.
+User-agent: *
+Disallow: /

@@ -1,0 +1,220 @@
+---
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import DynamicRadarChart from '../../components/charts/DynamicRadarChart.astro';
+import { brands, getPlansByBrand, getCouponsByBrand } from '../../lib/data';
+import { getRegistrationUrl, AFFILIATE_DISCLOSURE } from '../../lib/affiliates';
+import conflictsJson from '../../../data-conflicts.json';
+
+export function getStaticPaths() {
+  return brands.map((b) => ({
+    params: { slug: b.slug },
+    props: { brand: b },
+  }));
+}
+
+const { brand } = Astro.props;
+const allPlans = getPlansByBrand(brand.brandId);
+const personalPlans = allPlans.filter((p) => !p.isCustomEnterprise);
+const customPlans = allPlans.filter((p) => p.isCustomEnterprise);
+const brandCoupons = getCouponsByBrand(brand.brandId);
+const brandConflicts = (conflictsJson as Array<any>).filter(
+  (c) => c.brandId === brand.brandId || c.brandId.includes(brand.brandId)
+);
+const regUrl = getRegistrationUrl(brand.brandId);
+
+const isKexinyun = brand.brandId === 'kexinyun';
+const kexinEntry = isKexinyun ? await getEntry('pillars', 'brands-kexinyun') : null;
+const kexinRendered = kexinEntry ? await render(kexinEntry) : null;
+---
+{isKexinyun && kexinEntry && kexinRendered ? (
+  <ArticleLayout
+    title={kexinEntry.data.title}
+    seoTitle={kexinEntry.data.seoTitle}
+    description={kexinEntry.data.description}
+    canonicalPath="/brands/kexinyun/"
+    directAnswer={kexinEntry.data.directAnswer}
+    contentGrade={kexinEntry.data.contentGrade}
+    topicLevel={kexinEntry.data.topicLevel}
+    updatedAt={kexinEntry.data.updatedAt}
+    evidenceIds={kexinEntry.data.evidenceIds}
+    breadcrumbs={[{ name: '首页', url: '/' }, { name: '34家品牌数据库', url: '/brands/' }, { name: '可信云', url: '/brands/kexinyun/' }]}
+    headings={kexinRendered.headings}
+    parentLink={{ title: '34 家品牌事实数据库', href: '/brands/' }}
+    relatedTools={kexinEntry.data.relatedTools}
+    nextSteps={kexinEntry.data.nextSteps}
+    limitations={kexinEntry.data.limitations}
+  >
+    <div slot="default">
+      {regUrl && (
+        <div style="margin-bottom:20px;padding:16px 18px;background:var(--primary-light);border-radius:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;" data-pagefind-ignore>
+          <span style="font-size:0.88rem;color:var(--ink);">
+            <strong>{brand.name} 注册入口：</strong>{AFFILIATE_DISCLOSURE}
+          </span>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            {brandCoupons.map((cp) => (
+              <button type="button" class="copy-coupon-btn mono" data-copy-code={cp.code} title={`点击复制优惠码线索：${cp.code}`}>
+                <span class="copy-label">券 {cp.code}</span>
+                <span class="copy-hint">复制</span>
+              </button>
+            ))}
+            <a href={regUrl} target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm">
+              前往 {brand.name} 注册 ↗
+            </a>
+          </div>
+        </div>
+      )}
+      <div class="table-wrap" data-pagefind-ignore>
+        <table>
+          <thead>
+            <tr><th>套餐名称</th><th>实付首付</th><th>周期</th><th>月均折算</th><th>原始额度</th><th>备注与状态</th></tr>
+          </thead>
+          <tbody>
+            {personalPlans.map((p) => (
+              <tr>
+                <td><strong>{p.planName}</strong></td>
+                <td class="mono">{p.firstPayment !== null ? `¥${p.firstPayment}` : '待复核'}</td>
+                <td>{p.billingPeriod === 'annual' ? '年付' : p.billingPeriod === 'monthly' ? '月付' : '一次性'}</td>
+                <td class="mono">{p.monthlyEquivalent !== null ? `¥${p.monthlyEquivalent}/月` : '不折算'}</td>
+                <td class="mono">{p.quota}{p.quotaUnit}{p.quotaPeriod === 'per_month' ? '/月' : ' 总量'}</td>
+                <td style="font-size:0.82rem;">{p.notes || p.resetRule || '资料声明（未实时核验）'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <kexinRendered.Content />
+    </div>
+  </ArticleLayout>
+) : (
+  <BaseLayout
+    title={`${brand.name} 套餐价格、客户端交付与事实档案 - 梯子工具`}
+    description={`${brand.name} 机场结构化事实档案：核对首付实付、月均折算、流量额度、专属客户端交付方式、优惠线索与已登记资料冲突。`}
+    canonicalPath={`/brands/${brand.slug}/`}
+    breadcrumbs={[{ name: '首页', url: '/' }, { name: '34家品牌数据库', url: '/brands/' }, { name: brand.name, url: `/brands/${brand.slug}/` }]}
+    updatedAt={brand.observedAt}
+  >
+    <section class="container" style="padding:36px 0 64px;max-width:980px;" data-pagefind-body>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <span class="badge badge-yellow">品牌事实档案</span>
+        {brand.priorityRank && <span class="badge badge-gray">本站优先展示 #{brand.priorityRank}（非客观性能排名）</span>}
+        <span class="badge badge-gray mono">观察日期：{brand.observedAt}</span>
+        <span class="badge badge-gray mono">核验状态：{brand.verificationStatus}</span>
+      </div>
+
+      <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.45rem);margin:0 0 14px;">{brand.name} 套餐与客户端事实档案</h1>
+      <p style="font-size:1rem;color:var(--ink-secondary);margin:0 0 18px;">
+        本页基于授权静态资料（证据：{brand.evidenceIds.join(' / ')}）整理，所有线路、速度、设备与价格描述均标记为 <code>BRAND_CLAIM</code>（品牌声明），不代表本站实测或实时在售核验。
+      </p>
+
+      {regUrl && (
+        <div style="margin-bottom:24px;padding:16px 18px;background:var(--primary-light);border-radius:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+          <span style="font-size:0.88rem;color:var(--ink);">
+            <strong>{brand.name} 注册入口：</strong>{AFFILIATE_DISCLOSURE}
+          </span>
+          <a href={regUrl} target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm">
+            前往 {brand.name} 注册 ↗
+          </a>
+        </div>
+      )}
+
+      <div class="card" style="margin-bottom:24px;">
+        <h2 style="margin-top:0;font-size:1.2rem;">一、基础资料与客户端交付方式</h2>
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table>
+            <tbody>
+              <tr><th style="width:180px;">品牌名称 / 别名</th><td>{brand.name}{brand.aliases.length > 0 ? `（${brand.aliases.join(' / ')}）` : ''}</td></tr>
+              <tr><th>客户端交付说明</th><td>{brand.clientDeliveryRaw || '资料未明确'}</td></tr>
+              <tr><th>是否明确无订阅链接</th><td>{brand.explicitNoSubscriptionLink ? '是（资料明确写有“不提供订阅链接”）' : '否（未写明不提供，但不得直接推定为支持第三方订阅）'}</td></tr>
+              <tr><th>线路声明</th><td>{brand.lineTypeClaim || '资料未明确（null）'}</td></tr>
+              <tr><th>协议与倍率声明</th><td>协议：{brand.protocolClaim || '未明确'} · 倍率：{brand.multiplierClaim || '未明确'}</td></tr>
+              <tr><th>节点地区覆盖</th><td>{brand.regionsClaim.length > 0 ? brand.regionsClaim.join('、') : '资料未明确'}</td></tr>
+              <tr><th>退款条款记录</th><td>{brand.refundPolicyClaim || '资料未明确（购买前务必核实服务商正式条款）'}</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <h2 style="margin-top:0;font-size:1.2rem;">二、个人套餐价格快照（与定制方案分离）</h2>
+        {!brand.hasCompletePlanTable && (
+          <p style="padding:12px 14px;background:var(--soft-peach);border-radius:12px;font-size:0.9rem;">
+            <strong>完整性提示：</strong>当前资料仅有起步参考描述，不具备完整套餐表，因此不纳入精确最低价比较。
+          </p>
+        )}
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>套餐名称</th><th>原始简写</th><th>实付首付</th><th>周期</th><th>月均折算</th><th>原始额度</th><th>核验与说明</th></tr>
+            </thead>
+            <tbody>
+              {personalPlans.map((p) => (
+                <tr>
+                  <td><strong>{p.planName}</strong></td>
+                  <td class="mono">{p.rawNotation}</td>
+                  <td class="mono">{p.firstPayment !== null ? `¥${p.firstPayment}${p.isStartingPrice ? '+' : ''}` : '待复核'}</td>
+                  <td>{p.billingPeriod === 'annual' ? '年付' : p.billingPeriod === 'monthly' ? '月付' : p.billingPeriod === 'quarterly' ? '季付' : '一次性'}</td>
+                  <td class="mono">{p.monthlyEquivalent !== null ? `¥${p.monthlyEquivalent}/月` : '不折算'}</td>
+                  <td class="mono">{p.quota !== null ? `${p.quota}${p.quotaUnit}${p.quotaPeriod === 'per_month' ? '/月' : ' 总量'}` : '待核实'}</td>
+                  <td style="font-size:0.82rem;color:var(--ink-secondary);">{p.notes || p.verificationStatus}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {customPlans.length > 0 && (
+          <div style="margin-top:16px;">
+            <h3 style="font-size:1rem;margin:0 0 8px;">企业 / 定制档位（不与普通个人套餐混合排序）</h3>
+            <ul style="margin:0;padding-left:1.2em;font-size:0.9rem;">
+              {customPlans.map((cp) => (
+                <li><strong>{cp.planName}</strong>（原始标记：<code class="mono">{cp.rawNotation}</code>）— {cp.notes}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+
+      {brandCoupons.length > 0 && (
+        <div class="card" style="margin-bottom:24px;background:var(--primary-light);">
+          <h2 style="margin-top:0;font-size:1.15rem;">三、资料优惠码线索（未核验当期有效性）</h2>
+          {brandCoupons.map((cp) => (
+            <p style="margin:0 0 8px;font-size:0.92rem;display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+              <span>优惠码线索：</span>
+              <button type="button" class="copy-coupon-btn mono" data-copy-code={cp.code} title={`点击复制优惠码线索：${cp.code}`}>
+                <span class="copy-label">{cp.code}</span>
+                <span class="copy-hint">复制</span>
+              </button>
+              <span>· 说明：{cp.discountTextRaw || '待核实'}</span>
+              {cp.sharedCodeWarning && <span style="display:block;width:100%;color:#9C350D;margin-top:2px;">冲突提示：{cp.sharedCodeWarning}</span>}
+            </p>
+          ))}
+        </div>
+      )}
+
+      {brandConflicts.length > 0 && (
+        <div class="card" style="margin-bottom:24px;background:var(--soft-peach);">
+          <h2 style="margin-top:0;font-size:1.15rem;">四、已登记资料冲突</h2>
+          <ul style="margin:0;padding-left:1.2em;font-size:0.9rem;">
+            {brandConflicts.map((cf) => (
+              <li><strong>[{cf.conflictId}] {cf.field}：</strong>{cf.sourceA} VS {cf.sourceB}（处理：{cf.resolutionPolicy}）</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <DynamicRadarChart
+        title={`${brand.name} 实测评价维度状态`}
+        dimensions={[]}
+        sourceNote="当前尚未对本品牌开展经授权的 28/90 天真实网络性能观测（R06 状态：NOT_RUN），依据本站评价规范不绘制假轴、不补造分数。"
+      />
+
+      <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;">
+        <a href="/tools/compare/" class="btn btn-primary btn-sm">加入客观套餐对比工具 →</a>
+        <a href="/tools/purchase-check/" class="btn btn-secondary btn-sm">执行 9 项购前风险检查</a>
+        <a href="/brands/" class="btn btn-secondary btn-sm">返回 34 家品牌列表</a>
+      </div>
+    </section>
+  </BaseLayout>
+)}

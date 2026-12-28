@@ -1,0 +1,65 @@
+[
+  {
+    "conflictId": "CNF-001",
+    "brandId": "kexinyun",
+    "field": "protocolClaim",
+    "sourceA": "截图归纳：协议未明确",
+    "sourceB": "介绍文字：提及支持 VLESS 协议",
+    "status": "OPEN",
+    "resolutionPolicy": "同时展示两处来源声明，未实机核验前不合并为单一已核验事实"
+  },
+  {
+    "conflictId": "CNF-002",
+    "brandId": "kexinyun",
+    "field": "lineTypeClaim",
+    "sourceA": "基础信息：全 IEPL 专线",
+    "sourceB": "介绍文字：部分套餐提供 IPLC 线路",
+    "status": "OPEN",
+    "resolutionPolicy": "保留差异说明，不简化为单一线路断言"
+  },
+  {
+    "conflictId": "CNF-003",
+    "brandId": "kexinyun",
+    "field": "nodeCountClaim",
+    "sourceA": "基础信息：60+ 节点",
+    "sourceB": "地区明细相加：香港20+台湾5+日本10+新加坡10+美国10+马来西亚2=57个",
+    "status": "OPEN",
+    "resolutionPolicy": "同时标注 57 个已列节点与 60+ 标称范围差异"
+  },
+  {
+    "conflictId": "CNF-004",
+    "brandId": "kexinyun",
+    "field": "clientDeliveryRaw",
+    "sourceA": "基础信息：自研客户端",
+    "sourceB": "介绍文字：提及自研客户端与第三方订阅双支持",
+    "status": "OPEN",
+    "resolutionPolicy": "标记 THIRD_PARTY_MENTIONED_CONFLICT，明确订阅格式与适用套餐未完整确认"
+  },
+  {
+    "conflictId": "CNF-005",
+    "brandId": "wuyou",
+    "field": "firstPayment",
+    "sourceA": "随心链接疑似 ¥61、忘忧链接疑似 ¥77",
+    "sourceB": "截图识别不清",
+    "status": "OPEN",
+    "resolutionPolicy": "精确价格字段置 null，排除出精确最低价计算"
+  },
+  {
+    "conflictId": "CNF-006",
+    "brandId": "shenxing / yunjiexian",
+    "field": "couponCode",
+    "sourceA": "神行优惠码线索 yjx888",
+    "sourceB": "云界线优惠码线索 yjx888",
+    "status": "OPEN",
+    "resolutionPolicy": "标注重复代码警告，不得默认通用，需分别核验归属"
+  },
+  {
+    "conflictId": "CNF-007",
+    "brandId": "bianyuan",
+    "field": "firstPayment / coupon",
+    "sourceA": "多档价格带“+”起步价；存在 by668 与 xk808 两个码",
+    "sourceB": "未给出固定成交价与分档映射",
+    "status": "OPEN",
+    "resolutionPolicy": "标记 isStartingPrice=true，不作为固定成交价，两个优惠码分开登记"
+  }
+]

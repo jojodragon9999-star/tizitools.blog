@@ -1,0 +1,100 @@
+---
+/**
+ * DynamicRadarChart (总控第23节规范):
+ * - 6个有效有证据维度 -> 六边形
+ * - 5个有效维度 -> 五边形
+ * - 4个有效维度 -> 四边形
+ * - 3个及以下 -> 简洁评分列表（不强行绘制残缺多边形，不补造无证据维度）
+ */
+interface Dimension {
+  label: string;
+  score: number; // 0..100
+  weight: number;
+  evidenceId: string;
+}
+
+interface Props {
+  title: string;
+  dimensions: Dimension[];
+  sourceNote: string;
+}
+
+const { title, dimensions, sourceNote } = Astro.props;
+const validDims = dimensions.filter((d) => Number.isFinite(d.score) && d.weight > 0 && Boolean(d.evidenceId));
+const n = validDims.length;
+const totalWeight = validDims.reduce((acc, d) => acc + d.weight, 0);
+const normalizedScore = totalWeight > 0 ? Math.round((validDims.reduce((acc, d) => acc + d.score * d.weight, 0) / totalWeight) * 10) / 10 : null;
+
+function polygonPoints(count: number, radius: number, scores?: number[]) {
+  const cx = 140;
+  const cy = 135;
+  const pts: string[] = [];
+  for (let i = 0; i < count; i++) {
+    const angle = (-Math.PI / 2) + (i * 2 * Math.PI) / count;
+    const r = scores ? (radius * Math.max(0, Math.min(100, scores[i]))) / 100 : radius;
+    pts.push(`${(cx + r * Math.cos(angle)).toFixed(1)},${(cy + r * Math.sin(angle)).toFixed(1)}`);
+  }
+  return pts.join(' ');
+}
+---
+<div class="card" style="padding:22px;">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px;">
+    <h3 style="margin:0;font-size:1.05rem;">{title}</h3>
+    {normalizedScore !== null && (
+      <span class="badge badge-yellow mono">有效维度归一化：{normalizedScore} / 100（{n} 维）</span>
+    )}
+  </div>
+
+  {n >= 4 && n <= 6 ? (
+    <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;">
+      <svg viewBox="0 0 280 270" width="260" height="250" role="img" aria-label={`${title} ${n}边形维度图`}>
+        {[25, 50, 75, 100].map((lvl) => (
+          <polygon points={polygonPoints(n, lvl)} fill="none" stroke="rgba(35,35,31,0.14)" stroke-width="1"/>
+        ))}
+        {validDims.map((d, i) => {
+          const angle = (-Math.PI / 2) + (i * 2 * Math.PI) / n;
+          const x2 = 140 + 100 * Math.cos(angle);
+          const y2 = 135 + 100 * Math.sin(angle);
+          const lx = 140 + 118 * Math.cos(angle);
+          const ly = 135 + 118 * Math.sin(angle);
+          return (
+            <g>
+              <line x1="140" y1="135" x2={x2} y2={y2} stroke="rgba(35,35,31,0.14)" stroke-width="1"/>
+              <text x={lx} y={ly} text-anchor="middle" dominant-baseline="middle" font-size="11" fill="#23231F" font-weight="600">{d.label}</text>
+            </g>
+          );
+        })}
+        <polygon
+          points={polygonPoints(n, 100, validDims.map((d) => d.score))}
+          fill="rgba(255, 209, 52, 0.42)"
+          stroke="#E95921"
+          stroke-width="2.5"
+        />
+      </svg>
+      <ul style="list-style:none;margin:0;padding:0;flex:1;min-width:200px;display:flex;flex-direction:column;gap:8px;font-size:0.88rem;">
+        {validDims.map((d) => (
+          <li style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--border-subtle);padding-bottom:6px;">
+            <span>{d.label} <span class="mono" style="font-size:0.75rem;color:var(--ink-secondary);">({d.evidenceId})</span></span>
+            <strong class="mono">{d.score}</strong>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ) : (
+    <div>
+      {n === 0 ? (
+        <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">当前暂无满足证据门槛的可量化评价维度，不补造虚假评分。</p>
+      ) : (
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;">
+          {validDims.map((d) => (
+            <li style="display:flex;justify-content:space-between;padding:8px 12px;background:var(--soft-gray);border-radius:10px;">
+              <span>{d.label}（证据：{d.evidenceId}）</span>
+              <strong class="mono">{d.score} / 100</strong>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )}
+  <p style="margin:12px 0 0;font-size:0.78rem;color:var(--ink-secondary);">{sourceNote}</p>
+</div>

@@ -1,0 +1,27 @@
+---
+import ArticleLayout from '../../../../layouts/ArticleLayout.astro';
+---
+<ArticleLayout
+  title="节点连接超时与间歇断流排查指南"
+  description="通过多设备多网络交叉验证、系统代理与 TUN 冲突排查及 DNS 回环检查，快速定位机场节点连接超时根因。"
+  canonicalPath="/fix/connection/timeout/"
+  directAnswer="遇到节点连接超时时，先用同一 Wi-Fi 下的另一台设备及手机 4G/5G 热点做交叉验证：若仅单机超时，90% 以上源于多代理软件端口冲突、TUN 虚拟网卡异常、系统时间偏差或本地 DNS 回环；若多设备跨网络全部节点同时超时，则应检查账号剩余流量、到期状态与服务商维护公告。"
+  contentGrade="A"
+  topicLevel={3}
+  updatedAt="2026-12-28"
+  evidenceIds={['EV-CLIENTS-V20']}
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '故障排查', url: '/fix/' }, { name: '节点连接超时', url: '/fix/connection/timeout/' }]}
+  parentLink={{ title: '机场故障排查中心', href: '/fix/' }}
+  relatedTools={[{ title: '网络故障诊断助手', href: '/tools/diagnosis/' }, { title: '延迟与抖动分析', href: '/tools/latency/' }]}
+  nextSteps={[{ title: 'Clash 系统代理与 TUN 原理', href: '/clash/', desc: '理解两种接管方式的权限与冲突边界' }, { title: '流量异常消耗排查', href: '/fix/data-usage/', desc: '排查是否因额度耗尽导致断流' }]}
+  limitations="严禁为排障关闭操作系统核心安全保护；切勿使用来源不明的“一键修复脚本”。"
+>
+  <h2>第一步：多设备与多网络交叉验证</h2>
+  <p>将手机切换至蜂窝数据（4G/5G）测试同一节点。如果蜂窝网络正常而家庭 Wi-Fi 超时，问题通常在本地路由器 DNS、宽带出口或防火墙规则；如果多设备跨网络均大面积超时，请先登录服务商后台核对套餐是否到期或当月额度已用尽。</p>
+
+  <h2>第二步：关闭多客户端并发与 TUN 冲突</h2>
+  <p>同一台电脑切勿同时运行两款代理客户端（例如同时开启 v2rayN 与 Clash Verge Rev），也不要在排障阶段同时勾选系统代理与 TUN 虚拟网卡。建议退出全部无关代理程序后，仅保留单一客户端并以系统代理模式验证基础连通性。</p>
+
+  <h2>第三步：核对系统时间与本地 DNS 缓存</h2>
+  <p>现代加密协议（如 VLESS/TLS、Trojan、VMess）对系统时钟敏感，超过 60–90 秒偏差常直接导致握手超时。同步系统时间后，如出现“IP 可通但网页打不开”，请恢复客户端默认 DNS 配置并刷新系统 DNS 缓存。你可以用 <a href="/tools/latency/">延迟与抖动分析工具</a> 记录你自行测得的样本波动情况。</p>
+</ArticleLayout>

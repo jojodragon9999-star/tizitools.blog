@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="横向决策比较中心 - 价格、交付方式与付款周期对照 | 梯子工具"
+  description="集中对比机场价格、专属客户端 vs 第三方订阅、年付 vs 月付、一次性 vs 周期套餐的客观差异。"
+  canonicalPath="/compare/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '横向比较中心', url: '/compare/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <span class="badge badge-yellow">COMPARISON HUB</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.45rem);margin:12px 0;">横向消费决策比较中心</h1>
+    <p style="color:var(--ink-secondary);max-width:760px;margin:0 0 24px;">所有比较工具与对照表均与商业推广顺位完全隔离，采用一致的数据口径与显式局限提示。</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:18px;">
+      <a href="/tools/compare/" class="card"><h2 style="margin:0 0 8px;font-size:1.15rem;">品牌套餐多选客观对比 →</h2><p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">自由勾选 2–4 家品牌对比首付、月均、原始额度与交付方式。</p></a>
+      <a href="/plans/payment-cycle/" class="card"><h2 style="margin:0 0 8px;font-size:1.15rem;">年付 vs 月付 vs 一次性流量 →</h2><p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">拆解首付现金流、盈亏平衡月数与沉没成本风险。</p></a>
+      <a href="/research/client-delivery/" class="card"><h2 style="margin:0 0 8px;font-size:1.15rem;">专属客户端 vs 第三方订阅 →</h2><p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">基于 34 家授权样本（13 家明确无订阅链接）的实证对照。</p></a>
+      <a href="/tools/client-check/" class="card"><h2 style="margin:0 0 8px;font-size:1.15rem;">6 大平台客户端兼容核对 →</h2><p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">按系统与 CPU 架构排查客户端安装与交付边界。</p></a>
+    </div>
+  </section>
+</BaseLayout>

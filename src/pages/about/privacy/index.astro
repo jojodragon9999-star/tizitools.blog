@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="隐私政策 - 本地计算与零订阅收集承诺 | 梯子工具"
+  description="梯子工具全部 12 项计算与诊断工具均在浏览器本地运行，不收集订阅链接、账号密码、节点密钥或个人网络配置。"
+  canonicalPath="/about/privacy/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '隐私政策', url: '/about/privacy/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:860px;" data-pagefind-body>
+    <span class="badge badge-green">PRIVACY FIRST</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">隐私政策（零订阅收集承诺）</h1>
+    <div class="article-body" style="max-width:100%;">
+      <p>梯子工具（<code>https://tizitools.blog/</code>）定位为纯静态实用网络工具门户。我们严格执行以下隐私边界：</p>
+      <ul>
+        <li><strong>工具全部本地计算：</strong>流量计算、节点倍率、混合倍率、套餐成本、客户端适配、故障诊断与延迟分析均在你的浏览器内存中完成，不向任何服务器上传输入参数。</li>
+        <li><strong>绝不索要敏感凭据：</strong>全站没有任何功能需要你粘贴机场订阅 URL、账号邮箱、密码、支付凭据或节点配置文件。</li>
+        <li><strong>公开产物与私有资料隔离：</strong>站内原始资料哈希清单、内部关键词与审计日志、未核验推广配置均隔离在 <code>private/</code> 目录，禁止进入公开 HTML、JSON、JS、Sitemap 或 Pagefind 索引。</li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

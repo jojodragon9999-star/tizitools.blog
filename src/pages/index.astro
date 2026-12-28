@@ -1,0 +1,995 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { brands, getPriorityBrands, getPlansByBrand, getCouponsByBrand, getDeliveryStats, clients } from '../lib/data';
+import { getRegistrationUrl, AFFILIATE_DISCLOSURE } from '../lib/affiliates';
+
+const priorityBrands = getPriorityBrands();
+const delivery = getDeliveryStats();
+
+const allBrandsSorted = [...brands].sort((a, b) => {
+  if (a.priorityRank !== null && b.priorityRank !== null) return a.priorityRank - b.priorityRank;
+  if (a.priorityRank !== null) return -1;
+  if (b.priorityRank !== null) return 1;
+  return a.name.localeCompare(b.name, 'zh-CN');
+});
+const gntIdx = allBrandsSorted.findIndex((b) => b.brandId === 'guangnianti');
+const sogoIdx = allBrandsSorted.findIndex((b) => b.brandId === 'sogo');
+if (gntIdx !== -1 && sogoIdx !== -1) {
+  [allBrandsSorted[gntIdx], allBrandsSorted[sogoIdx]] = [allBrandsSorted[sogoIdx], allBrandsSorted[gntIdx]];
+}
+
+const allBrandsSummary = allBrandsSorted.map((b) => {
+  const bPlans = getPlansByBrand(b.brandId).filter((p) => !p.isCustomEnterprise);
+  const minMonthly = bPlans
+    .filter((p) => p.billingPeriod === 'monthly' && p.firstPayment !== null && !p.isStartingPrice)
+    .sort((x, y) => (x.firstPayment ?? 9999) - (y.firstPayment ?? 9999))[0];
+  return {
+    brand: b,
+    planCount: bPlans.length,
+    minMonthlyText: minMonthly ? `¥${minMonthly.firstPayment}/月起` : b.hasCompletePlanTable ? '见详情' : '仅起步参考',
+    regUrl: getRegistrationUrl(b.brandId),
+    coupons: getCouponsByBrand(b.brandId),
+  };
+});
+
+const brandPanels = priorityBrands.map((b) => {
+  const allPlans = getPlansByBrand(b.brandId).filter((p) => !p.isCustomEnterprise);
+  return {
+    brand: b,
+    plans: allPlans,
+    regUrl: getRegistrationUrl(b.brandId),
+    coupons: getCouponsByBrand(b.brandId),
+  };
+});
+
+const platforms = [
+  { name: 'Windows', href: '/clients/windows/', desc: 'x64 / ARM64 架构核对、Clash Verge Rev 与 v2rayN 指南', count: clients.filter((c) => c.supportedPlatforms.includes('Windows')).length },
+  { name: 'Android', href: '/clients/android/', desc: 'arm64-v8a / v7a 区分、v2rayNG、FlClash 与 CMFA 档案', count: clients.filter((c) => c.supportedPlatforms.includes('Android')).length },
+  { name: 'iOS / iPadOS', href: '/clients/ios/', desc: 'Shadowrocket、Stash、Surge 5 授权费与服务费分离说明', count: clients.filter((c) => c.supportedPlatforms.includes('iOS/iPadOS')).length },
+  { name: 'macOS', href: '/clients/macos/', desc: 'Apple Silicon 与 Intel 版本兼容、Clash Verge Rev 与 Surge Mac', count: clients.filter((c) => c.supportedPlatforms.includes('macOS')).length },
+  { name: 'Linux', href: '/clients/linux/', desc: '桌面发行版与无头环境：v2rayA、sing-box 与 Mihomo 配置', count: clients.filter((c) => c.supportedPlatforms.includes('Linux')).length },
+  { name: 'OpenWrt', href: '/clients/openwrt/', desc: 'firewall4 / nftables 固件核对：OpenClash、PassWall2、Nikki、HomeProxy', count: clients.filter((c) => c.supportedPlatforms.includes('OpenWrt')).length },
+];
+
+const faultCards = [
+  { title: '订阅导入失败', desc: '先区分服务商是否仅限专属客户端，再排查格式与内核版本差异。', href: '/fix/subscription/import-failed/' },
+  { title: '节点连接超时', desc: '通过多设备交叉验证，定位本机代理/DNS 冲突还是出口线路波动。', href: '/fix/connection/timeout/' },
+  { title: '流量异常消耗', desc: '核对 1.5x/2x 高倍率节点、全局模式后台更新与云盘同步流量。', href: '/fix/data-usage/' },
+  { title: '套餐仍有效却流量用完', desc: '年付套餐按月刷新或一次性包用完即止，对照后台重置时间核实。', href: '/fix/reset-date/' },
+  { title: '设备系统不兼容', desc: '排查 x64 / ARM64 架构选错、缺少 .NET 运行时或旧版系统限制。', href: '/fix/device-compatibility/' },
+  { title: '重置日与到期日混淆', desc: '用重置日计算器处理短月份、滚动 30 天与到期日早于刷新日场景。', href: '/tools/reset-date/' },
+];
+
+const clientOptions = clients.map((c) => ({
+  id: c.clientId,
+  name: c.name,
+  platforms: c.supportedPlatforms,
+  archs: c.architectures,
+}));
+---
+<BaseLayout
+  title="梯子工具 - 机场流量计算器、套餐比较与客户端使用指南"
+  description="梯子工具提供机场流量与节点倍率计算、套餐首付和月均成本比较、客户端兼容性查询、网络故障排查及可复算的消费研究。"
+  canonicalPath="/"
+>
+  <!-- SCREEN 1: Asymmetric Hero -->
+  <section style="padding:44px 0 52px;">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="mono" style="font-size:0.82rem;font-weight:700;letter-spacing:0.08em;color:var(--ink-secondary);margin-bottom:14px;">
+            TIZI TOOLS / 网络工具箱
+          </div>
+          <h1 class="hero-h1">
+            机场流量，<br />
+            到底<span class="hero-highlight">够不够用</span>？
+          </h1>
+          <p style="font-size:1.1rem;line-height:1.8;color:var(--ink-secondary);margin:20px 0 28px;max-width:500px;">
+            算清节点倍率和套餐费用，再查设备与客户端是否匹配。只填数字和选项，无需粘贴订阅链接。
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+            <a href="#quick-workbench" class="btn btn-primary">开始计算 →</a>
+            <a href="/tools/compare/" class="btn btn-secondary">对比机场套餐 ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <picture>
+            <source srcset="/images/hero-meter-520.webp 520w, /images/hero-meter-880.webp 880w" sizes="(max-width: 768px) 92vw, 52vw" type="image/webp" />
+            <img
+              src="/images/hero-meter-880.png"
+              alt="梯子工具黄色便携式模拟网络计量仪工业设计主视觉（品牌形象装饰，非实时测速读数）"
+              width="880"
+              height="660"
+              fetchpriority="high"
+              decoding="async"
+              style="width:100%;height:auto;max-width:620px;margin-inline:auto;"
+            />
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: Large White Interactive Tool Workbench -->
+  <section id="quick-workbench" style="padding:8px 0 64px;">
+    <div class="container">
+      <div class="panel" style="padding:clamp(20px, 3vw, 36px);">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--border-subtle);margin-bottom:24px;">
+          <div role="tablist" aria-label="快捷计算工作台" style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" role="tab" aria-selected="true" class="btn btn-primary btn-sm wb-tab" data-wb-tab="multiplier">流量倍率</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-secondary btn-sm wb-tab" data-wb-tab="cost">套餐成本</button>
+            <button type="button" role="tab" aria-selected="false" class="btn btn-secondary btn-sm wb-tab" data-wb-tab="client">客户端适配</button>
+          </div>
+          <span class="badge badge-green">本机离线计算 · 不上传订阅或账号</span>
+        </div>
+
+        <!-- Tab 1: Multiplier -->
+        <div class="wb-panel" data-wb-panel="multiplier">
+          <div class="wb-grid">
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div style="font-size:0.82rem;color:var(--ink-secondary);">
+                <span class="badge badge-yellow">示例输入</span> 预填数字仅作演算示例，可直接修改或点击加减按钮。
+              </div>
+
+              <div>
+                <label for="wb-gb" style="display:block;font-weight:600;font-size:0.92rem;margin-bottom:6px;">实际传输量（GB）</label>
+                <div style="display:flex;gap:8px;align-items:center;">
+                  <button type="button" class="btn btn-secondary btn-sm" id="wb-gb-dec" aria-label="减少 10 GB">−10</button>
+                  <input id="wb-gb" type="number" min="0" max="1000000" step="1" value="80" class="wb-input mono" />
+                  <button type="button" class="btn btn-secondary btn-sm" id="wb-gb-inc" aria-label="增加 10 GB">+10</button>
+                </div>
+              </div>
+
+              <div>
+                <label for="wb-mult" style="display:block;font-weight:600;font-size:0.92rem;margin-bottom:6px;">节点计费倍率</label>
+                <div style="display:flex;gap:8px;align-items:center;">
+                  <button type="button" class="btn btn-secondary btn-sm" id="wb-mult-dec" aria-label="降低倍率">−0.5</button>
+                  <input id="wb-mult" type="number" min="0" max="100" step="0.1" value="1.5" class="wb-input mono" />
+                  <button type="button" class="btn btn-secondary btn-sm" id="wb-mult-inc" aria-label="提高倍率">+0.5</button>
+                </div>
+              </div>
+
+              <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;">
+                <input id="wb-already-billed" type="checkbox" />
+                <span>输入值已是后台<strong>已计费流量</strong>（勾选后禁用倍率乘法，避免重复扣量）</span>
+              </label>
+
+              <div style="display:flex;flex-wrap:wrap;gap:10px;padding-top:4px;">
+                <button type="button" class="btn btn-secondary btn-sm" id="wb-mult-reset">重置示例</button>
+                <a href="/tools/multiplier/" class="btn btn-dark btn-sm">进入完整倍率计算器 →</a>
+                <a href="/tools/mixed-multiplier/" class="btn btn-secondary btn-sm">多倍率混合演算</a>
+              </div>
+            </div>
+
+            <div class="wb-output">
+              <div style="font-size:0.84rem;color:var(--ink-secondary);margin-bottom:6px;">预计计费流量（CALCULATED）</div>
+              <div id="wb-mult-result" class="mono" style="font-size:clamp(2.2rem, 4vw, 3.1rem);font-weight:800;line-height:1.15;color:var(--ink);">120 GB</div>
+              <div id="wb-mult-formula" class="mono" style="margin-top:12px;font-size:0.86rem;color:var(--ink-secondary);background:var(--surface);padding:10px 12px;border-radius:12px;border:1px solid var(--border-subtle);">
+                计费流量 = 80 GB × 1.5 = 120 GB
+              </div>
+              <div id="wb-mult-msg" style="margin-top:10px;font-size:0.84rem;color:#9C350D;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Plan Cost -->
+        <div class="wb-panel" data-wb-panel="cost" hidden>
+          <div class="wb-grid">
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div style="font-size:0.82rem;color:var(--ink-secondary);">
+                <span class="badge badge-yellow">示例输入</span> 首付实付与月均折算分离展示，不将年付折算价误报为可单月购买价。
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));gap:12px;">
+                <div>
+                  <label for="wb-pay" style="display:block;font-weight:600;font-size:0.88rem;margin-bottom:6px;">首付实付（元）</label>
+                  <input id="wb-pay" type="number" min="0" max="100000" step="1" value="96" class="wb-input mono" />
+                </div>
+                <div>
+                  <label for="wb-months" style="display:block;font-weight:600;font-size:0.88rem;margin-bottom:6px;">付款周期（月）</label>
+                  <select id="wb-months" class="wb-input">
+                    <option value="1">月付（1 个月）</option>
+                    <option value="3">季付（3 个月）</option>
+                    <option value="6">半年付（6 个月）</option>
+                    <option value="12" selected>年付（12 个月）</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="wb-use-months" style="display:block;font-weight:600;font-size:0.88rem;margin-bottom:6px;">计划使用（月）</label>
+                  <input id="wb-use-months" type="number" min="1" max="60" step="1" value="3" class="wb-input mono" />
+                </div>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                <a href="/tools/plan-cost/" class="btn btn-dark btn-sm">完整套餐成本计算器 →</a>
+                <a href="/tools/one-time-data/" class="btn btn-secondary btn-sm">一次性流量包核算</a>
+              </div>
+            </div>
+
+            <div class="wb-output">
+              <div style="font-size:0.84rem;color:var(--ink-secondary);margin-bottom:4px;">首付实付 vs 月均折算</div>
+              <div id="wb-cost-result" class="mono" style="font-size:clamp(1.7rem, 3.2vw, 2.3rem);font-weight:800;line-height:1.25;color:var(--ink);">
+                今天实付 ¥96 · 折合 ¥8/月
+              </div>
+              <div id="wb-cost-detail" style="margin-top:12px;font-size:0.86rem;color:var(--ink-secondary);background:var(--surface);padding:10px 12px;border-radius:12px;border:1px solid var(--border-subtle);">
+                若仅使用 3 个月且无退款，年付实付仍为 ¥96，按 3 个月摊销约 ¥32/月。
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Client Compatibility -->
+        <div class="wb-panel" data-wb-panel="client" hidden>
+          <div class="wb-grid">
+            <div style="display:flex;flex-direction:column;gap:14px;">
+              <div style="font-size:0.82rem;color:var(--ink-secondary);">
+                <span class="badge badge-yellow">文档级初筛</span> 区分软件安装条件与服务商交付方式，避免装好客户端却无订阅可用。
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(160px, 1fr));gap:12px;">
+                <div>
+                  <label for="wb-os" style="display:block;font-weight:600;font-size:0.88rem;margin-bottom:6px;">操作系统</label>
+                  <select id="wb-os" class="wb-input">
+                    <option value="Windows">Windows</option>
+                    <option value="Android">Android</option>
+                    <option value="iOS/iPadOS">iOS / iPadOS</option>
+                    <option value="macOS">macOS</option>
+                    <option value="Linux">Linux</option>
+                    <option value="OpenWrt">OpenWrt</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="wb-client" style="display:block;font-weight:600;font-size:0.88rem;margin-bottom:6px;">客户端软件</label>
+                  <select id="wb-client" class="wb-input">
+                    {clientOptions.map((c) => (
+                      <option value={c.id}>{c.name}</option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                <a href="/tools/client-check/" class="btn btn-dark btn-sm">完整客户端适配查询 →</a>
+                <a href="/tools/brand-client/" class="btn btn-secondary btn-sm">查 34 家品牌交付方式</a>
+              </div>
+            </div>
+
+            <div class="wb-output">
+              <div style="font-size:0.84rem;color:var(--ink-secondary);margin-bottom:6px;">适配判断结果</div>
+              <div id="wb-client-result" style="font-size:1.15rem;font-weight:700;color:var(--ink);">
+                条件符合（文档级）：Clash Verge Rev 收录有 Windows 平台候选
+              </div>
+              <div id="wb-client-note" style="margin-top:10px;font-size:0.84rem;color:var(--ink-secondary);">
+                支持架构：x64 / arm64。提示：可下载安装 ≠ 可导入所有机场订阅，请同步核查品牌是否提供订阅链接。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: 选套餐前，先弄清这三件事。 -->
+  <section style="padding:16px 0 64px;">
+    <div class="container">
+      <h2 style="font-size:clamp(1.6rem, 3vw, 2.15rem);margin:0 0 24px;">选套餐前，先弄清这三件事。</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:20px;">
+        <a href="/traffic/" class="pillar-trio" style="background:var(--soft-gray);">
+          <span class="badge badge-yellow">流量与倍率</span>
+          <h3>流量扣得快，差在哪？</h3>
+          <p>后台计费流量由实际传输量乘以节点倍率得出，且同时计入上传与下载。弄清 1x / 1.5x / 2x 混合扣量，才不会买错档位。</p>
+          <span class="pillar-trio-cta">阅读完整流量指南 →</span>
+        </a>
+
+        <a href="/plans/payment-cycle/" class="pillar-trio" style="background:var(--soft-peach);">
+          <span class="badge badge-accent">首付与周期</span>
+          <h3>月均8元，今天付多少？</h3>
+          <p>96 元年付折算 8 元/月，但下单当天必须一次付清 96 元。若只用 3 个月且无退款，实际成本反而高于 25 元月付。</p>
+          <span class="pillar-trio-cta">查看付款周期专题 →</span>
+        </a>
+
+        <a href="/research/client-delivery/" class="pillar-trio" style="background:var(--soft-green);">
+          <span class="badge badge-green">交付与兼容</span>
+          <h3>现有客户端能接着用吗？</h3>
+          <p>软件能装在设备上，不等于机场给你订阅链接。34 份品牌档案中有 13 家明确写有“不提供订阅链接”，购前务必核对。</p>
+          <span class="pillar-trio-cta">阅读交付方式研究 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 4: Dark Graphite Research Block — 同样的60GB，能传多少数据？ -->
+  <section class="research-section" style="padding:68px 0;">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:32px;">
+        <div>
+          <span class="badge badge-dark mono" style="margin-bottom:10px;">RESEARCH R02 · CALCULATED 公式演算</span>
+          <h2 style="font-size:clamp(1.65rem, 3.2vw, 2.25rem);margin:0;color:#FCF9F4;">同样的60GB，能传多少数据？</h2>
+        </div>
+        <a href="/tools/mixed-multiplier/?quota=60&w1=50&m1=1&w2=50&m2=2" class="btn btn-primary btn-sm">带入计算器复算 →</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.25fr 0.75fr;gap:28px;align-items:center;" class="research-grid">
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="research-card">
+            <div style="display:flex;justify-content:space-between;margin-bottom:10px;font-size:0.95rem;">
+              <span>情景 A：1 倍节点全部使用（加权倍率 1.0x）</span>
+              <strong class="mono" style="color:var(--primary);">60 GB</strong>
+            </div>
+            <div style="height:16px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden;">
+              <div style="width:100%;height:100%;background:var(--primary);border-radius:999px;"></div>
+            </div>
+          </div>
+
+          <div class="research-card">
+            <div style="display:flex;justify-content:space-between;margin-bottom:10px;font-size:0.95rem;">
+              <span>情景 B：1 倍与 2 倍各占实际传输量的一半（加权 1.5x）</span>
+              <strong class="mono" style="color:var(--primary);">40 GB</strong>
+            </div>
+            <div style="height:16px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden;">
+              <div style="width:66.7%;height:100%;background:var(--primary);border-radius:999px;"></div>
+            </div>
+          </div>
+
+          <div class="research-card">
+            <div style="display:flex;justify-content:space-between;margin-bottom:10px;font-size:0.95rem;">
+              <span>情景 C：2 倍节点全部使用（加权倍率 2.0x）</span>
+              <strong class="mono" style="color:var(--accent);">30 GB</strong>
+            </div>
+            <div style="height:16px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden;">
+              <div style="width:50%;height:100%;background:var(--accent);border-radius:999px;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-card" style="font-size:0.92rem;line-height:1.8;color:#D9D8CF;">
+          <strong style="display:block;color:#FCF9F4;margin-bottom:8px;font-size:1rem;">口径与局限声明</strong>
+          <p style="margin:0 0 12px;">
+            以上三组数字严格属于<strong>数学公式演算（CALCULATED）</strong>，依据 <code style="background:rgba(255,255,255,0.1);padding:2px 6px;border-radius:4px;">可传输量 = 额度 ÷ 加权倍率</code> 计算，不代表对任何机场开展的真实网络测速。
+          </p>
+          <p style="margin:0 0 14px;">
+            若同时使用多个倍率的节点，加权倍率按实际传输量占比加权：<code style="background:rgba(255,255,255,0.1);padding:2px 6px;border-radius:4px;">M = 50%×1 + 50%×2 = 1.5</code>，因此 60 ÷ 1.5 = 40 GB。
+          </p>
+          <a href="/research/traffic-multiplier/" style="color:var(--primary);text-decoration:underline;font-weight:600;">查看 R02 完整倍率情景研究 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 5: R01 Client Delivery Research Spotlight -->
+  <section style="padding:68px 0 36px;">
+    <div class="container">
+      <div class="panel" style="padding:clamp(22px, 3vw, 38px);background:var(--surface);">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:24px;">
+          <div>
+            <span class="badge badge-accent mono" style="margin-bottom:8px;">RESEARCH R01 · 授权资料统计（观察日期 2026-12-28）</span>
+            <h2 style="font-size:clamp(1.55rem, 3vw, 2.1rem);margin:0;">能装客户端，就能导入订阅吗？</h2>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="/research/client-delivery/" class="btn btn-primary btn-sm">阅读 R01 完整研究 →</a>
+            <a href="/tools/brand-client/" class="btn btn-secondary btn-sm">逐品牌查询</a>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:16px;margin-bottom:24px;">
+          <div style="background:var(--soft-gray);padding:18px;border-radius:var(--radius-md);">
+            <div style="font-size:0.82rem;color:var(--ink-secondary);">授权资料品牌分母</div>
+            <div class="mono" style="font-size:2rem;font-weight:800;">{delivery.total} 家</div>
+          </div>
+          <div style="background:var(--soft-peach);padding:18px;border-radius:var(--radius-md);">
+            <div style="font-size:0.82rem;color:#9C350D;">文字明确写有“不提供订阅链接”</div>
+            <div class="mono" style="font-size:2rem;font-weight:800;color:#9C350D;">{delivery.noSubCount} 家（{delivery.ratioPercent}%）</div>
+          </div>
+          <div style="background:var(--soft-green);padding:18px;border-radius:var(--radius-md);">
+            <div style="font-size:0.82rem;color:#214E38;">其余品牌处理原则</div>
+            <div style="font-size:1rem;font-weight:700;margin-top:6px;color:#214E38;">另 {delivery.otherCount} 家不得直接推定为支持订阅</div>
+          </div>
+        </div>
+
+        <div style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:14px;">
+          <strong>本次资料中明确注明不提供订阅链接的 13 家品牌名单：</strong>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+            {delivery.noSubBrands.map((b) => (
+              <a href={`/brands/${b.slug}/`} class="badge badge-gray" style="color:var(--ink);">{b.name}</a>
+            ))}
+          </div>
+        </div>
+        <p style="margin:0;font-size:0.82rem;color:var(--ink-secondary);">
+          统计方法：逐一读取《推广机场品牌清单 V2.2》（证据 ID：EV-BRANDS-V22）中去重后的 34 份品牌客户端描述；本数字仅反映当前静态资料样本文字，不构成实时服务状态核验。重新导入数据后自动复算。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 6: Brand Plan Comparison (Priority 5 Brands, Kexinyun 4 -> 6 toggle) -->
+  <section style="padding:36px 0 64px;">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:20px;">
+        <div>
+          <h2 style="font-size:clamp(1.55rem, 3vw, 2.1rem);margin:0 0 6px;">机场套餐资料比较</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">
+            固定展示顺位（可信云 → 暮光加速 → 微风网络 → 飞猫云 → 大佬云）属于本站展示配置，不代表客观质量排名，不随用户画像变动。
+          </p>
+        </div>
+        <a href="/brands/" class="btn btn-secondary btn-sm">查看全部 34 家品牌档案 →</a>
+      </div>
+
+      <div class="brand-compare-shell">
+        <div class="brand-tabs" role="tablist" aria-label="优先展示品牌切换">
+          {brandPanels.map(({ brand }, idx) => (
+            <button
+              type="button"
+              role="tab"
+              aria-selected={idx === 0 ? 'true' : 'false'}
+              class={`brand-tab-btn ${idx === 0 ? 'active' : ''}`}
+              data-brand-tab={brand.brandId}
+            >
+              <span style="font-weight:700;">{brand.name}</span>
+              <span style="font-size:0.76rem;color:var(--ink-secondary);">
+                {brand.isFirstRecommended ? '首推展示位' : `优先展示 #${brand.priorityRank}`}
+              </span>
+            </button>
+          ))}
+        </div>
+
+        <div class="brand-panels">
+          {brandPanels.map(({ brand, plans, regUrl, coupons: bCoupons }, idx) => {
+            const isKexin = brand.brandId === 'kexinyun';
+            const kexinDefaultIds = new Set(['kexinyun-plan-01', 'kexinyun-plan-02', 'kexinyun-plan-03', 'kexinyun-plan-06']);
+            return (
+              <div class="brand-panel card" data-brand-panel={brand.brandId} hidden={idx !== 0}>
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px;">
+                  <div>
+                    <h3 style="margin:0 0 6px;font-size:1.35rem;">{brand.name} 套餐与事实快照</h3>
+                    <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                      {brand.isFirstRecommended && <span class="badge badge-yellow">本站固定第一推荐位（非客观性能第一）</span>}
+                      <span class="badge badge-gray">资料状态：{brand.verificationStatus}</span>
+                      <span class="badge badge-accent">
+                        {brand.explicitNoSubscriptionLink ? '资料写明：不提供订阅链接' : brand.deliveryStatus === 'THIRD_PARTY_MENTIONED_CONFLICT' ? '客户端交付存在资料冲突' : '交付方式待核实'}
+                      </span>
+                      {bCoupons.map((cp) => (
+                        <button
+                          type="button"
+                          class="copy-coupon-btn mono"
+                          data-copy-code={cp.code}
+                          title={`点击复制优惠码线索：${cp.code}${cp.discountTextRaw ? `（${cp.discountTextRaw}）` : ''}`}
+                        >
+                          <span class="copy-label">券 {cp.code}</span>
+                          <span class="copy-hint">复制</span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                    {regUrl && (
+                      <a href={regUrl} target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm">
+                        前往 {brand.name} 注册 ↗
+                      </a>
+                    )}
+                    <a href={`/brands/${brand.slug}/`} class="btn btn-dark btn-sm">查看完整品牌档案 →</a>
+                  </div>
+                </div>
+
+                {!brand.hasCompletePlanTable ? (
+                  <div style="padding:16px;background:var(--soft-peach);border-radius:14px;font-size:0.92rem;">
+                    <strong>资料完整性提示：</strong>{brand.name} 在当前授权资料中仅有起步参考描述（约月付 ¥19.99 / 150GB），缺少完整分档套餐表，因此不纳入精确最低价横向比较。
+                  </div>
+                ) : (
+                  <>
+                    <div class="table-wrap">
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>套餐名称</th>
+                            <th>实付首付</th>
+                            <th>周期</th>
+                            <th>月均折算</th>
+                            <th>流量额度</th>
+                            <th>状态与说明</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {plans.map((p) => {
+                            const hiddenInitially = isKexin && !kexinDefaultIds.has(p.planId);
+                            return (
+                              <tr class={hiddenInitially ? 'kexin-extra-row' : ''} hidden={hiddenInitially}>
+                                <td><strong>{p.planName}</strong></td>
+                                <td class="mono">{p.firstPayment !== null ? `¥${p.firstPayment}${p.isStartingPrice ? '+' : ''}` : '待复核'}</td>
+                                <td>{p.billingPeriod === 'annual' ? '年付' : p.billingPeriod === 'monthly' ? '月付' : p.billingPeriod === 'quarterly' ? '季付' : '一次性'}</td>
+                                <td class="mono">{p.monthlyEquivalent !== null ? `¥${p.monthlyEquivalent}/月` : '不折算'}</td>
+                                <td class="mono">{p.quota !== null ? `${p.quota}${p.quotaUnit}${p.quotaPeriod === 'per_month' ? '/月' : ' 总量'}` : '待核实'}</td>
+                                <td style="font-size:0.82rem;color:var(--ink-secondary);">{p.notes || p.resetRule || '资料声明（未实时核验）'}</td>
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </div>
+                    {isKexin && (
+                      <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+                        <button type="button" class="btn btn-secondary btn-sm" id="toggle-kexin-all" aria-expanded="false">
+                          展开可信云全部 6 档套餐（含专业版 Pro / 旗舰版 Ultimate）
+                        </button>
+                        <span style="font-size:0.8rem;color:var(--ink-secondary);">
+                          商业披露：{AFFILIATE_DISCLOSURE}
+                        </span>
+                      </div>
+                    )}
+                  </>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      <!-- Full 34 Brands Directory & Registration Links on Homepage -->
+      <div class="panel" style="padding:clamp(20px, 3vw, 30px);margin-top:28px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px;">
+          <div>
+            <h3 style="margin:0 0 6px;font-size:1.3rem;">全部 34 家机场品牌与注册入口</h3>
+            <p style="margin:0;font-size:0.84rem;color:var(--ink-secondary);">
+              {AFFILIATE_DISCLOSURE} 已恢复<strong>光年梯</strong>并纳入比较范围；下方顺序不代表客观性能排名。
+            </p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <input id="home-brand-filter" type="search" placeholder="搜索品牌名，如 光年梯、Firefly..." style="min-width:210px;padding:8px 12px;border:1.5px solid var(--border-medium);border-radius:12px;background:var(--surface);font-size:0.88rem;" />
+            <a href="/brands/" class="btn btn-secondary btn-sm">独立品牌库页 ↗</a>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table>
+            <thead>
+              <tr>
+                <th>品牌名称</th>
+                <th>个人档数量</th>
+                <th>参考起步</th>
+                <th>优惠码（点击复制）</th>
+                <th>交付方式（资料）</th>
+                <th>档案</th>
+                <th>注册入口（推广链接）</th>
+              </tr>
+            </thead>
+            <tbody id="home-all-brands-tbody">
+              {allBrandsSummary.map(({ brand, planCount, minMonthlyText, regUrl, coupons: bCoupons }) => (
+                <tr data-brand-row={`${brand.name} ${brand.aliases.join(' ')} ${brand.brandId}`.toLowerCase()}>
+                  <td>
+                    <a href={`/brands/${brand.slug}/`} style="font-weight:700;text-decoration:underline;">{brand.name}</a>
+                    {brand.isFirstRecommended && <span class="badge badge-yellow" style="margin-left:6px;">首推位</span>}
+                    {!brand.isFirstRecommended && brand.priorityRank && <span class="badge badge-gray" style="margin-left:6px;">优先 #{brand.priorityRank}</span>}
+                  </td>
+                  <td class="mono">{planCount} 档</td>
+                  <td class="mono">{minMonthlyText}</td>
+                  <td>
+                    {bCoupons.length > 0 ? (
+                      <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                        {bCoupons.map((cp) => (
+                          <button
+                            type="button"
+                            class="copy-coupon-btn mono"
+                            data-copy-code={cp.code}
+                            title={`点击复制优惠码线索：${cp.code}${cp.discountTextRaw ? `（${cp.discountTextRaw}）` : ''}${cp.sharedCodeWarning ? `；${cp.sharedCodeWarning}` : ''}`}
+                          >
+                            <span class="copy-label">{cp.code}</span>
+                            <span class="copy-hint">复制</span>
+                          </button>
+                        ))}
+                      </div>
+                    ) : (
+                      <span style="font-size:0.82rem;color:var(--ink-secondary);">—</span>
+                    )}
+                  </td>
+                  <td style="font-size:0.82rem;">
+                    {brand.explicitNoSubscriptionLink
+                      ? '明确不提供订阅链接'
+                      : brand.deliveryStatus === 'THIRD_PARTY_MENTIONED_CONFLICT'
+                        ? '自研/第三方存在冲突'
+                        : '资料未明确'}
+                  </td>
+                  <td><a href={`/brands/${brand.slug}/`} style="font-size:0.84rem;font-weight:600;color:#B43D0E;text-decoration:underline;">详情</a></td>
+                  <td>
+                    {regUrl ? (
+                      <a href={regUrl} target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm" style="white-space:nowrap;">
+                        注册 ↗
+                      </a>
+                    ) : (
+                      <span style="font-size:0.8rem;color:var(--ink-secondary);">未开放</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 7: 6 Platforms Clients -->
+  <section style="padding:20px 0 64px;">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:24px;">
+        <div>
+          <h2 style="font-size:clamp(1.55rem, 3vw, 2.1rem);margin:0 0 6px;">六大平台与 28 款客户端专题</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">先核对系统与 CPU 架构，再确认官方项目发布来源，拒绝未知第三方打包安装程序。</p>
+        </div>
+        <a href="/clients/" class="btn btn-secondary btn-sm">查看全部 28 款客户端 →</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:16px;">
+        {platforms.map((pl) => (
+          <a href={pl.href} class="card" style="display:flex;flex-direction:column;gap:8px;transition:transform 0.15s;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <strong style="font-size:1.12rem;">{pl.name}</strong>
+              <span class="badge badge-yellow mono">{pl.count} 款候选</span>
+            </div>
+            <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">{pl.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 8: Magazine-style Flagship Guides -->
+  <section style="padding:12px 0 64px;">
+    <div class="container">
+      <h2 style="font-size:clamp(1.55rem, 3vw, 2.1rem);margin:0 0 24px;">原创旗舰知识与专题阅读</h2>
+      <div class="magazine-grid">
+        <a href="/traffic/" class="card" style="background:var(--primary-light);border-color:rgba(255,209,52,0.7);display:flex;flex-direction:column;justify-content:space-between;gap:16px;">
+          <div>
+            <span class="badge badge-dark">S++ 核心旗舰</span>
+            <h3 style="font-size:1.6rem;margin:14px 0 10px;line-height:1.3;">机场流量怎么算？从 GB/GiB、节点倍率到异常扣量复算全指南</h3>
+            <p style="margin:0;font-size:0.96rem;color:var(--ink-secondary);line-height:1.8;">
+              全面拆解实际传输量、后台计费量、上下行双向统计、0.5x–2x 混合倍率加权公式、自然月与滚动 30 天刷新差异，以及用户自行核对异常扣量的完整方法。
+            </p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.84rem;font-weight:700;">
+            <span>更新：2026-12-28</span>
+            <span>进入万字专题 →</span>
+          </div>
+        </a>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <a href="/recommend/" class="card" style="padding:20px;">
+            <span class="badge badge-yellow">S++ 消费决策</span>
+            <h3 style="margin:8px 0 6px;font-size:1.12rem;">多设备梯子怎么选？按预算、系统与交付方式的透明决策框架</h3>
+            <p style="margin:0;font-size:0.86rem;color:var(--ink-secondary);">明确区分展示顺位与客观比较，覆盖学生预算、AI 办公与跨平台设备组合。</p>
+          </a>
+          <a href="/clash/" class="card" style="padding:20px;">
+            <span class="badge badge-green">S++ 技术内核</span>
+            <h3 style="margin:8px 0 6px;font-size:1.12rem;">Clash 与 Mihomo 完整知识体系：从历史演变到系统代理与 TUN</h3>
+            <p style="margin:0;font-size:0.86rem;color:var(--ink-secondary);">厘清客户端、内核、协议与配置格式边界，提供合规软件维护与排障指引。</p>
+          </a>
+          <a href="/clients/clash-verge-rev/" class="card" style="padding:20px;">
+            <span class="badge badge-gray">S+ 软件实体</span>
+            <h3 style="margin:8px 0 6px;font-size:1.12rem;">Clash Verge Rev 下载核对与多平台使用指南</h3>
+            <p style="margin:0;font-size:0.86rem;color:var(--ink-secondary);">核对官方 GitHub Releases 发行包、x64/ARM64 架构与常见卸载恢复事项。</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 9: Troubleshooting -->
+  <section style="padding:12px 0 24px;">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:24px;">
+        <div>
+          <h2 style="font-size:clamp(1.55rem, 3vw, 2.1rem);margin:0 0 6px;">常见故障排查入口</h2>
+          <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">按现象分层定位，无需关闭系统安全防护，也无需提交订阅链接或账号密码。</p>
+        </div>
+        <a href="/fix/" class="btn btn-primary btn-sm">进入完整故障排查中心 →</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(290px, 1fr));gap:16px;">
+        {faultCards.map((f) => (
+          <a href={f.href} class="card" style="padding:20px;">
+            <strong style="display:block;font-size:1.02rem;margin-bottom:6px;">{f.title} →</strong>
+            <p style="margin:0;font-size:0.86rem;color:var(--ink-secondary);">{f.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 48% 52%;
+    gap: 28px;
+    align-items: center;
+  }
+  .hero-h1 {
+    font-size: clamp(2.45rem, 4.8vw, 4.1rem);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    margin: 0;
+  }
+  .wb-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 28px;
+    align-items: stretch;
+  }
+  .wb-input {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1.5px solid var(--border-medium);
+    border-radius: 12px;
+    background: var(--surface);
+    font-size: 1rem;
+  }
+  .wb-output {
+    background: var(--soft-gray);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .pillar-trio {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 26px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-subtle);
+    transition: transform 0.16s ease;
+  }
+  .pillar-trio:hover {
+    transform: translateY(-2px);
+  }
+  .pillar-trio h3 {
+    margin: 4px 0 0;
+    font-size: 1.25rem;
+  }
+  .pillar-trio p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--ink-secondary);
+    line-height: 1.75;
+    flex: 1;
+  }
+  .pillar-trio-cta {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .brand-compare-shell {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+  .brand-tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .brand-tab-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1.5px solid var(--border-subtle);
+    cursor: pointer;
+    text-align: left;
+  }
+  .brand-tab-btn.active {
+    background: var(--primary-light);
+    border-color: var(--primary);
+  }
+  .magazine-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 20px;
+  }
+  .brand-panels,
+  .brand-panel {
+    min-width: 0;
+    max-width: 100%;
+  }
+  @media (max-width: 960px) {
+    .hero-grid, .wb-grid, .research-grid, .brand-compare-shell, .magazine-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .brand-tabs {
+      flex-direction: row;
+      flex-wrap: wrap;
+      max-width: 100%;
+    }
+    .brand-tab-btn {
+      width: auto;
+      min-width: 118px;
+    }
+  }
+</style>
+
+<script is:inline define:vars={{ clientOptions }}>
+  (function () {
+    // Workbench Tabs
+    const tabs = document.querySelectorAll('.wb-tab');
+    const panels = document.querySelectorAll('.wb-panel');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-wb-tab');
+        tabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.classList.toggle('btn-primary', active);
+          t.classList.toggle('btn-secondary', !active);
+        });
+        panels.forEach((p) => {
+          p.hidden = p.getAttribute('data-wb-panel') !== target;
+        });
+      });
+    });
+
+    // Tab 1: Multiplier Calculation
+    const gbEl = document.getElementById('wb-gb');
+    const multEl = document.getElementById('wb-mult');
+    const billedChk = document.getElementById('wb-already-billed');
+    const resEl = document.getElementById('wb-mult-result');
+    const formulaEl = document.getElementById('wb-mult-formula');
+    const msgEl = document.getElementById('wb-mult-msg');
+
+    function updateMult() {
+      const gb = Number(gbEl.value);
+      const mult = Number(multEl.value);
+      const already = billedChk.checked;
+      multEl.disabled = already;
+      msgEl.textContent = '';
+
+      if (gbEl.value === '' || !Number.isFinite(gb) || gb < 0 || gb > 1000000) {
+        resEl.textContent = '输入无效';
+        formulaEl.textContent = '请输入 0–1,000,000 之间的有效流量数值（GB）。';
+        return;
+      }
+      if (already) {
+        const v = Math.round(gb * 100) / 100;
+        resEl.textContent = `${v} GB`;
+        formulaEl.textContent = `已计费流量 ${v} GB 直接返回 ${v} GB（已禁用倍率重复乘法）`;
+        msgEl.textContent = '提示：输入已为后台计费量，不再乘以节点倍率。';
+        return;
+      }
+      if (multEl.value === '' || !Number.isFinite(mult) || mult < 0 || mult > 100) {
+        resEl.textContent = '倍率无效';
+        formulaEl.textContent = '节点倍率须为 0–100 的非负数字。';
+        return;
+      }
+      const billed = Math.round(gb * mult * 100) / 100;
+      resEl.textContent = `${billed} GB`;
+      formulaEl.textContent = `计费流量 = ${gb} GB × ${mult} = ${billed} GB`;
+      if (mult === 0) {
+        msgEl.textContent = '提示：0 倍率仅在服务商明确标注免计费规则时适用，不构成无限流量承诺。';
+      }
+    }
+
+    ['input', 'change'].forEach((ev) => {
+      gbEl.addEventListener(ev, updateMult);
+      multEl.addEventListener(ev, updateMult);
+      billedChk.addEventListener(ev, updateMult);
+    });
+    document.getElementById('wb-gb-dec').addEventListener('click', () => {
+      gbEl.value = String(Math.max(0, Number(gbEl.value || 0) - 10));
+      updateMult();
+    });
+    document.getElementById('wb-gb-inc').addEventListener('click', () => {
+      gbEl.value = String(Number(gbEl.value || 0) + 10);
+      updateMult();
+    });
+    document.getElementById('wb-mult-dec').addEventListener('click', () => {
+      if (billedChk.checked) return;
+      multEl.value = String(Math.max(0, Math.round((Number(multEl.value || 0) - 0.5) * 10) / 10));
+      updateMult();
+    });
+    document.getElementById('wb-mult-inc').addEventListener('click', () => {
+      if (billedChk.checked) return;
+      multEl.value = String(Math.round((Number(multEl.value || 0) + 0.5) * 10) / 10);
+      updateMult();
+    });
+    document.getElementById('wb-mult-reset').addEventListener('click', () => {
+      gbEl.value = '80';
+      multEl.value = '1.5';
+      billedChk.checked = false;
+      updateMult();
+    });
+
+    // Tab 2: Cost Calculation
+    const payEl = document.getElementById('wb-pay');
+    const monthsEl = document.getElementById('wb-months');
+    const useEl = document.getElementById('wb-use-months');
+    const costRes = document.getElementById('wb-cost-result');
+    const costDet = document.getElementById('wb-cost-detail');
+    function updateCost() {
+      const pay = Number(payEl.value);
+      const m = Number(monthsEl.value);
+      const use = Number(useEl.value);
+      if (!Number.isFinite(pay) || pay < 0 || !Number.isFinite(use) || use <= 0) {
+        costRes.textContent = '请输入有效金额与使用月数';
+        return;
+      }
+      const eq = Math.round((pay / m) * 100) / 100;
+      const cycles = Math.ceil(use / m);
+      const total = Math.round(cycles * pay * 100) / 100;
+      const eff = Math.round((total / use) * 100) / 100;
+      costRes.textContent = `今天实付 ¥${pay} · 折合 ¥${eq}/月`;
+      costDet.textContent = `计划使用 ${use} 个月需购 ${cycles} 个周期，累计实付 ¥${total}（按实际使用时长摊销约 ¥${eff}/月，假设无退款）。`;
+    }
+    ['input', 'change'].forEach((ev) => {
+      payEl.addEventListener(ev, updateCost);
+      monthsEl.addEventListener(ev, updateCost);
+      useEl.addEventListener(ev, updateCost);
+    });
+
+    // Tab 3: Client Compatibility
+    const osEl = document.getElementById('wb-os');
+    const clEl = document.getElementById('wb-client');
+    const clRes = document.getElementById('wb-client-result');
+    const clNote = document.getElementById('wb-client-note');
+    function updateClient() {
+      const os = osEl.value;
+      const cid = clEl.value;
+      const c = clientOptions.find((x) => x.id === cid);
+      if (!c) return;
+      const ok = c.platforms.includes(os);
+      clRes.textContent = ok
+        ? `条件符合（文档级）：${c.name} 收录有 ${os} 平台候选`
+        : `明确不支持：${c.name} 档案中未列出 ${os} 平台支持`;
+      clNote.textContent = ok
+        ? `常见发行架构：${c.archs.join(' / ')}。提示：软件可安装 ≠ 机场支持导入订阅，请核查服务商交付方式。`
+        : `该软件收录平台为：${c.platforms.join(' / ')}，请在对应平台选择其他候选软件。`;
+    }
+    osEl.addEventListener('change', updateClient);
+    clEl.addEventListener('change', updateClient);
+
+    // Screen 6 Brand Switcher & Kexinyun 4->6 toggle
+    const bTabs = document.querySelectorAll('[data-brand-tab]');
+    const bPanels = document.querySelectorAll('[data-brand-panel]');
+    bTabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-brand-tab');
+        bTabs.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        bPanels.forEach((p) => {
+          p.hidden = p.getAttribute('data-brand-panel') !== id;
+        });
+      });
+    });
+
+    const toggleKexin = document.getElementById('toggle-kexin-all');
+    if (toggleKexin) {
+      let expanded = false;
+      toggleKexin.addEventListener('click', () => {
+        expanded = !expanded;
+        document.querySelectorAll('.kexin-extra-row').forEach((r) => {
+          r.hidden = !expanded;
+        });
+        toggleKexin.setAttribute('aria-expanded', String(expanded));
+        toggleKexin.textContent = expanded
+          ? '收起至默认 4 档套餐'
+          : '展开可信云全部 6 档套餐（含专业版 Pro / 旗舰版 Ultimate）';
+      });
+    }
+
+    // Filter full 34 brands table on homepage
+    const homeBrandFilter = document.getElementById('home-brand-filter');
+    if (homeBrandFilter) {
+      const bRows = Array.from(document.querySelectorAll('#home-all-brands-tbody tr'));
+      homeBrandFilter.addEventListener('input', () => {
+        const q = homeBrandFilter.value.trim().toLowerCase();
+        bRows.forEach((tr) => {
+          tr.hidden = Boolean(q && !tr.dataset.brandRow.includes(q));
+        });
+      });
+    }
+  })();
+</script>

@@ -1,0 +1,39 @@
+{
+  "researchId": "R03",
+  "title": "机场首付、月均与使用期限成本研究",
+  "version": "1.0.0",
+  "dataType": "CALCULATED",
+  "series": [
+    {
+      "plannedUsageMonths": 1,
+      "annual96Outlay": 96,
+      "monthly25Outlay": 25
+    },
+    {
+      "plannedUsageMonths": 2,
+      "annual96Outlay": 96,
+      "monthly25Outlay": 50
+    },
+    {
+      "plannedUsageMonths": 3,
+      "annual96Outlay": 96,
+      "monthly25Outlay": 75
+    },
+    {
+      "plannedUsageMonths": 4,
+      "annual96Outlay": 96,
+      "monthly25Outlay": 100
+    },
+    {
+      "plannedUsageMonths": 6,
+      "annual96Outlay": 96,
+      "monthly25Outlay": 150
+    },
+    {
+      "plannedUsageMonths": 12,
+      "annual96Outlay": 96,
+      "monthly25Outlay": 300
+    }
+  ],
+  "status": "COMPLETED_CALCULATED"
+}

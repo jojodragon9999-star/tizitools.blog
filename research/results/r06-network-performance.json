@@ -1,0 +1,13 @@
+{
+  "researchId": "R06",
+  "title": "真实网络性能长期观察方案（28/90/365天规划）",
+  "version": "1.0.0",
+  "status": "NOT_RUN",
+  "reason": "未获得自有或明确授权的真实测试订阅与观测环境；仅完成方法论、字段设计与复算口径，绝不伪造实测结论。",
+  "metricsDefinition": {
+    "successRate": "successCount / executedCount",
+    "planCompletionRate": "executedCount / plannedCount",
+    "jitter": "meanAbsDiff(adjacentValidLatencyMs)",
+    "timeoutPolicy": "timeout and unexecuted tracked separately, never cast to 0ms"
+  }
+}

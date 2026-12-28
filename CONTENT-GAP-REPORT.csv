@@ -1,0 +1,5 @@
+gapId,topic,recommendedURL,priority,reason
+GAP-01,Windows ARM64 专属客户端实测兼容,/clients/windows/arm64/,P2,待实机核验后升级为独立深度专题
+GAP-02,macOS Apple Silicon 原生客户端实测,/clients/macos/apple-silicon/,P2,待实机核验后升级为独立深度专题
+GAP-03,R06 28天真实网络延迟与晚高峰观测,/research/network-performance/,P1,需自有或获授权实测环境，当前 BLOCKED/NOT_RUN
+GAP-04,AI 短剧素材上传与云协作大文件传输网络需求,/ai/network-requirements/,P2,结合大流量套餐与上传计费规则在下一轮扩展

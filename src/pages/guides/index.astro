@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const guides = [
+  { grade: 'S++', title: '梯子推荐与多设备选型指南', href: '/recommend/', desc: '按预算、系统、客户端交付与风险承受能力建立透明决策框架。' },
+  { grade: 'S+', title: '机场推荐与挑选框架', href: '/airports/', desc: '从交付方式、计费周期、倍率与限制条件系统评估机场服务。' },
+  { grade: 'S++', title: '机场流量与节点倍率完整指南', href: '/traffic/', desc: '实际传输、计费倍率、混合加权、重置周期与异常扣量复算。' },
+  { grade: 'S++', title: '机场套餐选择与价格拆解', href: '/plans/', desc: '首付实付 vs 月均折算、一次性流量与长期预付风险。' },
+  { grade: 'S+', title: '月付 vs 年付 vs 一次性对比', href: '/plans/payment-cycle/', desc: '现金流盈亏平衡点与不同使用期限下的真实支出。' },
+  { grade: 'S++', title: '全平台机场客户端兼容大全', href: '/clients/', desc: '6 大系统、28 款客户端、内核协议与交付方式彻底拆解。' },
+  { grade: 'S++', title: 'Clash 与 Mihomo 知识体系', href: '/clash/', desc: '历史演进、内核差异、系统代理与 TUN 原理及合规维护。' },
+  { grade: 'S++', title: '机场故障排查与分层诊断树', href: '/fix/', desc: '按软件、设备、本地网络、订阅与账号分层定位真实故障。' },
+];
+---
+<BaseLayout
+  title="使用指南 - 梯子与机场知识、套餐、客户端与排障专题 | 梯子工具"
+  description="梯子工具原创中文知识库：涵盖梯子推荐、机场流量倍率、套餐付款周期、全平台客户端兼容、Clash/Mihomo 内核与故障排查。"
+  canonicalPath="/guides/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '使用指南', url: '/guides/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;" data-pagefind-body>
+    <span class="badge badge-yellow">使用指南中心</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.5rem);margin:12px 0;">梯子工具原创使用指南与旗舰专题</h1>
+    <p style="color:var(--ink-secondary);max-width:760px;margin:0 0 28px;">
+      每篇核心专题均采用 Answer-First 结构、公开事实来源与局限边界，并直接衔接本站 12 项本地计算与诊断工具。
+    </p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:18px;">
+      {guides.map((g) => (
+        <a href={g.href} class="card" style="display:flex;flex-direction:column;gap:8px;">
+          <span class="badge badge-yellow" style="align-self:flex-start;">{g.grade} 旗舰专题</span>
+          <h2 style="margin:4px 0 0;font-size:1.15rem;">{g.title} →</h2>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);line-height:1.7;">{g.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

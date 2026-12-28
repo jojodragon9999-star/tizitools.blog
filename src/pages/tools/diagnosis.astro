@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="网络故障诊断助手 - 本地规则树分步排障 | 梯子工具"
+  description="通过系统、现象与是否多设备复现条件，生成分步骤机场与客户端故障排查路径；不收集订阅链接、账号或密码，不对外网扫描。"
+  canonicalPath="/tools/diagnosis/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '网络故障诊断助手', url: '/tools/diagnosis/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 09 · 本地规则决策树</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">网络故障诊断助手</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      完全在本地运行，无需提交订阅链接、账号或密码，也不建议关闭系统防火墙与安全防护。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:14px;margin-bottom:18px;">
+        <div>
+          <label>故障现象</label>
+          <select id="d-sym" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="subscription_import_failed">订阅导入或更新失败</option>
+            <option value="connection_timeout">节点连接超时 / 间歇断流</option>
+            <option value="abnormal_data_usage">流量异常消耗 / 扣得特别快</option>
+            <option value="valid_plan_no_data">套餐仍有效却流量用完 / 重置日混淆</option>
+            <option value="client_incompatible">客户端无法安装或启动闪退</option>
+          </select>
+        </div>
+        <div>
+          <label>是否多台设备同时复现？</label>
+          <select id="d-multi" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="no">仅当前一台设备异常</option>
+            <option value="yes">多台设备同时复现</option>
+            <option value="unknown">尚未交叉测试</option>
+          </select>
+        </div>
+        <div>
+          <label>设备系统</label>
+          <select id="d-os" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;">
+            <option value="Windows">Windows</option>
+            <option value="Android">Android</option>
+            <option value="iOS/iPadOS">iOS / iPadOS</option>
+            <option value="macOS">macOS</option>
+            <option value="Linux">Linux</option>
+            <option value="OpenWrt">OpenWrt</option>
+          </select>
+        </div>
+      </div>
+      <div id="d-out" style="background:var(--soft-gray);padding:20px;border-radius:16px;"></div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const TREES = {
+        subscription_import_failed: {
+          title: '订阅导入与交付方式排查路径',
+          steps: [
+            '1. 核对品牌交付方式：确认该机场是否属于“仅专属客户端、不提供订阅链接”的品牌（参考 R01 调查的 13 家名单）。',
+            '2. 核对订阅格式与内核：确认订阅格式（Clash YAML / sing-box JSON / Base64）与客户端当前内核匹配。',
+            '3. 排除本地网络拦截：核对系统时间误差在 30 秒内，先关闭旧代理软件避免本地回环，再重试拉取。',
+          ],
+          recovery: '若排查后无法联网，请检查系统网络设置中的代理开关并关闭残留代理。',
+          contact: '若多设备在不同网络下均返回 403/404，携带错误状态码联系对应服务商工单。',
+        },
+        connection_timeout: {
+          title: '节点连接超时与断流排查路径',
+          steps: [
+            '1. 多设备/多网络交叉测试：在同一 Wi-Fi 换手机或切 4G/5G 热点，区分单机问题与宽带/节点问题。',
+            '2. 排查多客户端与 TUN 冲突：确认未同时运行多个代理软件，先关闭 TUN 模式仅测系统代理。',
+            '3. 核对本地 DNS 与系统时间：TLS 握手对系统时间敏感，且自定义 DNS 回环会导致 IP 通但域名超时。',
+          ],
+          recovery: '切勿为排障关闭操作系统核心安全防护；可临时关闭代理验证本地直连是否正常。',
+          contact: '多网络下全部节点同时大面积超时且订阅正常时，查阅服务商公告或提交工单。',
+        },
+        abnormal_data_usage: {
+          title: '流量异常消耗与倍率排查路径',
+          steps: [
+            '1. 核对节点倍率：检查近期是否误选 1.5x / 2x / 5x 节点下载大文件或观看 4K 视频。',
+            '2. 核对代理模式：全局模式会让系统更新、云盘同步、网盘备份全部走代理并双向计费。',
+            '3. 排查订阅泄露：若闲置时段后台流量仍暴增，立即在服务商后台重置订阅 Token。',
+          ],
+          recovery: '切换至规则分流模式（Rule），并用本站《混合倍率计算器》复算实际扣量。',
+          contact: '全设备关机后后台仍持续计费时，保留时段记录联系服务商核查。',
+        },
+        valid_plan_no_data: {
+          title: '套餐有效但流量用尽 / 重置日核对路径',
+          steps: [
+            '1. 区分“套餐到期日”与“流量刷新日”：年付套餐通常每 30 天或固定日刷新当月额度。',
+            '2. 核对是否为一次性不限时包：一次性包总流量用完即止，不会按月刷新。',
+            '3. 使用本站《流量重置日计算器》确认是否存在“到期日早于下次刷新日”。',
+          ],
+          recovery: '无需重装客户端，等待周期刷新或核对后台剩余额度即可。',
+          contact: '已过明确刷新时间 24 小时仍未重置时联系服务商处理。',
+        },
+        client_incompatible: {
+          title: '系统版本与 CPU 架构兼容排查路径',
+          steps: [
+            '1. 核对 CPU 架构：区分 Windows x64 与 ARM64、macOS Intel 与 Apple Silicon、Android arm64-v8a 与 v7a。',
+            '2. 核对最低系统与运行时：例如 Windows 下 v2rayN 可能需要 .NET Desktop Runtime，OpenWrt 需核对 firewall4。',
+            '3. 仅从官方 GitHub Releases 或官方应用商店下载安装包。',
+          ],
+          recovery: '卸载旧版前先关闭系统代理与 TUN 虚拟网卡，避免残留配置导致断网。',
+          contact: '若为品牌专属客户端在合规系统上崩溃，直接向对应品牌提交系统版本日志。',
+        },
+      };
+      function run() {
+        const sym = document.getElementById('d-sym').value;
+        const multi = document.getElementById('d-multi').value;
+        const os = document.getElementById('d-os').value;
+        const t = TREES[sym];
+        const hint = multi === 'yes' ? '（多设备复现：优先排查服务商交付、订阅状态、账号额度或本地路由器/宽带层）' : `（单设备现象：优先排查 ${os} 本机客户端配置、架构与代理设置）`;
+        document.getElementById('d-out').innerHTML = `
+          <h2 style="margin:0 0 8px;font-size:1.15rem;">${t.title}</h2>
+          <p style="margin:0 0 12px;font-size:0.88rem;color:#9C350D;font-weight:600;">${hint}</p>
+          <ul style="margin:0 0 12px;padding-left:1.2em;line-height:1.85;font-size:0.93rem;">${t.steps.map((s) => `<li>${s}</li>`).join('')}</ul>
+          <p style="margin:0 0 6px;font-size:0.88rem;"><strong>安全恢复：</strong>${t.recovery}</p>
+          <p style="margin:0;font-size:0.88rem;"><strong>何时联系服务商：</strong>${t.contact}</p>
+        `;
+      }
+      ['d-sym', 'd-multi', 'd-os'].forEach((id) => document.getElementById(id).addEventListener('change', run));
+      run();
+    })();
+  </script>
+</BaseLayout>

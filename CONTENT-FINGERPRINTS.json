@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-28T08:44:28.668Z",
+  "files": [
+    {
+      "file": "airports.md",
+      "sha256": "bfbefd99c03d07a796be538ef11de641c016a82d1720277b2c1ed3eaec6932d7",
+      "paragraphs": 24
+    },
+    {
+      "file": "brands-kexinyun.md",
+      "sha256": "ac2b768170656218f18aeae3818b302b77855b39a6daf7b9ad384eb3d0d2252d",
+      "paragraphs": 8
+    },
+    {
+      "file": "clash.md",
+      "sha256": "317b662b93458c6684fd6c3def51c1e235de612858d198052dd27dd720682f87",
+      "paragraphs": 17
+    },
+    {
+      "file": "clients-clash-verge-rev.md",
+      "sha256": "434f6b02ad8037d72909e72f99f9db5262edf8a517691fc83405044a723c0329",
+      "paragraphs": 12
+    },
+    {
+      "file": "clients-shadowrocket.md",
+      "sha256": "c859179f639f27583b2235fe5e289497df2f1dcf8de220427b0928e587f20505",
+      "paragraphs": 11
+    },
+    {
+      "file": "clients.md",
+      "sha256": "428c892570ae4a48b510218735bf7f072ecdc811d17fb3ca8069a3ec00633481",
+      "paragraphs": 43
+    },
+    {
+      "file": "fix.md",
+      "sha256": "c85029117cb32b291e45e85d9c82be4afb717a44c04b8032c13ae35145e3f5cb",
+      "paragraphs": 9
+    },
+    {
+      "file": "plans-payment-cycle.md",
+      "sha256": "9bce000cf710774d870234941f36c557ce526451b259645a67cbd15c2aac45c6",
+      "paragraphs": 15
+    },
+    {
+      "file": "plans.md",
+      "sha256": "388545bc68085748f2ff1323424549871b61fdb83d3f2e81470ac7ccdaa813dd",
+      "paragraphs": 22
+    },
+    {
+      "file": "recommend.md",
+      "sha256": "829c78eb6433022a3b0b4cf3ecfe5aa577aab96749ff8052ec8559ec9061aa57",
+      "paragraphs": 18
+    },
+    {
+      "file": "research-client-delivery.md",
+      "sha256": "c62e4bda65f4b83a2f4439353a0d934c539b7ab904c60ec95b42112106c2990e",
+      "paragraphs": 14
+    },
+    {
+      "file": "traffic.md",
+      "sha256": "ddb377e84cea01b7b1c76a228735681e77b2d5d8966bad9bce2f85adbe482552",
+      "paragraphs": 49
+    }
+  ],
+  "internalDuplicateParagraphCount": 0
+}

@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="混合倍率计算器 - 多节点倍率加权流量核算 | 梯子工具"
+  description="当日常同时使用 1x、1.5x 与 2x 节点时，按实际流量或占比核算加权倍率与 60GB/150GB 额度下的真实可传输总量。"
+  canonicalPath="/tools/mixed-multiplier/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '混合倍率计算器', url: '/tools/mixed-multiplier/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 03 · 混合倍率演算</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">混合倍率计算器</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      支持按“各组实际传输量（GB）”或“各组占比（合计必须 100%）”两种口径计算加权倍率 <code class="mono">M = B / T</code> 与给定额度下的真实可传输量。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <h2 style="margin:0 0 14px;font-size:1.15rem;">模式 A：按各倍率实际传输量（GB）核算</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));gap:12px;margin-bottom:14px;">
+        <div><label>组 1 实际流量 (GB)</label><input id="m-t1" type="number" min="0" value="30" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 1 倍率</label><input id="m-x1" type="number" min="0" step="0.1" value="1" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 2 实际流量 (GB)</label><input id="m-t2" type="number" min="0" value="10" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 2 倍率</label><input id="m-x2" type="number" min="0" step="0.1" value="2" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+      </div>
+      <div id="m-out-a" style="background:var(--soft-gray);padding:16px;border-radius:14px;" class="mono">
+        实际总量 T = 40 GB · 计费总量 B = 50 GB · 加权倍率 M = 1.25
+      </div>
+    </div>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <h2 style="margin:0 0 14px;font-size:1.15rem;">模式 B：按实际传输量占比（合计 100%）反推额度可传量</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(160px, 1fr));gap:12px;margin-bottom:14px;">
+        <div><label>套餐额度 (GB)</label><input id="mw-q" type="number" min="0" value="60" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 1 占比 (%)</label><input id="mw-w1" type="number" min="0" max="100" value="50" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 1 倍率</label><input id="mw-x1" type="number" min="0" step="0.1" value="1" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 2 占比 (%)</label><input id="mw-w2" type="number" min="0" max="100" value="50" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+        <div><label>组 2 倍率</label><input id="mw-x2" type="number" min="0" step="0.1" value="2" class="mono" style="width:100%;padding:9px;border:1.5px solid var(--border-medium);border-radius:10px;"/></div>
+      </div>
+      <div id="m-out-b" style="background:var(--soft-gray);padding:16px;border-radius:14px;" class="mono">
+        加权倍率 M = 1.5 · 60 GB 额度可实际传输 40 GB
+      </div>
+    </div>
+
+    <div class="card">
+      <p style="margin:0;font-size:0.92rem;">
+        复算验证：当 60GB 额度一半实际传输走 1x、另一半走 2x 时，加权倍率 <code class="mono">M = 0.5×1 + 0.5×2 = 1.5</code>，可传输 <code class="mono">60 ÷ 1.5 = 40 GB</code>。详见 <a href="/research/traffic-multiplier/" style="text-decoration:underline;color:#B43D0E;">R02 流量倍率情景研究</a>。
+      </p>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const p = new URLSearchParams(window.location.search);
+      if (p.get('quota')) document.getElementById('mw-q').value = p.get('quota');
+      if (p.get('w1')) document.getElementById('mw-w1').value = p.get('w1');
+      if (p.get('m1')) document.getElementById('mw-x1').value = p.get('m1');
+      if (p.get('w2')) document.getElementById('mw-w2').value = p.get('w2');
+      if (p.get('m2')) document.getElementById('mw-x2').value = p.get('m2');
+
+      function calcA() {
+        const t1 = Number(document.getElementById('m-t1').value);
+        const x1 = Number(document.getElementById('m-x1').value);
+        const t2 = Number(document.getElementById('m-t2').value);
+        const x2 = Number(document.getElementById('m-x2').value);
+        const out = document.getElementById('m-out-a');
+        if ([t1, x1, t2, x2].some((v) => !Number.isFinite(v) || v < 0)) {
+          out.textContent = '输入无效：流量与倍率均不能为负数。'; return;
+        }
+        const T = Math.round((t1 + t2) * 100) / 100;
+        const B = Math.round((t1 * x1 + t2 * x2) * 100) / 100;
+        if (T === 0) {
+          out.textContent = '实际总量 T = 0 GB，加权倍率为空（避免除零）。'; return;
+        }
+        const M = Math.round((B / T) * 10000) / 10000;
+        out.textContent = `实际总量 T = ${T} GB · 计费总量 B = ${B} GB · 加权倍率 M = ${M}`;
+      }
+      function calcB() {
+        const q = Number(document.getElementById('mw-q').value);
+        const w1 = Number(document.getElementById('mw-w1').value);
+        const x1 = Number(document.getElementById('mw-x1').value);
+        const w2 = Number(document.getElementById('mw-w2').value);
+        const x2 = Number(document.getElementById('mw-x2').value);
+        const out = document.getElementById('m-out-b');
+        if ([q, w1, x1, w2, x2].some((v) => !Number.isFinite(v) || v < 0)) {
+          out.textContent = '输入无效。'; return;
+        }
+        if (Math.abs(w1 + w2 - 100) > 0.01) {
+          out.textContent = `占比之和为 ${Math.round((w1 + w2) * 100) / 100}%，必须合计 100%。`; return;
+        }
+        const M = Math.round(((w1 / 100) * x1 + (w2 / 100) * x2) * 10000) / 10000;
+        const trans = M > 0 ? Math.round((q / M) * 100) / 100 : null;
+        out.textContent = trans !== null
+          ? `加权倍率 M = ${M} · ${q} GB 额度可实际传输 ${trans} GB`
+          : `加权倍率 M = 0（不执行普通除法）`;
+      }
+      ['m-t1', 'm-x1', 'm-t2', 'm-x2'].forEach((id) => document.getElementById(id).addEventListener('input', calcA));
+      ['mw-q', 'mw-w1', 'mw-x1', 'mw-w2', 'mw-x2'].forEach((id) => document.getElementById(id).addEventListener('input', calcB));
+      calcA(); calcB();
+    })();
+  </script>
+</BaseLayout>

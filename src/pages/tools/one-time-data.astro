@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="一次性流量计算器 - 不限时流量包单位成本与周期估算 | 梯子工具"
+  description="核算机场一次性流量包的每 GB 名义成本与预计可用月数；周期计费量为 0 时不输出无限可用期限，不推定品牌永久运营。"
+  canonicalPath="/tools/one-time-data/"
+  breadcrumbs={[{ name: '首页', url: '/' }, { name: '工具箱', url: '/tools/' }, { name: '一次性流量计算器', url: '/tools/one-time-data/' }]}
+>
+  <section class="container" style="padding:36px 0 64px;max-width:960px;" data-pagefind-body>
+    <span class="badge badge-yellow mono">TOOL 05 · 一次性流量包核算</span>
+    <h1 style="font-size:clamp(1.85rem, 3.4vw, 2.4rem);margin:12px 0;">一次性流量计算器</h1>
+    <p style="color:var(--ink-secondary);margin:0 0 24px;">
+      一次性流量包按总额度购买、用完即止，与周期套餐完全分离核算，不提供月付折算价，也不将“长期有效”解释为永久运营保证。
+    </p>
+
+    <div class="panel" style="padding:28px;margin-bottom:24px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));gap:14px;margin-bottom:18px;">
+        <div><label>实付首付（元）</label><input id="o-pay" type="number" min="0" value="50" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>一次性总流量（GB）</label><input id="o-total" type="number" min="1" value="50" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+        <div><label>你的月均计费量（GB/月）</label><input id="o-use" type="number" min="0" value="10" class="mono" style="width:100%;padding:10px;border:1.5px solid var(--border-medium);border-radius:12px;"/></div>
+      </div>
+      <div style="background:var(--soft-gray);padding:20px;border-radius:16px;display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:14px;">
+        <div><div style="font-size:0.82rem;color:var(--ink-secondary);">单位名义额度成本</div><div id="o-unit" class="mono" style="font-size:1.9rem;font-weight:800;">¥1 / GB</div></div>
+        <div><div style="font-size:0.82rem;color:var(--ink-secondary);">预计可用周期</div><div id="o-months" class="mono" style="font-size:1.9rem;font-weight:800;color:#214E38;">5 个月</div></div>
+      </div>
+      <p id="o-note" style="margin:12px 0 0;font-size:0.85rem;color:var(--ink-secondary);"></p>
+    </div>
+
+    <div class="card">
+      <p style="margin:0;font-size:0.92rem;">示例：可信云轻量不限时包 50 元 / 50GB = 1 元/GB（资料注明不参与优惠活动）。延伸阅读：<a href="/plans/payment-cycle/" style="text-decoration:underline;color:#B43D0E;">月付 vs 年付 vs 一次性流量包深度比较</a>。</p>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      function run() {
+        const pay = Number(document.getElementById('o-pay').value);
+        const total = Number(document.getElementById('o-total').value);
+        const use = Number(document.getElementById('o-use').value);
+        if (!Number.isFinite(pay) || pay < 0 || !Number.isFinite(total) || total <= 0) {
+          document.getElementById('o-note').textContent = '首付不能为负，一次性总流量必须大于 0 GB。'; return;
+        }
+        const unit = Math.round((pay / total) * 10000) / 10000;
+        document.getElementById('o-unit').textContent = `¥${unit} / GB`;
+        if (!Number.isFinite(use) || use <= 0) {
+          document.getElementById('o-months').textContent = '无法估算';
+          document.getElementById('o-note').textContent = '周期计费量为 0 时不输出“无限可用期限”，亦不推定品牌永久运营。';
+        } else {
+          const m = Math.round((total / use) * 100) / 100;
+          document.getElementById('o-months').textContent = `${m} 个月`;
+          document.getElementById('o-note').textContent = '按用户输入的周期计费量估算；若节点存在高倍率扣量，实际可用时长将相应缩短。';
+        }
+      }
+      ['o-pay', 'o-total', 'o-use'].forEach((id) => document.getElementById(id).addEventListener('input', run));
+      run();
+    })();
+  </script>
+</BaseLayout>
