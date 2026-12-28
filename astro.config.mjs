@@ -21,7 +21,6 @@ export default defineConfig({
         if (page.includes('/search/')) return false;
         return true;
       },
-      lastmod: new Date(),
     }),
   ],
   markdown: {

@@ -1,4 +1,6 @@
-# TiZi Tools (tizitools.blog) — Private Preview Default
-# Public indexing is NOT authorized yet. Do not switch to Allow until explicit indexing authorization is granted.
+# TiZi Tools (tizitools.blog) — Production Robots Policy
+# Public indexing authorized on 2026-12-28.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://tizitools.blog/sitemap-index.xml

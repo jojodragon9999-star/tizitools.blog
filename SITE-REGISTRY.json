@@ -19,8 +19,9 @@
   "authorization": {
     "localDevelopment": true,
     "privatePreview": true,
-    "productionDeploy": false,
-    "publicIndexing": false
+    "productionDeploy": true,
+    "publicIndexing": true,
+    "authorizedAt": "2026-12-28T17:38:50+08:00"
   },
   "crossSiteAuditStatus": "NOT_RUN",
   "crossSiteAuditReason": "未获得其他站点完整正文授权，仅维持本站独立内容指纹与内部查重"
